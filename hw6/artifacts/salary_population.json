@@ -1,0 +1,56 @@
+[
+  {
+    "currency": "KZT",
+    "gross_bool": false,
+    "vacancies": 1,
+    "salary_count": 1
+  },
+  {
+    "currency": "USD",
+    "gross_bool": true,
+    "vacancies": 33,
+    "salary_count": 33
+  },
+  {
+    "currency": "USD",
+    "gross_bool": false,
+    "vacancies": 80,
+    "salary_count": 80
+  },
+  {
+    "currency": "RUR",
+    "gross_bool": false,
+    "vacancies": 1851,
+    "salary_count": 1849
+  },
+  {
+    "currency": "EUR",
+    "gross_bool": false,
+    "vacancies": 12,
+    "salary_count": 12
+  },
+  {
+    "currency": "",
+    "gross_bool": null,
+    "vacancies": 3540,
+    "salary_count": 0
+  },
+  {
+    "currency": "EUR",
+    "gross_bool": true,
+    "vacancies": 3,
+    "salary_count": 3
+  },
+  {
+    "currency": "RUR",
+    "gross_bool": true,
+    "vacancies": 535,
+    "salary_count": 533
+  },
+  {
+    "currency": "UZS",
+    "gross_bool": false,
+    "vacancies": 2,
+    "salary_count": 2
+  }
+]

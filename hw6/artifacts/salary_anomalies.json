@@ -1,0 +1,42 @@
+[
+  {
+    "source": "hh",
+    "vacancy_id": "90729105",
+    "name": "WEB-программист/разработчик сайтов интернет-магазинов (Full-stack, Frontend)",
+    "salary_from": "120",
+    "salary_to": "120",
+    "currency": "RUR",
+    "gross": "false",
+    "salary_net_candidate": 120.0
+  },
+  {
+    "source": "hh",
+    "vacancy_id": "92003928",
+    "name": "Frontend-разработчик",
+    "salary_from": "",
+    "salary_to": "1600",
+    "currency": "RUR",
+    "gross": "false",
+    "salary_net_candidate": 1600.0
+  },
+  {
+    "source": "hh",
+    "vacancy_id": "92889628",
+    "name": "Frontend-разработчик",
+    "salary_from": "90",
+    "salary_to": "150",
+    "currency": "RUR",
+    "gross": "true",
+    "salary_net_candidate": 104.4
+  },
+  {
+    "source": "hh",
+    "vacancy_id": "92506905",
+    "name": "Frontend-разработчик на Битрикс",
+    "salary_from": "1000",
+    "salary_to": "",
+    "currency": "RUR",
+    "gross": "true",
+    "salary_net_candidate": 870.0
+  }
+]

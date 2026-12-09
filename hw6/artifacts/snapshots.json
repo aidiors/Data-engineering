@@ -1,0 +1,161 @@
+[
+  {
+    "committed_at": "2026-12-09 16:41:08.091000",
+    "snapshot_id": 6431900597695289943,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-6431900597695289943-0-6b5f26ba-b2a3-413d-b224-4dd0546f387a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2493149"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "184443"
+      ],
+      [
+        "salary.threshold",
+        "30"
+      ],
+      [
+        "version.label",
+        "hw3"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "184443"
+      ],
+      [
+        "total-files-size",
+        "2493149"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 16:41:12.262000",
+    "snapshot_id": 8283070823399013016,
+    "parent_id": 6431900597695289943,
+    "operation": "delete",
+    "manifest_list": "file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-8283070823399013016-0-abc498b4-9531-4494-a887-bc00930de3d2.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "2493149"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "184443"
+      ],
+      [
+        "salary.threshold",
+        "10"
+      ],
+      [
+        "version.label",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 16:41:12.368000",
+    "snapshot_id": 2961803283353110820,
+    "parent_id": 8283070823399013016,
+    "operation": "append",
+    "manifest_list": "file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-2961803283353110820-0-a96f96a9-ef00-49f0-aae7-97a77ff232bd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2500515"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "184443"
+      ],
+      [
+        "salary.threshold",
+        "10"
+      ],
+      [
+        "version.label",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "184443"
+      ],
+      [
+        "total-files-size",
+        "2500515"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

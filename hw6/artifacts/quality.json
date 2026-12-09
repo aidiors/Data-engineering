@@ -1,0 +1,15 @@
+{
+  "failed_rows": {
+    "required_fields": 0,
+    "publication_date": 0,
+    "salary_bounds": 0,
+    "salary_unit": 0,
+    "salary_range": 4,
+    "skills_structure": 0,
+    "duplicate_identity": 0
+  },
+  "as_of": "2026-12-09",
+  "salary_failures_action": "salary_net_rub=NULL; keep vacancy",
+  "identity_date_action": "quarantine",
+  "duplicates_action": "abort"
+}

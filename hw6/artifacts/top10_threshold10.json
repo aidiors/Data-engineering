@@ -1,0 +1,392 @@
+[
+  {
+    "k": 1,
+    "stack": [
+      "jenkins"
+    ],
+    "skills": "jenkins",
+    "vacancies": 17,
+    "salary_count": 12,
+    "median_salary": 433442.92500000005,
+    "min_salary_count": 10,
+    "rank": 1
+  },
+  {
+    "k": 1,
+    "stack": [
+      "управление командой"
+    ],
+    "skills": "управление командой",
+    "vacancies": 21,
+    "salary_count": 10,
+    "median_salary": 304500.0,
+    "min_salary_count": 10,
+    "rank": 2
+  },
+  {
+    "k": 1,
+    "stack": [
+      "leaflet"
+    ],
+    "skills": "leaflet",
+    "vacancies": 20,
+    "salary_count": 19,
+    "median_salary": 265000.0,
+    "min_salary_count": 10,
+    "rank": 3
+  },
+  {
+    "k": 1,
+    "stack": [
+      "webrtc"
+    ],
+    "skills": "webrtc",
+    "vacancies": 16,
+    "salary_count": 10,
+    "median_salary": 245000.0,
+    "min_salary_count": 10,
+    "rank": 4
+  },
+  {
+    "k": 1,
+    "stack": [
+      "ci/cd"
+    ],
+    "skills": "ci/cd",
+    "vacancies": 64,
+    "salary_count": 19,
+    "median_salary": 230000.0,
+    "min_salary_count": 10,
+    "rank": 5
+  },
+  {
+    "k": 1,
+    "stack": [
+      "websockets"
+    ],
+    "skills": "websockets",
+    "vacancies": 52,
+    "salary_count": 13,
+    "median_salary": 230000.0,
+    "min_salary_count": 10,
+    "rank": 6
+  },
+  {
+    "k": 1,
+    "stack": [
+      "rxjs"
+    ],
+    "skills": "rxjs",
+    "vacancies": 100,
+    "salary_count": 38,
+    "median_salary": 209725.0,
+    "min_salary_count": 10,
+    "rank": 7
+  },
+  {
+    "k": 1,
+    "stack": [
+      "websocket"
+    ],
+    "skills": "websocket",
+    "vacancies": 61,
+    "salary_count": 33,
+    "median_salary": 200000.0,
+    "min_salary_count": 10,
+    "rank": 8
+  },
+  {
+    "k": 1,
+    "stack": [
+      "atlassian jira"
+    ],
+    "skills": "atlassian jira",
+    "vacancies": 88,
+    "salary_count": 28,
+    "median_salary": 200000.0,
+    "min_salary_count": 10,
+    "rank": 9
+  },
+  {
+    "k": 1,
+    "stack": [
+      "unit testing"
+    ],
+    "skills": "unit testing",
+    "vacancies": 44,
+    "salary_count": 21,
+    "median_salary": 200000.0,
+    "min_salary_count": 10,
+    "rank": 10
+  },
+  {
+    "k": 2,
+    "stack": [
+      "javascript",
+      "jenkins"
+    ],
+    "skills": "javascript + jenkins",
+    "vacancies": 16,
+    "salary_count": 12,
+    "median_salary": 433442.92500000005,
+    "min_salary_count": 10,
+    "rank": 1
+  },
+  {
+    "k": 2,
+    "stack": [
+      "sass",
+      "английский язык"
+    ],
+    "skills": "sass + английский язык",
+    "vacancies": 13,
+    "salary_count": 11,
+    "median_salary": 352082.4,
+    "min_salary_count": 10,
+    "rank": 2
+  },
+  {
+    "k": 2,
+    "stack": [
+      "redux",
+      "английский язык"
+    ],
+    "skills": "redux + английский язык",
+    "vacancies": 21,
+    "salary_count": 16,
+    "median_salary": 351960.2,
+    "min_salary_count": 10,
+    "rank": 3
+  },
+  {
+    "k": 2,
+    "stack": [
+      "webpack",
+      "английский язык"
+    ],
+    "skills": "webpack + английский язык",
+    "vacancies": 17,
+    "salary_count": 14,
+    "median_salary": 300919.0,
+    "min_salary_count": 10,
+    "rank": 4
+  },
+  {
+    "k": 2,
+    "stack": [
+      "rest",
+      "ооп"
+    ],
+    "skills": "rest + ооп",
+    "vacancies": 13,
+    "salary_count": 12,
+    "median_salary": 300000.0,
+    "min_salary_count": 10,
+    "rank": 5
+  },
+  {
+    "k": 2,
+    "stack": [
+      "html",
+      "leaflet"
+    ],
+    "skills": "html + leaflet",
+    "vacancies": 16,
+    "salary_count": 15,
+    "median_salary": 293625.0,
+    "min_salary_count": 10,
+    "rank": 6
+  },
+  {
+    "k": 2,
+    "stack": [
+      "leaflet",
+      "ui"
+    ],
+    "skills": "leaflet + ui",
+    "vacancies": 13,
+    "salary_count": 13,
+    "median_salary": 293625.0,
+    "min_salary_count": 10,
+    "rank": 7
+  },
+  {
+    "k": 2,
+    "stack": [
+      "leaflet",
+      "ux"
+    ],
+    "skills": "leaflet + ux",
+    "vacancies": 13,
+    "salary_count": 13,
+    "median_salary": 293625.0,
+    "min_salary_count": 10,
+    "rank": 8
+  },
+  {
+    "k": 2,
+    "stack": [
+      "javascript",
+      "leaflet"
+    ],
+    "skills": "javascript + leaflet",
+    "vacancies": 13,
+    "salary_count": 12,
+    "median_salary": 293625.0,
+    "min_salary_count": 10,
+    "rank": 9
+  },
+  {
+    "k": 2,
+    "stack": [
+      "vue.js",
+      "верстка"
+    ],
+    "skills": "vue.js + верстка",
+    "vacancies": 29,
+    "salary_count": 19,
+    "median_salary": 261000.0,
+    "min_salary_count": 10,
+    "rank": 10
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "node.js",
+      "vue.js"
+    ],
+    "skills": "docker + node.js + vue.js",
+    "vacancies": 13,
+    "salary_count": 10,
+    "median_salary": 439930.80000000005,
+    "min_salary_count": 10,
+    "rank": 1
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "html",
+      "node.js"
+    ],
+    "skills": "docker + html + node.js",
+    "vacancies": 21,
+    "salary_count": 11,
+    "median_salary": 434646.9,
+    "min_salary_count": 10,
+    "rank": 2
+  },
+  {
+    "k": 3,
+    "stack": [
+      "css",
+      "docker",
+      "node.js"
+    ],
+    "skills": "css + docker + node.js",
+    "vacancies": 17,
+    "salary_count": 12,
+    "median_salary": 433442.92500000005,
+    "min_salary_count": 10,
+    "rank": 3
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "html",
+      "vue.js"
+    ],
+    "skills": "docker + html + vue.js",
+    "vacancies": 16,
+    "salary_count": 12,
+    "median_salary": 433442.92500000005,
+    "min_salary_count": 10,
+    "rank": 4
+  },
+  {
+    "k": 3,
+    "stack": [
+      "css",
+      "docker",
+      "vue.js"
+    ],
+    "skills": "css + docker + vue.js",
+    "vacancies": 19,
+    "salary_count": 13,
+    "median_salary": 432238.95,
+    "min_salary_count": 10,
+    "rank": 5
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "javascript",
+      "node.js"
+    ],
+    "skills": "docker + javascript + node.js",
+    "vacancies": 38,
+    "salary_count": 17,
+    "median_salary": 400000.0,
+    "min_salary_count": 10,
+    "rank": 6
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "redux",
+      "webpack"
+    ],
+    "skills": "docker + redux + webpack",
+    "vacancies": 28,
+    "salary_count": 13,
+    "median_salary": 362997.2,
+    "min_salary_count": 10,
+    "rank": 7
+  },
+  {
+    "k": 3,
+    "stack": [
+      "javascript",
+      "redux",
+      "английский язык"
+    ],
+    "skills": "javascript + redux + английский язык",
+    "vacancies": 17,
+    "salary_count": 13,
+    "median_salary": 362997.2,
+    "min_salary_count": 10,
+    "rank": 8
+  },
+  {
+    "k": 3,
+    "stack": [
+      "redux",
+      "typescript",
+      "английский язык"
+    ],
+    "skills": "redux + typescript + английский язык",
+    "vacancies": 16,
+    "salary_count": 13,
+    "median_salary": 362997.2,
+    "min_salary_count": 10,
+    "rank": 9
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "javascript",
+      "jest"
+    ],
+    "skills": "docker + javascript + jest",
+    "vacancies": 12,
+    "salary_count": 10,
+    "median_salary": 357539.80000000005,
+    "min_salary_count": 10,
+    "rank": 10
+  }
+]

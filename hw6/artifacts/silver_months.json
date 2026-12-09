@@ -1,0 +1,52 @@
+[
+  {
+    "month": "2023-12",
+    "vacancies": 303,
+    "salary_count": 138
+  },
+  {
+    "month": "2024-01",
+    "vacancies": 326,
+    "salary_count": 139
+  },
+  {
+    "month": "2024-02",
+    "vacancies": 663,
+    "salary_count": 291
+  },
+  {
+    "month": "2024-03",
+    "vacancies": 990,
+    "salary_count": 372
+  },
+  {
+    "month": "2024-04",
+    "vacancies": 289,
+    "salary_count": 109
+  },
+  {
+    "month": "2024-05",
+    "vacancies": 434,
+    "salary_count": 202
+  },
+  {
+    "month": "2024-06",
+    "vacancies": 328,
+    "salary_count": 170
+  },
+  {
+    "month": "2024-07",
+    "vacancies": 634,
+    "salary_count": 282
+  },
+  {
+    "month": "2024-08",
+    "vacancies": 1241,
+    "salary_count": 477
+  },
+  {
+    "month": "2024-09",
+    "vacancies": 849,
+    "salary_count": 333
+  }
+]

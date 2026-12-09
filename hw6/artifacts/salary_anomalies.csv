@@ -1,0 +1,5 @@
+﻿source,vacancy_id,name,salary_from,salary_to,currency,gross,salary_net_candidate
+hh,90729105,"WEB-программист/разработчик сайтов интернет-магазинов (Full-stack, Frontend)",120,120,RUR,false,120.0
+hh,92003928,Frontend-разработчик,,1600,RUR,false,1600.0
+hh,92889628,Frontend-разработчик,90,150,RUR,true,104.4
+hh,92506905,Frontend-разработчик на Битрикс,1000,,RUR,true,870.0

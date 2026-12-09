@@ -1,0 +1,23 @@
+[
+  {
+    "k": 1,
+    "groups": 1470,
+    "newly_available_medians": 66,
+    "medians_at_30": 68,
+    "medians_at_10": 134
+  },
+  {
+    "k": 2,
+    "groups": 22963,
+    "newly_available_medians": 694,
+    "medians_at_30": 328,
+    "medians_at_10": 1022
+  },
+  {
+    "k": 3,
+    "groups": 160010,
+    "newly_available_medians": 2054,
+    "medians_at_30": 475,
+    "medians_at_10": 2529
+  }
+]

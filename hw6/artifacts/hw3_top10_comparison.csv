@@ -1,0 +1,31 @@
+﻿k,skills,rank,salary_count,median_salary,hw3_count,hw3_median,published_count,published_median,legacy_equal
+1,rxjs,1,38,209725.0,29,230000.0,29,230000.0,True
+1,websocket,2,33,200000.0,26,200000.0,26,200000.0,True
+1,docker,3,115,175000.0,65,165000.0,65,165000.0,True
+1,mobx,4,46,170000.0,34,200000.0,34,200000.0,True
+1,typescript,5,934,155000.0,725,155000.0,725,155000.0,True
+1,angular,6,149,155000.0,122,153000.0,122,153000.0,True
+1,nuxt,7,50,152500.0,45,150000.0,45,150000.0,True
+1,react,8,827,150000.0,608,150000.0,608,150000.0,True
+1,redux,9,314,150000.0,225,150000.0,225,150000.0,True
+1,webpack,10,237,150000.0,194,150000.0,194,150000.0,True
+2,typescript + английский язык,1,33,230000.0,15,135000.0,,,
+2,react + английский язык,2,35,217434.71,17,135000.0,,,
+2,rxjs + typescript,3,35,215000.0,26,230000.0,26,230000.0,True
+2,frontend + react.js,4,33,210000.0,30,221250.0,30,221250.0,True
+2,docker + webpack,5,34,205000.0,18,177500.0,,,
+2,react.js + typescript,6,82,200000.0,66,202500.0,66,202500.0,True
+2,docker + javascript,7,80,200000.0,40,170000.0,40,170000.0,True
+2,reactjs + typescript,8,67,200000.0,43,200000.0,43,200000.0,True
+2,angular + typescript,9,106,191350.0,88,190000.0,88,190000.0,True
+2,javascript + mobx,10,32,190000.0,26,190000.0,26,190000.0,True
+3,react + react.js + typescript,1,35,250000.0,29,250000.0,29,250000.0,True
+3,frontend + javascript + react.js,2,31,212500.0,29,230000.0,29,230000.0,True
+3,javascript + reactjs + typescript,3,54,208800.0,39,200000.0,39,200000.0,True
+3,react + reactjs + typescript,4,42,208800.0,24,250000.0,24,250000.0,True
+3,javascript + react.js + typescript,5,61,205000.0,54,205000.0,54,205000.0,True
+3,docker + javascript + react,6,32,205000.0,16,205000.0,,,
+3,angular + javascript + typescript,7,68,202500.0,56,205000.0,56,205000.0,True
+3,docker + git + javascript,8,42,200000.0,24,157500.0,24,157500.0,True
+3,docker + javascript + typescript,9,38,200000.0,21,200000.0,21,200000.0,True
+3,docker + react + typescript,10,32,190000.0,12,205000.0,,,

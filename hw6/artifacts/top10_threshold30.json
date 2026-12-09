@@ -1,0 +1,392 @@
+[
+  {
+    "k": 1,
+    "stack": [
+      "rxjs"
+    ],
+    "skills": "rxjs",
+    "vacancies": 100,
+    "salary_count": 38,
+    "median_salary": 209725.0,
+    "min_salary_count": 30,
+    "rank": 1
+  },
+  {
+    "k": 1,
+    "stack": [
+      "websocket"
+    ],
+    "skills": "websocket",
+    "vacancies": 61,
+    "salary_count": 33,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 2
+  },
+  {
+    "k": 1,
+    "stack": [
+      "docker"
+    ],
+    "skills": "docker",
+    "vacancies": 256,
+    "salary_count": 115,
+    "median_salary": 175000.0,
+    "min_salary_count": 30,
+    "rank": 3
+  },
+  {
+    "k": 1,
+    "stack": [
+      "mobx"
+    ],
+    "skills": "mobx",
+    "vacancies": 142,
+    "salary_count": 46,
+    "median_salary": 170000.0,
+    "min_salary_count": 30,
+    "rank": 4
+  },
+  {
+    "k": 1,
+    "stack": [
+      "typescript"
+    ],
+    "skills": "typescript",
+    "vacancies": 2341,
+    "salary_count": 934,
+    "median_salary": 155000.0,
+    "min_salary_count": 30,
+    "rank": 5
+  },
+  {
+    "k": 1,
+    "stack": [
+      "angular"
+    ],
+    "skills": "angular",
+    "vacancies": 448,
+    "salary_count": 149,
+    "median_salary": 155000.0,
+    "min_salary_count": 30,
+    "rank": 6
+  },
+  {
+    "k": 1,
+    "stack": [
+      "nuxt"
+    ],
+    "skills": "nuxt",
+    "vacancies": 103,
+    "salary_count": 50,
+    "median_salary": 152500.0,
+    "min_salary_count": 30,
+    "rank": 7
+  },
+  {
+    "k": 1,
+    "stack": [
+      "react"
+    ],
+    "skills": "react",
+    "vacancies": 1964,
+    "salary_count": 827,
+    "median_salary": 150000.0,
+    "min_salary_count": 30,
+    "rank": 8
+  },
+  {
+    "k": 1,
+    "stack": [
+      "redux"
+    ],
+    "skills": "redux",
+    "vacancies": 713,
+    "salary_count": 314,
+    "median_salary": 150000.0,
+    "min_salary_count": 30,
+    "rank": 9
+  },
+  {
+    "k": 1,
+    "stack": [
+      "webpack"
+    ],
+    "skills": "webpack",
+    "vacancies": 461,
+    "salary_count": 237,
+    "median_salary": 150000.0,
+    "min_salary_count": 30,
+    "rank": 10
+  },
+  {
+    "k": 2,
+    "stack": [
+      "typescript",
+      "английский язык"
+    ],
+    "skills": "typescript + английский язык",
+    "vacancies": 59,
+    "salary_count": 33,
+    "median_salary": 230000.0,
+    "min_salary_count": 30,
+    "rank": 1
+  },
+  {
+    "k": 2,
+    "stack": [
+      "react",
+      "английский язык"
+    ],
+    "skills": "react + английский язык",
+    "vacancies": 61,
+    "salary_count": 35,
+    "median_salary": 217434.71,
+    "min_salary_count": 30,
+    "rank": 2
+  },
+  {
+    "k": 2,
+    "stack": [
+      "rxjs",
+      "typescript"
+    ],
+    "skills": "rxjs + typescript",
+    "vacancies": 75,
+    "salary_count": 35,
+    "median_salary": 215000.0,
+    "min_salary_count": 30,
+    "rank": 3
+  },
+  {
+    "k": 2,
+    "stack": [
+      "frontend",
+      "react.js"
+    ],
+    "skills": "frontend + react.js",
+    "vacancies": 58,
+    "salary_count": 33,
+    "median_salary": 210000.0,
+    "min_salary_count": 30,
+    "rank": 4
+  },
+  {
+    "k": 2,
+    "stack": [
+      "docker",
+      "webpack"
+    ],
+    "skills": "docker + webpack",
+    "vacancies": 57,
+    "salary_count": 34,
+    "median_salary": 205000.0,
+    "min_salary_count": 30,
+    "rank": 5
+  },
+  {
+    "k": 2,
+    "stack": [
+      "react.js",
+      "typescript"
+    ],
+    "skills": "react.js + typescript",
+    "vacancies": 147,
+    "salary_count": 82,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 6
+  },
+  {
+    "k": 2,
+    "stack": [
+      "docker",
+      "javascript"
+    ],
+    "skills": "docker + javascript",
+    "vacancies": 174,
+    "salary_count": 80,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 7
+  },
+  {
+    "k": 2,
+    "stack": [
+      "reactjs",
+      "typescript"
+    ],
+    "skills": "reactjs + typescript",
+    "vacancies": 133,
+    "salary_count": 67,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 8
+  },
+  {
+    "k": 2,
+    "stack": [
+      "angular",
+      "typescript"
+    ],
+    "skills": "angular + typescript",
+    "vacancies": 291,
+    "salary_count": 106,
+    "median_salary": 191350.0,
+    "min_salary_count": 30,
+    "rank": 9
+  },
+  {
+    "k": 2,
+    "stack": [
+      "javascript",
+      "mobx"
+    ],
+    "skills": "javascript + mobx",
+    "vacancies": 99,
+    "salary_count": 32,
+    "median_salary": 190000.0,
+    "min_salary_count": 30,
+    "rank": 10
+  },
+  {
+    "k": 3,
+    "stack": [
+      "react",
+      "react.js",
+      "typescript"
+    ],
+    "skills": "react + react.js + typescript",
+    "vacancies": 63,
+    "salary_count": 35,
+    "median_salary": 250000.0,
+    "min_salary_count": 30,
+    "rank": 1
+  },
+  {
+    "k": 3,
+    "stack": [
+      "frontend",
+      "javascript",
+      "react.js"
+    ],
+    "skills": "frontend + javascript + react.js",
+    "vacancies": 56,
+    "salary_count": 31,
+    "median_salary": 212500.0,
+    "min_salary_count": 30,
+    "rank": 2
+  },
+  {
+    "k": 3,
+    "stack": [
+      "javascript",
+      "reactjs",
+      "typescript"
+    ],
+    "skills": "javascript + reactjs + typescript",
+    "vacancies": 108,
+    "salary_count": 54,
+    "median_salary": 208800.0,
+    "min_salary_count": 30,
+    "rank": 3
+  },
+  {
+    "k": 3,
+    "stack": [
+      "react",
+      "reactjs",
+      "typescript"
+    ],
+    "skills": "react + reactjs + typescript",
+    "vacancies": 75,
+    "salary_count": 42,
+    "median_salary": 208800.0,
+    "min_salary_count": 30,
+    "rank": 4
+  },
+  {
+    "k": 3,
+    "stack": [
+      "javascript",
+      "react.js",
+      "typescript"
+    ],
+    "skills": "javascript + react.js + typescript",
+    "vacancies": 122,
+    "salary_count": 61,
+    "median_salary": 205000.0,
+    "min_salary_count": 30,
+    "rank": 5
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "javascript",
+      "react"
+    ],
+    "skills": "docker + javascript + react",
+    "vacancies": 95,
+    "salary_count": 32,
+    "median_salary": 205000.0,
+    "min_salary_count": 30,
+    "rank": 6
+  },
+  {
+    "k": 3,
+    "stack": [
+      "angular",
+      "javascript",
+      "typescript"
+    ],
+    "skills": "angular + javascript + typescript",
+    "vacancies": 197,
+    "salary_count": 68,
+    "median_salary": 202500.0,
+    "min_salary_count": 30,
+    "rank": 7
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "git",
+      "javascript"
+    ],
+    "skills": "docker + git + javascript",
+    "vacancies": 92,
+    "salary_count": 42,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 8
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "javascript",
+      "typescript"
+    ],
+    "skills": "docker + javascript + typescript",
+    "vacancies": 108,
+    "salary_count": 38,
+    "median_salary": 200000.0,
+    "min_salary_count": 30,
+    "rank": 9
+  },
+  {
+    "k": 3,
+    "stack": [
+      "docker",
+      "react",
+      "typescript"
+    ],
+    "skills": "docker + react + typescript",
+    "vacancies": 94,
+    "salary_count": 32,
+    "median_salary": 190000.0,
+    "min_salary_count": 30,
+    "rank": 10
+  }
+]

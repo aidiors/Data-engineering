@@ -1,0 +1,2815 @@
+﻿k,skills,old_count,new_count,old_median,new_median,changed
+1,adobe photoshop,21,21,,69600.0,True
+1,agile,14,14,,200000.0,True
+1,agile project management,15,15,,142500.0,True
+1,android,23,23,,120000.0,True
+1,ant design,12,12,,200000.0,True
+1,asp.net,10,10,,49500.0,True
+1,atlassian jira,28,28,,200000.0,True
+1,axios,22,22,,152348.39500000002,True
+1,bem,24,24,,105000.0,True
+1,c#,18,18,,49750.0,True
+1,ci/cd,19,19,,230000.0,True
+1,cms wordpress,22,22,,69600.0,True
+1,dart,22,22,,120000.0,True
+1,docker-compose,15,15,,121800.0,True
+1,flex,16,16,,117500.0,True
+1,grid,12,12,,150000.0,True
+1,html-верстка,17,17,,60000.0,True
+1,http,27,27,,174000.0,True
+1,ionic,10,10,,195000.0,True
+1,ios,21,21,,120000.0,True
+1,java,29,29,,87000.0,True
+1,jenkins,12,12,,433442.92500000005,True
+1,jira,12,12,,145000.0,True
+1,json,19,19,,55000.0,True
+1,leaflet,19,19,,265000.0,True
+1,material ui,10,10,,182500.0,True
+1,mongodb,21,21,,100000.0,True
+1,ms sql,14,14,,60000.0,True
+1,mui,10,10,,190000.0,True
+1,mvc,20,20,,75000.0,True
+1,nginx,13,13,,140000.0,True
+1,ngrx,20,20,,195000.0,True
+1,pinia,24,24,,152348.39500000002,True
+1,python,29,29,,150000.0,True
+1,react js,12,12,,90000.0,True
+1,react/redux,15,15,,120000.0,True
+1,redux toolkit,13,13,,139200.0,True
+1,restful api,10,10,,104400.0,True
+1,saas,10,10,,132500.0,True
+1,sass/scss,16,16,,155000.0,True
+1,solid,18,18,,158906.2,True
+1,ssr,29,29,,140000.0,True
+1,storybook,13,13,,140000.0,True
+1,stylus,17,17,,140000.0,True
+1,tailwind,18,18,,150000.0,True
+1,ui/ux,12,12,,125000.0,True
+1,unit testing,21,21,,200000.0,True
+1,ux,23,23,,120000.0,True
+1,vue 3,21,21,,108750.0,True
+1,vue2,14,14,,97500.0,True
+1,vue3,20,20,,122200.0,True
+1,vuetify,11,11,,125000.0,True
+1,web,22,22,,120000.0,True
+1,web application development,11,11,,145000.0,True
+1,webrtc,10,10,,245000.0,True
+1,websockets,13,13,,230000.0,True
+1,wordpress,15,15,,70000.0,True
+1,xml,16,16,,48750.0,True
+1,базы данных,10,10,,72210.0,True
+1,бэм,21,21,,110000.0,True
+1,валидная верстка,24,24,,82650.0,True
+1,оптимизация кода,24,24,,125000.0,True
+1,разработка по,28,28,,147500.0,True
+1,рефакторинг кода,15,15,,150000.0,True
+1,удаленная работа,25,25,,140000.0,True
+1,управление командой,10,10,,304500.0,True
+2,1с-битрикс + css,22,22,,60000.0,True
+2,1с-битрикс + css3,17,17,,70000.0,True
+2,1с-битрикс + git,14,14,,72500.0,True
+2,1с-битрикс + html,25,25,,60000.0,True
+2,1с-битрикс + html5,19,19,,60000.0,True
+2,1с-битрикс + javascript,25,25,,70000.0,True
+2,1с-битрикс + jquery,14,14,,58275.0,True
+2,1с-битрикс + mysql,10,10,,69800.0,True
+2,1с-битрикс + php,19,19,,69600.0,True
+2,1с-битрикс + кроссбраузерная верстка,10,10,,55775.0,True
+2,adobe photoshop + css,13,13,,69600.0,True
+2,adobe photoshop + css3,17,17,,69600.0,True
+2,adobe photoshop + html,18,18,,64800.0,True
+2,adobe photoshop + html5,14,14,,70000.0,True
+2,adobe photoshop + javascript,13,13,,70000.0,True
+2,adobe photoshop + jquery,10,10,,69800.0,True
+2,agile + git,11,11,,200000.0,True
+2,agile project management + javascript,12,12,,125250.0,True
+2,ajax + bootstrap,15,15,,65250.0,True
+2,ajax + jquery,29,29,,73950.0,True
+2,ajax + php,12,12,,80000.0,True
+2,ajax + react,12,12,,101975.0,True
+2,ajax + rest api,10,10,,130000.0,True
+2,ajax + sass,12,12,,91325.0,True
+2,ajax + typescript,12,12,,130000.0,True
+2,ajax + vue,13,13,,100000.0,True
+2,ajax + vue.js,15,15,,100000.0,True
+2,ajax + адаптивная верстка,14,14,,70000.0,True
+2,ajax + кроссбраузерная верстка,17,17,,70000.0,True
+2,ajax + ооп,11,11,,70000.0,True
+2,android + dart,16,16,,120000.0,True
+2,android + flutter,17,17,,120000.0,True
+2,android + ios,21,21,,120000.0,True
+2,android + web,14,14,,120000.0,True
+2,angular + angularjs,19,19,,150000.0,True
+2,angular + figma,10,10,,115000.0,True
+2,angular + frontend,29,29,,140000.0,True
+2,angular + java script,13,13,,135000.0,True
+2,angular + ngrx,12,12,,207500.0,True
+2,angular + react,29,29,,130500.0,True
+2,angular + rest,11,11,,200000.0,True
+2,angular + rest api,10,10,,191350.0,True
+2,angular + rxjs,23,23,,204450.0,True
+2,angular + sass,12,12,,190000.0,True
+2,angular + vue.js,12,12,,120000.0,True
+2,angular + webpack,13,13,,210000.0,True
+2,angular + ооп,12,12,,212500.0,True
+2,angularjs + css,28,28,,122500.0,True
+2,angularjs + frontend,17,17,,150000.0,True
+2,angularjs + html,26,26,,90000.0,True
+2,angularjs + ngrx,10,10,,170000.0,True
+2,angularjs + react,19,19,,115000.0,True
+2,angularjs + scss,10,10,,150000.0,True
+2,angularjs + spa,11,11,,195000.0,True
+2,angularjs + vue.js,15,15,,85000.0,True
+2,angularjs + webpack,11,11,,165000.0,True
+2,angularjs + адаптивная верстка,10,10,,195000.0,True
+2,angularjs + кроссбраузерная верстка,12,12,,195000.0,True
+2,ant design + react,10,10,,200000.0,True
+2,ant design + typescript,10,10,,200000.0,True
+2,api + bootstrap,12,12,,137862.5,True
+2,api + figma,10,10,,134411.9,True
+2,api + js,22,22,,109000.0,True
+2,api + node.js,12,12,,137500.0,True
+2,api + php,13,13,,85000.0,True
+2,api + reactjs,11,11,,108000.0,True
+2,api + redux,18,18,,109000.0,True
+2,api + rest,24,24,,102200.0,True
+2,api + rest api,20,20,,129411.9,True
+2,api + sass,12,12,,109700.0,True
+2,api + scss,10,10,,75000.0,True
+2,api + vue,23,23,,85000.0,True
+2,api + vue.js,27,27,,140000.0,True
+2,api + vuejs,16,16,,127500.0,True
+2,api + webpack,13,13,,140000.0,True
+2,api + адаптивная верстка,18,18,,106200.0,True
+2,api + веб-программирование,10,10,,102200.0,True
+2,api + кроссбраузерная верстка,15,15,,104400.0,True
+2,atlassian jira + figma,11,11,,215000.0,True
+2,atlassian jira + git,21,21,,190000.0,True
+2,atlassian jira + javascript,22,22,,195000.0,True
+2,atlassian jira + postgresql,10,10,,230000.0,True
+2,atlassian jira + react,17,17,,230000.0,True
+2,atlassian jira + rest,14,14,,215000.0,True
+2,atlassian jira + scrum,10,10,,230000.0,True
+2,axios + git,10,10,,114375.0,True
+2,axios + javascript,19,19,,154696.79,True
+2,axios + react,14,14,,200000.0,True
+2,axios + redux,13,13,,200000.0,True
+2,axios + typescript,14,14,,200000.0,True
+2,axios + webpack,13,13,,200000.0,True
+2,bem + css,11,11,,80000.0,True
+2,bem + css3,12,12,,80000.0,True
+2,bem + git,16,16,,105000.0,True
+2,bem + html,12,12,,80000.0,True
+2,bem + html5,15,15,,80000.0,True
+2,bem + javascript,19,19,,100000.0,True
+2,bem + react,13,13,,110000.0,True
+2,bem + typescript,11,11,,120000.0,True
+2,bem + webpack,10,10,,105000.0,True
+2,bootstrap + figma,15,15,,100000.0,True
+2,bootstrap + frontend,16,16,,105000.0,True
+2,bootstrap + java script,11,11,,100261.0,True
+2,bootstrap + mysql,13,13,,120000.0,True
+2,bootstrap + node.js,12,12,,112500.0,True
+2,bootstrap + php,20,20,,110000.0,True
+2,bootstrap + react,23,23,,120000.0,True
+2,bootstrap + rest,12,12,,117500.0,True
+2,bootstrap + rest api,11,11,,182700.0,True
+2,bootstrap + sass,13,13,,130000.0,True
+2,bootstrap + typescript,26,26,,140362.5,True
+2,bootstrap + vue,14,14,,132500.0,True
+2,bootstrap + vue.js,25,25,,120000.0,True
+2,bootstrap + vuejs,19,19,,120000.0,True
+2,bootstrap + webpack,12,12,,117500.0,True
+2,bootstrap + адаптивная верстка,26,26,,75000.0,True
+2,bootstrap + верстка,11,11,,60900.0,True
+2,bootstrap + кроссбраузерная верстка,24,24,,70000.0,True
+2,c# + javascript,14,14,,47250.0,True
+2,ci/cd + javascript,16,16,,205000.0,True
+2,ci/cd + typescript,13,13,,230000.0,True
+2,cms wordpress + css,11,11,,69600.0,True
+2,cms wordpress + css3,11,11,,70000.0,True
+2,cms wordpress + git,10,10,,60000.0,True
+2,cms wordpress + html,12,12,,69600.0,True
+2,cms wordpress + html5,11,11,,70000.0,True
+2,cms wordpress + javascript,18,18,,60000.0,True
+2,cms wordpress + php,16,16,,70000.0,True
+2,css + docker,29,29,,165000.0,True
+2,css + es6,26,26,,122500.0,True
+2,css + graphql,15,15,,115000.0,True
+2,css + gulp,17,17,,100000.0,True
+2,css + html/css,21,21,,140000.0,True
+2,css + java script,27,27,,120000.0,True
+2,css + json api,11,11,,130000.0,True
+2,css + laravel,13,13,,120000.0,True
+2,css + linux,28,28,,80000.0,True
+2,css + next.js,23,23,,100000.0,True
+2,css + nextjs,11,11,,120000.0,True
+2,css + nuxt,12,12,,122500.0,True
+2,css + nuxt.js,24,24,,105000.0,True
+2,css + postgresql,13,13,,105000.0,True
+2,css + react native,27,27,,110000.0,True
+2,css + react/redux,11,11,,120000.0,True
+2,css + reactjs,20,20,,125000.0,True
+2,css + rest,22,22,,130000.0,True
+2,css + rxjs,13,13,,217500.0,True
+2,css + spa,15,15,,150000.0,True
+2,css + sql,23,23,,72210.0,True
+2,css + stylus,15,15,,120000.0,True
+2,css + vite,12,12,,125000.0,True
+2,css + vue2,10,10,,90000.0,True
+2,css + vuex,12,12,,125000.0,True
+2,css + wordpress,11,11,,70000.0,True
+2,css + английский язык,11,11,,70000.0,True
+2,css + валидная верстка,10,10,,83500.0,True
+2,css + верстка,14,14,,110000.0,True
+2,css + работа в команде,24,24,,82500.0,True
+2,css + разработка по,21,21,,205000.0,True
+2,css3 + docker,22,22,,112200.0,True
+2,css3 + flex,14,14,,125000.0,True
+2,css3 + github,14,14,,110000.0,True
+2,css3 + gitlab,14,14,,127500.0,True
+2,css3 + grid,12,12,,150000.0,True
+2,css3 + gulp,26,26,,110000.0,True
+2,css3 + html-верстка,14,14,,63750.0,True
+2,css3 + jest,16,16,,150000.0,True
+2,css3 + json api,11,11,,150000.0,True
+2,css3 + laravel,10,10,,160000.0,True
+2,css3 + linux,18,18,,80000.0,True
+2,css3 + mobx,15,15,,200000.0,True
+2,css3 + mysql,16,16,,67500.0,True
+2,css3 + next.js,15,15,,120000.0,True
+2,css3 + nextjs,11,11,,130000.0,True
+2,css3 + ngrx,11,11,,150000.0,True
+2,css3 + nuxt,11,11,,130000.0,True
+2,css3 + nuxt.js,14,14,,130000.0,True
+2,css3 + postgresql,10,10,,120000.0,True
+2,css3 + react native,19,19,,115000.0,True
+2,css3 + reactjs,24,24,,132500.0,True
+2,css3 + rxjs,10,10,,230000.0,True
+2,css3 + spa,27,27,,170000.0,True
+2,css3 + sql,10,10,,67300.0,True
+2,css3 + vite,11,11,,100000.0,True
+2,css3 + vuex,13,13,,110000.0,True
+2,css3 + английский язык,11,11,,130000.0,True
+2,css3 + бэм,12,12,,105000.0,True
+2,css3 + валидная верстка,20,20,,82650.0,True
+2,css3 + веб-программирование,21,21,,67500.0,True
+2,css3 + верстка,17,17,,65000.0,True
+2,css3 + ооп,18,18,,76975.0,True
+2,css3 + оптимизация кода,11,11,,150000.0,True
+2,dart + flutter,22,22,,120000.0,True
+2,dart + ios,16,16,,120000.0,True
+2,dart + web,14,14,,120000.0,True
+2,docker + docker-compose,10,10,,121800.0,True
+2,docker + figma,12,12,,153300.0,True
+2,docker + frontend,23,23,,135000.0,True
+2,docker + jest,18,18,,130500.0,True
+2,docker + node.js,24,24,,255500.0,True
+2,docker + postgresql,11,11,,110000.0,True
+2,docker + reactjs,16,16,,182500.0,True
+2,docker + redux,29,29,,165000.0,True
+2,docker + rest api,19,19,,200000.0,True
+2,docker + sass,20,20,,210000.0,True
+2,docker + scss,15,15,,160000.0,True
+2,docker + vue,12,12,,155000.0,True
+2,docker-compose + react,11,11,,121800.0,True
+2,docker-compose + typescript,10,10,,130500.0,True
+2,es6 + frontend,13,13,,142500.0,True
+2,es6 + gulp,10,10,,120000.0,True
+2,es6 + html,28,28,,121250.0,True
+2,es6 + node.js,12,12,,131250.0,True
+2,es6 + react,26,26,,139411.9,True
+2,es6 + react.js,13,13,,110000.0,True
+2,es6 + redux,15,15,,130000.0,True
+2,es6 + rest,10,10,,100000.0,True
+2,es6 + rest api,15,15,,130000.0,True
+2,es6 + sass,10,10,,110000.0,True
+2,es6 + scss,11,11,,80000.0,True
+2,es6 + vue,10,10,,125000.0,True
+2,es6 + vue.js,13,13,,110000.0,True
+2,es6 + webpack,18,18,,115000.0,True
+2,figma + frontend,16,16,,105000.0,True
+2,figma + github,12,12,,112500.0,True
+2,figma + gulp,11,11,,85000.0,True
+2,figma + html/css,10,10,,175000.0,True
+2,figma + java script,18,18,,131911.9,True
+2,figma + jquery,25,25,,75000.0,True
+2,figma + js,18,18,,134710.0,True
+2,figma + node.js,14,14,,150000.0,True
+2,figma + php,11,11,,112000.0,True
+2,figma + react.js,14,14,,200000.0,True
+2,figma + redux,15,15,,100000.0,True
+2,figma + rest,14,14,,150000.0,True
+2,figma + rest api,14,14,,110000.0,True
+2,figma + scss,14,14,,90000.0,True
+2,figma + vue,12,12,,122500.0,True
+2,figma + vue.js,23,23,,100000.0,True
+2,figma + vuejs,18,18,,165877.71000000002,True
+2,figma + webpack,28,28,,130000.0,True
+2,figma + адаптивная верстка,23,23,,85000.0,True
+2,figma + валидная верстка,11,11,,82650.0,True
+2,figma + кроссбраузерная верстка,29,29,,75000.0,True
+2,flex + git,15,15,,135000.0,True
+2,flex + grid,12,12,,150000.0,True
+2,flex + html5,15,15,,135000.0,True
+2,flex + javascript,16,16,,117500.0,True
+2,flutter + ios,17,17,,120000.0,True
+2,flutter + web,14,14,,120000.0,True
+2,frontend + github,17,17,,150000.0,True
+2,frontend + jquery,27,27,,80000.0,True
+2,frontend + json api,11,11,,85000.0,True
+2,frontend + linux,11,11,,120000.0,True
+2,frontend + nuxt,12,12,,122500.0,True
+2,frontend + nuxt.js,10,10,,102500.0,True
+2,frontend + php,23,23,,85000.0,True
+2,frontend + postgresql,11,11,,150000.0,True
+2,frontend + sass,17,17,,85000.0,True
+2,frontend + scss,22,22,,140250.0,True
+2,frontend + spa,28,28,,147500.0,True
+2,frontend + sql,10,10,,102500.0,True
+2,frontend + vuejs,17,17,,100000.0,True
+2,frontend + vuex,16,16,,112500.0,True
+2,frontend + английский язык,13,13,,115000.0,True
+2,frontend + веб-программирование,16,16,,100000.0,True
+2,frontend + ооп,13,13,,100000.0,True
+2,frontend + работа в команде,18,18,,85000.0,True
+2,frontend + удаленная работа,12,12,,140000.0,True
+2,git + github,15,15,,125000.0,True
+2,git + gitlab,12,12,,100000.0,True
+2,git + graphql,19,19,,121800.0,True
+2,git + grid,12,12,,150000.0,True
+2,git + gulp,29,29,,110000.0,True
+2,git + html/css,27,27,,130000.0,True
+2,git + http,17,17,,120000.0,True
+2,git + java,17,17,,85000.0,True
+2,git + jest,23,23,,140000.0,True
+2,git + laravel,22,22,,125575.0,True
+2,git + mobx,21,21,,139200.0,True
+2,git + mongodb,15,15,,100000.0,True
+2,git + mvc,10,10,,62500.0,True
+2,git + nextjs,22,22,,121800.0,True
+2,git + ngrx,14,14,,170000.0,True
+2,git + nuxt,23,23,,140000.0,True
+2,git + react native,25,25,,110000.0,True
+2,git + rxjs,20,20,,202225.0,True
+2,git + scrum,26,26,,151625.0,True
+2,git + solid,10,10,,148906.2,True
+2,git + ssr,22,22,,150000.0,True
+2,git + ui,13,13,,135000.0,True
+2,git + vite,18,18,,100000.0,True
+2,git + vue2,11,11,,90000.0,True
+2,git + vuex,26,26,,130000.0,True
+2,git + web application development,10,10,,127500.0,True
+2,git + websocket,19,19,,230000.0,True
+2,git + бэм,18,18,,115000.0,True
+2,git + валидная верстка,19,19,,82650.0,True
+2,git + веб-программирование,15,15,,80000.0,True
+2,git + верстка,19,19,,110838.42,True
+2,git + оптимизация кода,11,11,,113100.0,True
+2,git + разработка по,12,12,,100000.0,True
+2,git + удаленная работа,15,15,,140000.0,True
+2,github + html,13,13,,100000.0,True
+2,github + html5,20,20,,120000.0,True
+2,github + java script,10,10,,150000.0,True
+2,github + javascript,28,28,,114000.0,True
+2,github + react,26,26,,150000.0,True
+2,github + rest api,12,12,,90000.0,True
+2,github + vue.js,15,15,,150000.0,True
+2,github + webpack,10,10,,150000.0,True
+2,gitlab + html,10,10,,195000.0,True
+2,gitlab + html5,11,11,,100000.0,True
+2,gitlab + javascript,24,24,,145000.0,True
+2,gitlab + react,19,19,,140000.0,True
+2,gitlab + typescript,17,17,,170000.0,True
+2,gitlab + vue.js,10,10,,125000.0,True
+2,graphql + html,14,14,,116550.0,True
+2,graphql + html5,11,11,,115000.0,True
+2,graphql + node.js,16,16,,121800.0,True
+2,graphql + react,28,28,,130000.0,True
+2,graphql + redux,10,10,,116550.0,True
+2,grid + html5,12,12,,150000.0,True
+2,grid + javascript,12,12,,150000.0,True
+2,gulp + html,18,18,,125000.0,True
+2,gulp + html5,25,25,,110000.0,True
+2,gulp + jquery,12,12,,92500.0,True
+2,gulp + sass,23,23,,115000.0,True
+2,gulp + webpack,19,19,,120000.0,True
+2,gulp + адаптивная верстка,11,11,,85000.0,True
+2,html + html-верстка,15,15,,67500.0,True
+2,html + html/css,11,11,,70000.0,True
+2,html + http,11,11,,174000.0,True
+2,html + jest,12,12,,139600.0,True
+2,html + json,15,15,,55000.0,True
+2,html + json api,17,17,,120000.0,True
+2,html + laravel,16,16,,122500.0,True
+2,html + leaflet,15,15,,293625.0,True
+2,html + linux,26,26,,115419.20999999999,True
+2,html + mobx,15,15,,150000.0,True
+2,html + next.js,23,23,,90000.0,True
+2,html + nextjs,19,19,,121800.0,True
+2,html + nuxt,13,13,,125000.0,True
+2,html + nuxt.js,18,18,,92500.0,True
+2,html + postgresql,15,15,,145725.0,True
+2,html + python,18,18,,165000.0,True
+2,html + react native,26,26,,110000.0,True
+2,html + spa,18,18,,150000.0,True
+2,html + stylus,14,14,,115000.0,True
+2,html + ui,25,25,,150000.0,True
+2,html + ux,19,19,,150000.0,True
+2,html + vite,10,10,,120000.0,True
+2,html + vuex,15,15,,120000.0,True
+2,html + xml,15,15,,42500.0,True
+2,html + английский язык,16,16,,90000.0,True
+2,html + валидная верстка,15,15,,80000.0,True
+2,html + верстка,24,24,,85000.0,True
+2,html + работа в команде,24,24,,75000.0,True
+2,html-верстка + html5,13,13,,67500.0,True
+2,html-верстка + javascript,13,13,,67500.0,True
+2,html/css + java script,18,18,,175000.0,True
+2,html/css + javascript,29,29,,140000.0,True
+2,html/css + js,12,12,,145000.0,True
+2,html/css + react,15,15,,140000.0,True
+2,html/css + typescript,15,15,,200000.0,True
+2,html/css + vue.js,14,14,,140250.0,True
+2,html5 + jest,15,15,,150000.0,True
+2,html5 + json api,14,14,,140000.0,True
+2,html5 + linux,24,24,,115419.20999999999,True
+2,html5 + mobx,10,10,,225000.0,True
+2,html5 + mysql,17,17,,65000.0,True
+2,html5 + next.js,13,13,,143550.0,True
+2,html5 + nextjs,11,11,,130000.0,True
+2,html5 + ngrx,10,10,,150000.0,True
+2,html5 + nuxt.js,22,22,,112500.0,True
+2,html5 + react native,10,10,,102500.0,True
+2,html5 + reactjs,26,26,,125000.0,True
+2,html5 + rxjs,12,12,,230000.0,True
+2,html5 + scrum,13,13,,135000.0,True
+2,html5 + spa,25,25,,170000.0,True
+2,html5 + sql,17,17,,150000.0,True
+2,html5 + vite,13,13,,100000.0,True
+2,html5 + vuex,10,10,,112500.0,True
+2,html5 + английский язык,15,15,,138823.8,True
+2,html5 + бэм,15,15,,110000.0,True
+2,html5 + валидная верстка,23,23,,82650.0,True
+2,html5 + веб-программирование,22,22,,67500.0,True
+2,html5 + верстка,15,15,,65000.0,True
+2,html5 + ооп,25,25,,80000.0,True
+2,html5 + работа в команде,14,14,,82500.0,True
+2,http + javascript,22,22,,178350.0,True
+2,http + react,12,12,,202000.0,True
+2,http + typescript,16,16,,225000.0,True
+2,ios + web,14,14,,120000.0,True
+2,java + javascript,14,14,,72500.0,True
+2,java + react,17,17,,80000.0,True
+2,java script + react.js,17,17,,87000.0,True
+2,java script + rest api,17,17,,100000.0,True
+2,java script + sass,11,11,,87000.0,True
+2,java script + vue,21,21,,120000.0,True
+2,java script + vuejs,11,11,,125000.0,True
+2,java script + webpack,13,13,,85000.0,True
+2,java script + адаптивная верстка,15,15,,80000.0,True
+2,java script + кроссбраузерная верстка,15,15,,70000.0,True
+2,javascript + jenkins,12,12,,433442.92500000005,True
+2,javascript + json,16,16,,55000.0,True
+2,javascript + json api,29,29,,150000.0,True
+2,javascript + laravel,27,27,,125000.0,True
+2,javascript + leaflet,12,12,,293625.0,True
+2,javascript + mongodb,14,14,,89150.0,True
+2,javascript + ms sql,14,14,,60000.0,True
+2,javascript + mvc,15,15,,45000.0,True
+2,javascript + nextjs,25,25,,130000.0,True
+2,javascript + ngrx,11,11,,150000.0,True
+2,javascript + pinia,16,16,,145000.0,True
+2,javascript + python,27,27,,150000.0,True
+2,javascript + react js,11,11,,90000.0,True
+2,javascript + rxjs,21,21,,230000.0,True
+2,javascript + scrum,24,24,,146250.0,True
+2,javascript + solid,10,10,,235000.0,True
+2,javascript + ssr,23,23,,130500.0,True
+2,javascript + storybook,11,11,,150000.0,True
+2,javascript + stylus,15,15,,120000.0,True
+2,javascript + ui,23,23,,175000.0,True
+2,javascript + ui/ux,10,10,,115000.0,True
+2,javascript + unit testing,12,12,,221234.125,True
+2,javascript + ux,16,16,,222937.5,True
+2,javascript + vite,26,26,,117500.0,True
+2,javascript + vue 3,13,13,,125000.0,True
+2,javascript + vue2,13,13,,95000.0,True
+2,javascript + vue3,16,16,,145000.0,True
+2,javascript + websocket,21,21,,230000.0,True
+2,javascript + wordpress,12,12,,70000.0,True
+2,javascript + xml,16,16,,48750.0,True
+2,javascript + базы данных,10,10,,72210.0,True
+2,javascript + бэм,16,16,,110000.0,True
+2,javascript + валидная верстка,17,17,,82650.0,True
+2,javascript + оптимизация кода,19,19,,150000.0,True
+2,javascript + разработка по,24,24,,162500.0,True
+2,javascript + рефакторинг кода,11,11,,150000.0,True
+2,javascript + удаленная работа,13,13,,90000.0,True
+2,jest + redux,25,25,,140000.0,True
+2,jest + webpack,25,25,,150000.0,True
+2,jira + typescript,10,10,,145000.0,True
+2,jquery + js,18,18,,93750.0,True
+2,jquery + mvc,12,12,,40000.0,True
+2,jquery + mysql,12,12,,60450.0,True
+2,jquery + node.js,10,10,,77500.0,True
+2,jquery + react.js,17,17,,108750.0,True
+2,jquery + rest,10,10,,80000.0,True
+2,jquery + sass,28,28,,85000.0,True
+2,jquery + scss,12,12,,103125.0,True
+2,jquery + typescript,19,19,,135000.0,True
+2,jquery + vue,29,29,,100000.0,True
+2,jquery + vuejs,13,13,,100000.0,True
+2,jquery + webpack,17,17,,108750.0,True
+2,jquery + адаптивная верстка,27,27,,70000.0,True
+2,jquery + валидная верстка,11,11,,70000.0,True
+2,jquery + ооп,11,11,,56550.0,True
+2,js + node.js,21,21,,135000.0,True
+2,js + nuxt.js,15,15,,105000.0,True
+2,js + php,16,16,,127500.0,True
+2,js + postgresql,11,11,,150000.0,True
+2,js + react.js,25,25,,160000.0,True
+2,js + reactjs,15,15,,125000.0,True
+2,js + redux,18,18,,92500.0,True
+2,js + rest,23,23,,140000.0,True
+2,js + rest api,21,21,,140000.0,True
+2,js + sass,15,15,,85000.0,True
+2,js + scss,15,15,,90000.0,True
+2,js + spa,13,13,,110000.0,True
+2,js + vite,11,11,,100000.0,True
+2,js + vuejs,13,13,,150000.0,True
+2,js + vuex,13,13,,100050.0,True
+2,js + адаптивная верстка,22,22,,87500.0,True
+2,js + веб-программирование,15,15,,100000.0,True
+2,js + кроссбраузерная верстка,18,18,,102200.0,True
+2,js + ооп,11,11,,100000.0,True
+2,json + xml,10,10,,48750.0,True
+2,json api + next.js,10,10,,230000.0,True
+2,json api + postgresql,14,14,,205000.0,True
+2,json api + react,19,19,,150000.0,True
+2,json api + rest,19,19,,200000.0,True
+2,json api + rest api,11,11,,120000.0,True
+2,json api + typescript,14,14,,130000.0,True
+2,laravel + mysql,11,11,,150000.0,True
+2,laravel + php,23,23,,120000.0,True
+2,laravel + react,11,11,,150000.0,True
+2,laravel + vuejs,19,19,,170000.0,True
+2,leaflet + ui,13,13,,293625.0,True
+2,leaflet + ux,13,13,,293625.0,True
+2,less + react,25,25,,120000.0,True
+2,less + rest api,14,14,,130000.0,True
+2,less + vue,10,10,,140250.0,True
+2,less + webpack,19,19,,140000.0,True
+2,linux + react,13,13,,112500.0,True
+2,linux + typescript,28,28,,116250.0,True
+2,linux + vue,14,14,,120000.0,True
+2,linux + vue.js,19,19,,100000.0,True
+2,mobx + nextjs,10,10,,121800.0,True
+2,mobx + reactjs,10,10,,144600.0,True
+2,mobx + redux,19,19,,139200.0,True
+2,mongodb + node.js,12,12,,100000.0,True
+2,mongodb + react,12,12,,114150.0,True
+2,mongodb + typescript,10,10,,132500.0,True
+2,mysql + node.js,10,10,,135000.0,True
+2,mysql + php,29,29,,85000.0,True
+2,mysql + postgresql,10,10,,135000.0,True
+2,mysql + react,17,17,,130000.0,True
+2,mysql + react.js,10,10,,104400.0,True
+2,mysql + sql,13,13,,80000.0,True
+2,mysql + typescript,13,13,,121800.0,True
+2,mysql + vue.js,13,13,,105000.0,True
+2,next.js + postgresql,14,14,,210000.0,True
+2,next.js + react.js,18,18,,120000.0,True
+2,next.js + reactjs,11,11,,134850.0,True
+2,next.js + redux,25,25,,165000.0,True
+2,next.js + rest,15,15,,230000.0,True
+2,next.js + rest api,21,21,,130500.0,True
+2,next.js + scrum,12,12,,210000.0,True
+2,next.js + ssr,16,16,,190000.0,True
+2,next.js + webpack,19,19,,165000.0,True
+2,next.js + websocket,10,10,,230000.0,True
+2,nextjs + reactjs,11,11,,121800.0,True
+2,nextjs + redux,18,18,,121800.0,True
+2,ngrx + rxjs,11,11,,200000.0,True
+2,ngrx + typescript,17,17,,190000.0,True
+2,node.js + php,14,14,,87500.0,True
+2,node.js + postgresql,12,12,,122500.0,True
+2,node.js + react.js,14,14,,145000.0,True
+2,node.js + reactjs,14,14,,140000.0,True
+2,node.js + redux,18,18,,158625.0,True
+2,node.js + rest,20,20,,150000.0,True
+2,node.js + rest api,19,19,,140000.0,True
+2,node.js + sass,14,14,,130000.0,True
+2,node.js + vue,28,28,,151125.0,True
+2,node.js + webpack,28,28,,152250.0,True
+2,node.js + ооп,10,10,,105000.0,True
+2,node.js + работа в команде,10,10,,115000.0,True
+2,nuxt + typescript,22,22,,202500.0,True
+2,nuxt + vue.js,16,16,,140000.0,True
+2,nuxt + vuex,10,10,,137500.0,True
+2,nuxt.js + typescript,16,16,,125000.0,True
+2,nuxt.js + vue,10,10,,175375.0,True
+2,nuxt.js + работа в команде,10,10,,105000.0,True
+2,php + react,28,28,,80000.0,True
+2,php + sass,12,12,,112000.0,True
+2,php + typescript,10,10,,142500.0,True
+2,php + vue,15,15,,125000.0,True
+2,php + vue.js,18,18,,107525.0,True
+2,php + vuejs,21,21,,120000.0,True
+2,php + адаптивная верстка,14,14,,70000.0,True
+2,php + веб-программирование,10,10,,62950.0,True
+2,php + кроссбраузерная верстка,17,17,,70000.0,True
+2,php + ооп,10,10,,65250.0,True
+2,pinia + typescript,14,14,,162500.0,True
+2,pinia + vue.js,11,11,,145000.0,True
+2,postgresql + react,28,28,,190000.0,True
+2,postgresql + rest,21,21,,190000.0,True
+2,postgresql + scrum,10,10,,230000.0,True
+2,postgresql + typescript,23,23,,150000.0,True
+2,postgresql + vue.js,18,18,,130000.0,True
+2,postgresql + webpack,10,10,,230000.0,True
+2,postgresql + websocket,11,11,,230000.0,True
+2,react + redux toolkit,10,10,,121800.0,True
+2,react + scrum,20,20,,190000.0,True
+2,react + spa,24,24,,142500.0,True
+2,react + sql,14,14,,163125.0,True
+2,react + ssr,15,15,,190000.0,True
+2,react + stylus,12,12,,110000.0,True
+2,react + tailwind,11,11,,139200.0,True
+2,react + vite,13,13,,120000.0,True
+2,react + vuejs,24,24,,139200.0,True
+2,react + websocket,16,16,,230000.0,True
+2,react + верстка,11,11,,90000.0,True
+2,react native + redux,24,24,,117500.0,True
+2,react native + rest api,11,11,,140000.0,True
+2,react native + webpack,10,10,,140000.0,True
+2,react.js + reactjs,17,17,,250000.0,True
+2,react.js + redux,22,22,,145000.0,True
+2,react.js + rest,12,12,,206250.0,True
+2,react.js + rest api,18,18,,152266.995,True
+2,react.js + sass,15,15,,150000.0,True
+2,react.js + scss,12,12,,108750.0,True
+2,react.js + vue.js,29,29,,104400.0,True
+2,react.js + webpack,15,15,,121800.0,True
+2,react.js + адаптивная верстка,14,14,,120000.0,True
+2,react.js + кроссбраузерная верстка,14,14,,93500.0,True
+2,react/redux + typescript,12,12,,100000.0,True
+2,reactjs + rest,11,11,,150000.0,True
+2,reactjs + rest api,12,12,,149766.995,True
+2,reactjs + scss,10,10,,124766.995,True
+2,reactjs + vue.js,10,10,,122500.0,True
+2,reactjs + webpack,14,14,,155475.0,True
+2,reactjs + кроссбраузерная верстка,13,13,,108000.0,True
+2,redux + sass,28,28,,135000.0,True
+2,redux + scss,19,19,,104400.0,True
+2,redux + spa,15,15,,130500.0,True
+2,redux + vue,11,11,,135000.0,True
+2,redux + адаптивная верстка,14,14,,85000.0,True
+2,redux + английский язык,16,16,,351960.2,True
+2,redux + кроссбраузерная верстка,16,16,,85000.0,True
+2,redux + ооп,13,13,,174000.0,True
+2,redux toolkit + typescript,11,11,,139200.0,True
+2,rest + rest api,18,18,,120000.0,True
+2,rest + sass,23,23,,140000.0,True
+2,rest + scrum,11,11,,230000.0,True
+2,rest + ssr,10,10,,230000.0,True
+2,rest + vue,24,24,,172500.0,True
+2,rest + websocket,14,14,,200000.0,True
+2,rest + адаптивная верстка,11,11,,100000.0,True
+2,rest + ооп,12,12,,300000.0,True
+2,rest api + sass,18,18,,170000.0,True
+2,rest api + scss,18,18,,162500.0,True
+2,rest api + spa,15,15,,150000.0,True
+2,rest api + vue,28,28,,160000.0,True
+2,rest api + vue.js,25,25,,165000.0,True
+2,rest api + vuejs,15,15,,139200.0,True
+2,rest api + адаптивная верстка,21,21,,140000.0,True
+2,rest api + кроссбраузерная верстка,16,16,,130000.0,True
+2,sass + scss,27,27,,82650.0,True
+2,sass + vue,23,23,,120000.0,True
+2,sass + vue.js,24,24,,87500.0,True
+2,sass + vuejs,15,15,,150000.0,True
+2,sass + английский язык,11,11,,352082.4,True
+2,sass/scss + typescript,12,12,,145000.0,True
+2,scrum + ssr,14,14,,190000.0,True
+2,scrum + typescript,17,17,,150000.0,True
+2,scrum + webpack,13,13,,190000.0,True
+2,scss + vue,17,17,,130000.0,True
+2,scss + vue.js,26,26,,104375.0,True
+2,scss + vuex,11,11,,130500.0,True
+2,scss + webpack,27,27,,130000.0,True
+2,scss + кроссбраузерная верстка,11,11,,80000.0,True
+2,solid + typescript,11,11,,220000.0,True
+2,spa + vue,13,13,,145000.0,True
+2,spa + vue.js,21,21,,100000.0,True
+2,spa + webpack,10,10,,160000.0,True
+2,spa + адаптивная верстка,13,13,,195000.0,True
+2,spa + кроссбраузерная верстка,11,11,,195000.0,True
+2,sql + typescript,10,10,,127500.0,True
+2,sql + vue.js,16,16,,102500.0,True
+2,sql + веб-программирование,10,10,,72210.0,True
+2,sql + ооп,10,10,,92500.0,True
+2,ssr + typescript,12,12,,126150.0,True
+2,ssr + webpack,14,14,,190000.0,True
+2,ssr + websocket,10,10,,230000.0,True
+2,stylus + typescript,15,15,,150000.0,True
+2,tailwind + typescript,16,16,,144600.0,True
+2,typescript + ui,16,16,,157500.0,True
+2,typescript + unit testing,15,15,,200000.0,True
+2,typescript + vite,17,17,,130000.0,True
+2,typescript + vue 3,11,11,,125000.0,True
+2,typescript + vue3,11,11,,104400.0,True
+2,typescript + vuex,21,21,,130000.0,True
+2,typescript + web application development,10,10,,207500.0,True
+2,typescript + websocket,16,16,,200000.0,True
+2,typescript + веб-программирование,10,10,,104700.0,True
+2,typescript + оптимизация кода,11,11,,170000.0,True
+2,typescript + работа в команде,10,10,,116875.0,True
+2,typescript + разработка по,12,12,,205000.0,True
+2,typescript + удаленная работа,10,10,,175000.0,True
+2,ui + ux,20,20,,112200.0,True
+2,vite + vue.js,12,12,,107500.0,True
+2,vite + webpack,17,17,,120000.0,True
+2,vue + vuejs,18,18,,151125.0,True
+2,vue + vuex,25,25,,120000.0,True
+2,vue + адаптивная верстка,17,17,,104400.0,True
+2,vue + кроссбраузерная верстка,16,16,,87500.0,True
+2,vue + ооп,11,11,,130000.0,True
+2,vue.js + vuejs,16,16,,135000.0,True
+2,vue.js + vuex,25,25,,120000.0,True
+2,vue.js + адаптивная верстка,28,28,,100000.0,True
+2,vue.js + валидная верстка,11,11,,82650.0,True
+2,vue.js + веб-программирование,19,19,,72210.0,True
+2,vue.js + верстка,19,19,,261000.0,True
+2,vue.js + кроссбраузерная верстка,20,20,,100000.0,True
+2,vue.js + ооп,16,16,,100000.0,True
+2,vue.js + работа в команде,19,19,,115000.0,True
+2,vuejs + webpack,13,13,,175000.0,True
+2,vuejs + адаптивная верстка,20,20,,140000.0,True
+2,vuejs + кроссбраузерная верстка,19,19,,150000.0,True
+2,webpack + websocket,13,13,,230000.0,True
+2,webpack + адаптивная верстка,25,25,,120000.0,True
+2,webpack + английский язык,14,14,,300919.0,True
+2,webpack + кроссбраузерная верстка,23,23,,130000.0,True
+2,webpack + ооп,16,16,,150000.0,True
+2,адаптивная верстка + валидная верстка,15,15,,80000.0,True
+2,адаптивная верстка + веб-программирование,11,11,,65000.0,True
+2,адаптивная верстка + верстка,10,10,,67300.0,True
+2,валидная верстка + кроссбраузерная верстка,16,16,,80000.0,True
+2,веб-программирование + кроссбраузерная верстка,14,14,,100000.0,True
+2,верстка + кроссбраузерная верстка,10,10,,67300.0,True
+2,кроссбраузерная верстка + оптимизация кода,10,10,,160000.0,True
+3,1с-битрикс + css + html,20,20,,60000.0,True
+3,1с-битрикс + css + html5,11,11,,56550.0,True
+3,1с-битрикс + css + javascript,17,17,,69600.0,True
+3,1с-битрикс + css + php,13,13,,69600.0,True
+3,1с-битрикс + css3 + html,13,13,,55000.0,True
+3,1с-битрикс + css3 + html5,17,17,,70000.0,True
+3,1с-битрикс + css3 + javascript,12,12,,77500.0,True
+3,1с-битрикс + css3 + jquery,10,10,,52200.0,True
+3,1с-битрикс + css3 + кроссбраузерная верстка,10,10,,55775.0,True
+3,1с-битрикс + git + html,10,10,,62500.0,True
+3,1с-битрикс + git + javascript,12,12,,95000.0,True
+3,1с-битрикс + html + html5,14,14,,55775.0,True
+3,1с-битрикс + html + javascript,18,18,,64800.0,True
+3,1с-битрикс + html + jquery,10,10,,52200.0,True
+3,1с-битрикс + html + php,13,13,,60000.0,True
+3,1с-битрикс + html5 + javascript,14,14,,72500.0,True
+3,1с-битрикс + html5 + jquery,12,12,,52200.0,True
+3,1с-битрикс + html5 + php,11,11,,60000.0,True
+3,1с-битрикс + html5 + кроссбраузерная верстка,10,10,,55775.0,True
+3,1с-битрикс + javascript + mysql,10,10,,69800.0,True
+3,1с-битрикс + javascript + php,18,18,,69600.0,True
+3,1с-битрикс + mysql + php,10,10,,69800.0,True
+3,adobe photoshop + css + css3,11,11,,70000.0,True
+3,adobe photoshop + css + html,13,13,,69600.0,True
+3,adobe photoshop + css + html5,11,11,,70000.0,True
+3,adobe photoshop + css3 + html,16,16,,69600.0,True
+3,adobe photoshop + css3 + html5,14,14,,70000.0,True
+3,adobe photoshop + css3 + javascript,13,13,,70000.0,True
+3,adobe photoshop + html + html5,13,13,,70000.0,True
+3,adobe photoshop + html + javascript,12,12,,70000.0,True
+3,adobe photoshop + html5 + javascript,10,10,,71250.0,True
+3,ajax + bootstrap + css3,10,10,,90000.0,True
+3,ajax + bootstrap + git,11,11,,80000.0,True
+3,ajax + bootstrap + html,11,11,,65250.0,True
+3,ajax + bootstrap + javascript,14,14,,72625.0,True
+3,ajax + css + git,18,18,,76975.0,True
+3,ajax + css + html,29,29,,60000.0,True
+3,ajax + css + html5,11,11,,130000.0,True
+3,ajax + css + jquery,16,16,,53275.0,True
+3,ajax + css3 + git,26,26,,71975.0,True
+3,ajax + css3 + html,19,19,,70000.0,True
+3,ajax + css3 + jquery,13,13,,75000.0,True
+3,ajax + css3 + php,11,11,,80000.0,True
+3,ajax + css3 + react,10,10,,71975.0,True
+3,ajax + css3 + sass,10,10,,90000.0,True
+3,ajax + css3 + typescript,10,10,,130000.0,True
+3,ajax + css3 + vue.js,10,10,,75000.0,True
+3,ajax + css3 + адаптивная верстка,12,12,,70000.0,True
+3,ajax + css3 + кроссбраузерная верстка,13,13,,70000.0,True
+3,ajax + git + html,29,29,,73950.0,True
+3,ajax + git + html5,25,25,,80000.0,True
+3,ajax + git + jquery,18,18,,77500.0,True
+3,ajax + git + vue,11,11,,100000.0,True
+3,ajax + git + vue.js,13,13,,100000.0,True
+3,ajax + git + адаптивная верстка,11,11,,70000.0,True
+3,ajax + git + кроссбраузерная верстка,12,12,,70000.0,True
+3,ajax + git + ооп,10,10,,65000.0,True
+3,ajax + html + html5,16,16,,76975.0,True
+3,ajax + html + jquery,21,21,,65000.0,True
+3,ajax + html + vue,13,13,,100000.0,True
+3,ajax + html + кроссбраузерная верстка,10,10,,70000.0,True
+3,ajax + html + ооп,11,11,,70000.0,True
+3,ajax + html5 + javascript,29,29,,80000.0,True
+3,ajax + html5 + jquery,13,13,,75000.0,True
+3,ajax + html5 + sass,11,11,,82650.0,True
+3,ajax + html5 + typescript,10,10,,130000.0,True
+3,ajax + html5 + vue.js,10,10,,75000.0,True
+3,ajax + html5 + адаптивная верстка,10,10,,67500.0,True
+3,ajax + html5 + кроссбраузерная верстка,12,12,,71975.0,True
+3,ajax + javascript + jquery,24,24,,69600.0,True
+3,ajax + javascript + react,12,12,,101975.0,True
+3,ajax + javascript + sass,10,10,,100000.0,True
+3,ajax + javascript + typescript,12,12,,130000.0,True
+3,ajax + javascript + vue,12,12,,115000.0,True
+3,ajax + javascript + vue.js,14,14,,91325.0,True
+3,ajax + javascript + адаптивная верстка,11,11,,70000.0,True
+3,ajax + javascript + кроссбраузерная верстка,13,13,,70000.0,True
+3,ajax + javascript + ооп,10,10,,71975.0,True
+3,ajax + адаптивная верстка + кроссбраузерная верстка,11,11,,70000.0,True
+3,android + dart + flutter,16,16,,120000.0,True
+3,android + dart + ios,16,16,,120000.0,True
+3,android + dart + web,14,14,,120000.0,True
+3,android + flutter + ios,17,17,,120000.0,True
+3,android + flutter + web,14,14,,120000.0,True
+3,android + ios + web,14,14,,120000.0,True
+3,angular + angularjs + git,13,13,,120000.0,True
+3,angular + angularjs + javascript,12,12,,117500.0,True
+3,angular + css + git,16,16,,120000.0,True
+3,angular + css + typescript,23,23,,205000.0,True
+3,angular + css3 + javascript,27,27,,150000.0,True
+3,angular + css3 + react,13,13,,120000.0,True
+3,angular + frontend + html,11,11,,120000.0,True
+3,angular + frontend + html5,10,10,,145000.0,True
+3,angular + frontend + java script,11,11,,135000.0,True
+3,angular + frontend + javascript,14,14,,137500.0,True
+3,angular + frontend + typescript,20,20,,150000.0,True
+3,angular + frontend + vue.js,10,10,,135000.0,True
+3,angular + git + html,17,17,,120000.0,True
+3,angular + git + rxjs,10,10,,200000.0,True
+3,angular + git + ооп,10,10,,175000.0,True
+3,angular + html + javascript,28,28,,147862.5,True
+3,angular + html + typescript,18,18,,147862.5,True
+3,angular + html5 + java script,10,10,,135000.0,True
+3,angular + html5 + javascript,27,27,,150000.0,True
+3,angular + html5 + react,14,14,,120000.0,True
+3,angular + java script + typescript,13,13,,135000.0,True
+3,angular + javascript + react,20,20,,130500.0,True
+3,angular + ngrx + rxjs,11,11,,200000.0,True
+3,angular + react + typescript,22,22,,145000.0,True
+3,angular + rxjs + typescript,20,20,,209725.0,True
+3,angular + typescript + webpack,12,12,,225000.0,True
+3,angularjs + css + git,20,20,,100000.0,True
+3,angularjs + css + html,18,18,,90000.0,True
+3,angularjs + css + html5,10,10,,150000.0,True
+3,angularjs + css + javascript,24,24,,130000.0,True
+3,angularjs + css + typescript,12,12,,150000.0,True
+3,angularjs + css3 + frontend,10,10,,195000.0,True
+3,angularjs + css3 + git,25,25,,150000.0,True
+3,angularjs + css3 + typescript,24,24,,150000.0,True
+3,angularjs + frontend + javascript,15,15,,150000.0,True
+3,angularjs + frontend + typescript,13,13,,195000.0,True
+3,angularjs + frontend + кроссбраузерная верстка,10,10,,195000.0,True
+3,angularjs + git + html,16,16,,90000.0,True
+3,angularjs + git + html5,26,26,,150000.0,True
+3,angularjs + git + react,13,13,,120000.0,True
+3,angularjs + git + typescript,25,25,,150000.0,True
+3,angularjs + html + javascript,18,18,,100000.0,True
+3,angularjs + html + typescript,12,12,,110000.0,True
+3,angularjs + html5 + typescript,25,25,,190000.0,True
+3,angularjs + javascript + react,18,18,,115000.0,True
+3,angularjs + javascript + spa,11,11,,195000.0,True
+3,angularjs + javascript + vue.js,13,13,,85000.0,True
+3,angularjs + javascript + кроссбраузерная верстка,11,11,,195000.0,True
+3,angularjs + scss + typescript,10,10,,150000.0,True
+3,api + bootstrap + git,10,10,,147862.5,True
+3,api + bootstrap + javascript,11,11,,130000.0,True
+3,api + css + git,26,26,,122500.0,True
+3,api + css + html,20,20,,125000.0,True
+3,api + css + html5,11,11,,130000.0,True
+3,api + css + javascript,26,26,,95000.0,True
+3,api + css + react,15,15,,110000.0,True
+3,api + css + typescript,15,15,,140000.0,True
+3,api + css3 + frontend,10,10,,80000.0,True
+3,api + css3 + git,25,25,,80000.0,True
+3,api + css3 + html,13,13,,120000.0,True
+3,api + css3 + html5,25,25,,80000.0,True
+3,api + css3 + javascript,29,29,,104400.0,True
+3,api + css3 + react,10,10,,92200.0,True
+3,api + css3 + rest,13,13,,65000.0,True
+3,api + css3 + typescript,13,13,,104400.0,True
+3,api + css3 + vue.js,14,14,,80000.0,True
+3,api + css3 + адаптивная верстка,11,11,,80000.0,True
+3,api + frontend + git,27,27,,110000.0,True
+3,api + frontend + html,12,12,,109000.0,True
+3,api + frontend + html5,16,16,,102200.0,True
+3,api + frontend + javascript,23,23,,104400.0,True
+3,api + frontend + js,14,14,,99700.0,True
+3,api + frontend + react,14,14,,90000.0,True
+3,api + frontend + redux,10,10,,95000.0,True
+3,api + frontend + rest,10,10,,102200.0,True
+3,api + frontend + rest api,10,10,,96500.0,True
+3,api + frontend + typescript,13,13,,108000.0,True
+3,api + frontend + vue,15,15,,140000.0,True
+3,api + frontend + vue.js,15,15,,150000.0,True
+3,api + frontend + кроссбраузерная верстка,10,10,,102200.0,True
+3,api + git + html,28,28,,127500.0,True
+3,api + git + html5,29,29,,80000.0,True
+3,api + git + js,19,19,,104400.0,True
+3,api + git + php,10,10,,85000.0,True
+3,api + git + react,25,25,,108000.0,True
+3,api + git + redux,12,12,,95000.0,True
+3,api + git + rest,15,15,,70000.0,True
+3,api + git + rest api,15,15,,138823.8,True
+3,api + git + typescript,28,28,,122500.0,True
+3,api + git + vue,19,19,,140000.0,True
+3,api + git + vue.js,23,23,,140000.0,True
+3,api + git + vuejs,15,15,,130000.0,True
+3,api + git + webpack,12,12,,140000.0,True
+3,api + git + адаптивная верстка,13,13,,104400.0,True
+3,api + git + кроссбраузерная верстка,11,11,,108000.0,True
+3,api + html + html5,11,11,,145725.0,True
+3,api + html + js,12,12,,117500.0,True
+3,api + html + react,18,18,,117500.0,True
+3,api + html + redux,10,10,,101500.0,True
+3,api + html + rest,10,10,,94000.0,True
+3,api + html + typescript,19,19,,140000.0,True
+3,api + html + vuejs,10,10,,140000.0,True
+3,api + html5 + react,15,15,,108000.0,True
+3,api + html5 + rest,15,15,,80000.0,True
+3,api + html5 + typescript,16,16,,121500.0,True
+3,api + html5 + vue.js,14,14,,80000.0,True
+3,api + html5 + адаптивная верстка,13,13,,104400.0,True
+3,api + html5 + кроссбраузерная верстка,10,10,,106200.0,True
+3,api + javascript + js,18,18,,109000.0,True
+3,api + javascript + node.js,10,10,,122500.0,True
+3,api + javascript + php,13,13,,85000.0,True
+3,api + javascript + reactjs,10,10,,116500.0,True
+3,api + javascript + redux,16,16,,101500.0,True
+3,api + javascript + rest,18,18,,102200.0,True
+3,api + javascript + rest api,16,16,,140000.0,True
+3,api + javascript + vue,18,18,,82500.0,True
+3,api + javascript + vue.js,21,21,,130000.0,True
+3,api + javascript + vuejs,14,14,,140000.0,True
+3,api + javascript + webpack,10,10,,140000.0,True
+3,api + javascript + адаптивная верстка,12,12,,106200.0,True
+3,api + javascript + кроссбраузерная верстка,12,12,,92500.0,True
+3,api + js + react,10,10,,82500.0,True
+3,api + js + typescript,10,10,,106200.0,True
+3,api + react + redux,18,18,,109000.0,True
+3,api + react + rest api,13,13,,104400.0,True
+3,api + react + typescript,17,17,,138823.8,True
+3,api + redux + typescript,10,10,,101500.0,True
+3,api + rest + typescript,10,10,,106200.0,True
+3,api + rest + vue.js,11,11,,80000.0,True
+3,api + typescript + vue.js,11,11,,70000.0,True
+3,api + vue + vue.js,13,13,,140000.0,True
+3,api + адаптивная верстка + кроссбраузерная верстка,11,11,,120000.0,True
+3,atlassian jira + git + javascript,19,19,,200000.0,True
+3,atlassian jira + git + postgresql,10,10,,230000.0,True
+3,atlassian jira + git + react,17,17,,230000.0,True
+3,atlassian jira + git + rest,10,10,,230000.0,True
+3,atlassian jira + git + scrum,10,10,,230000.0,True
+3,atlassian jira + javascript + postgresql,10,10,,230000.0,True
+3,atlassian jira + javascript + react,17,17,,230000.0,True
+3,atlassian jira + javascript + rest,10,10,,230000.0,True
+3,atlassian jira + javascript + scrum,10,10,,230000.0,True
+3,atlassian jira + react + rest,10,10,,230000.0,True
+3,atlassian jira + react + scrum,10,10,,230000.0,True
+3,atlassian jira + rest + scrum,10,10,,230000.0,True
+3,axios + javascript + react,12,12,,200000.0,True
+3,axios + javascript + redux,12,12,,200000.0,True
+3,axios + javascript + typescript,13,13,,200000.0,True
+3,axios + javascript + webpack,13,13,,200000.0,True
+3,axios + react + redux,13,13,,200000.0,True
+3,axios + react + typescript,11,11,,200000.0,True
+3,axios + react + webpack,11,11,,200000.0,True
+3,axios + redux + typescript,11,11,,200000.0,True
+3,axios + redux + webpack,11,11,,200000.0,True
+3,axios + typescript + webpack,10,10,,200000.0,True
+3,bem + css3 + html5,11,11,,80000.0,True
+3,bem + git + html5,11,11,,85000.0,True
+3,bem + git + javascript,14,14,,92500.0,True
+3,bem + html + html5,10,10,,80000.0,True
+3,bem + html5 + javascript,13,13,,85000.0,True
+3,bem + javascript + react,13,13,,110000.0,True
+3,bem + javascript + typescript,11,11,,120000.0,True
+3,bem + javascript + webpack,10,10,,105000.0,True
+3,bootstrap + css + css3,23,23,,70000.0,True
+3,bootstrap + css + html5,20,20,,72500.0,True
+3,bootstrap + css + jquery,12,12,,70000.0,True
+3,bootstrap + css + typescript,11,11,,160000.0,True
+3,bootstrap + css + кроссбраузерная верстка,10,10,,70000.0,True
+3,bootstrap + css3 + figma,10,10,,75000.0,True
+3,bootstrap + css3 + java script,10,10,,90130.5,True
+3,bootstrap + css3 + jquery,23,23,,70000.0,True
+3,bootstrap + css3 + php,12,12,,70000.0,True
+3,bootstrap + css3 + react,13,13,,100000.0,True
+3,bootstrap + css3 + typescript,15,15,,150000.0,True
+3,bootstrap + css3 + vue.js,17,17,,120000.0,True
+3,bootstrap + css3 + vuejs,10,10,,122500.0,True
+3,bootstrap + css3 + адаптивная верстка,20,20,,70000.0,True
+3,bootstrap + css3 + кроссбраузерная верстка,19,19,,70000.0,True
+3,bootstrap + figma + git,11,11,,100000.0,True
+3,bootstrap + figma + html,11,11,,80000.0,True
+3,bootstrap + figma + javascript,13,13,,80000.0,True
+3,bootstrap + frontend + html,11,11,,105000.0,True
+3,bootstrap + frontend + javascript,12,12,,102500.0,True
+3,bootstrap + git + jquery,19,19,,70000.0,True
+3,bootstrap + git + php,14,14,,120000.0,True
+3,bootstrap + git + react,15,15,,115000.0,True
+3,bootstrap + git + typescript,19,19,,145725.0,True
+3,bootstrap + git + vue,10,10,,142500.0,True
+3,bootstrap + git + vue.js,15,15,,120000.0,True
+3,bootstrap + git + vuejs,13,13,,120000.0,True
+3,bootstrap + git + адаптивная верстка,16,16,,75000.0,True
+3,bootstrap + git + кроссбраузерная верстка,15,15,,70000.0,True
+3,bootstrap + html + html5,27,27,,70000.0,True
+3,bootstrap + html + jquery,26,26,,75000.0,True
+3,bootstrap + html + mysql,11,11,,120000.0,True
+3,bootstrap + html + node.js,10,10,,105000.0,True
+3,bootstrap + html + php,15,15,,120000.0,True
+3,bootstrap + html + react,13,13,,135000.0,True
+3,bootstrap + html + typescript,13,13,,135000.0,True
+3,bootstrap + html + vue,10,10,,119700.0,True
+3,bootstrap + html + vue.js,14,14,,112500.0,True
+3,bootstrap + html + vuejs,12,12,,127500.0,True
+3,bootstrap + html + адаптивная верстка,19,19,,80000.0,True
+3,bootstrap + html + кроссбраузерная верстка,19,19,,70000.0,True
+3,bootstrap + html5 + jquery,20,20,,70000.0,True
+3,bootstrap + html5 + php,11,11,,70000.0,True
+3,bootstrap + html5 + typescript,12,12,,147862.5,True
+3,bootstrap + html5 + vue.js,11,11,,80000.0,True
+3,bootstrap + html5 + адаптивная верстка,18,18,,69800.0,True
+3,bootstrap + html5 + кроссбраузерная верстка,18,18,,70000.0,True
+3,bootstrap + java script + javascript,10,10,,100000.0,True
+3,bootstrap + javascript + jquery,25,25,,80000.0,True
+3,bootstrap + javascript + php,17,17,,100000.0,True
+3,bootstrap + javascript + react,18,18,,110000.0,True
+3,bootstrap + javascript + sass,10,10,,180000.0,True
+3,bootstrap + javascript + typescript,21,21,,130000.0,True
+3,bootstrap + javascript + vue,12,12,,132500.0,True
+3,bootstrap + javascript + vue.js,23,23,,120000.0,True
+3,bootstrap + javascript + vuejs,17,17,,120000.0,True
+3,bootstrap + javascript + адаптивная верстка,22,22,,75000.0,True
+3,bootstrap + javascript + кроссбраузерная верстка,20,20,,70000.0,True
+3,bootstrap + jquery + php,10,10,,70000.0,True
+3,bootstrap + jquery + адаптивная верстка,13,13,,69600.0,True
+3,bootstrap + jquery + кроссбраузерная верстка,14,14,,69800.0,True
+3,bootstrap + vue.js + адаптивная верстка,11,11,,80000.0,True
+3,bootstrap + адаптивная верстка + кроссбраузерная верстка,17,17,,70000.0,True
+3,ci/cd + javascript + typescript,13,13,,230000.0,True
+3,cms wordpress + css + html,10,10,,69600.0,True
+3,cms wordpress + css + javascript,11,11,,69600.0,True
+3,cms wordpress + css3 + html5,10,10,,70000.0,True
+3,cms wordpress + css3 + javascript,11,11,,70000.0,True
+3,cms wordpress + git + javascript,10,10,,60000.0,True
+3,cms wordpress + html + javascript,12,12,,69600.0,True
+3,cms wordpress + html5 + javascript,11,11,,70000.0,True
+3,cms wordpress + javascript + php,12,12,,69600.0,True
+3,css + css3 + es6,10,10,,125000.0,True
+3,css + css3 + figma,20,20,,77500.0,True
+3,css + css3 + gulp,12,12,,85000.0,True
+3,css + css3 + less,16,16,,130000.0,True
+3,css + css3 + php,15,15,,70000.0,True
+3,css + css3 + react native,12,12,,120000.0,True
+3,css + css3 + react.js,17,17,,108750.0,True
+3,css + css3 + redux,21,21,,120000.0,True
+3,css + css3 + sass,22,22,,85000.0,True
+3,css + css3 + scss,13,13,,108750.0,True
+3,css + css3 + vue,19,19,,85000.0,True
+3,css + css3 + vue.js,17,17,,90000.0,True
+3,css + css3 + адаптивная верстка,16,16,,72500.0,True
+3,css + css3 + кроссбраузерная верстка,25,25,,70000.0,True
+3,css + docker + git,18,18,,147862.5,True
+3,css + docker + html,24,24,,190000.0,True
+3,css + docker + javascript,24,24,,200000.0,True
+3,css + docker + node.js,12,12,,433442.92500000005,True
+3,css + docker + typescript,12,12,,172500.0,True
+3,css + docker + vue.js,13,13,,432238.95,True
+3,css + es6 + git,13,13,,130000.0,True
+3,css + es6 + html,21,21,,120000.0,True
+3,css + es6 + html5,12,12,,122500.0,True
+3,css + es6 + javascript,21,21,,122500.0,True
+3,css + es6 + react,12,12,,140000.0,True
+3,css + es6 + typescript,13,13,,120000.0,True
+3,css + figma + html5,23,23,,85000.0,True
+3,css + figma + jquery,16,16,,75000.0,True
+3,css + figma + react,16,16,,93500.0,True
+3,css + figma + sass,16,16,,85000.0,True
+3,css + figma + typescript,19,19,,175000.0,True
+3,css + figma + vuejs,11,11,,200000.0,True
+3,css + figma + webpack,13,13,,140000.0,True
+3,css + figma + адаптивная верстка,11,11,,85000.0,True
+3,css + figma + кроссбраузерная верстка,14,14,,80000.0,True
+3,css + frontend + html5,18,18,,104375.0,True
+3,css + frontend + js,18,18,,92500.0,True
+3,css + frontend + react,21,21,,95000.0,True
+3,css + frontend + reactjs,10,10,,130000.0,True
+3,css + frontend + redux,11,11,,85000.0,True
+3,css + frontend + typescript,25,25,,160000.0,True
+3,css + frontend + vue.js,19,19,,100000.0,True
+3,css + frontend + webpack,10,10,,90000.0,True
+3,css + frontend + работа в команде,10,10,,85000.0,True
+3,css + git + graphql,10,10,,115000.0,True
+3,css + git + gulp,13,13,,85000.0,True
+3,css + git + html/css,12,12,,122500.0,True
+3,css + git + java script,18,18,,110000.0,True
+3,css + git + js,26,26,,90000.0,True
+3,css + git + less,21,21,,130000.0,True
+3,css + git + linux,22,22,,70450.0,True
+3,css + git + mysql,18,18,,120000.0,True
+3,css + git + next.js,14,14,,106575.0,True
+3,css + git + nextjs,11,11,,120000.0,True
+3,css + git + node.js,20,20,,115000.0,True
+3,css + git + nuxt.js,17,17,,100000.0,True
+3,css + git + php,19,19,,73950.0,True
+3,css + git + reactjs,13,13,,125000.0,True
+3,css + git + rest,10,10,,145000.0,True
+3,css + git + spa,13,13,,140000.0,True
+3,css + git + sql,12,12,,72500.0,True
+3,css + git + vuejs,24,24,,120000.0,True
+3,css + git + адаптивная верстка,27,27,,85000.0,True
+3,css + git + верстка,11,11,,90000.0,True
+3,css + git + работа в команде,19,19,,85000.0,True
+3,css + git + разработка по,12,12,,100000.0,True
+3,css + graphql + html,10,10,,109050.0,True
+3,css + graphql + javascript,13,13,,115000.0,True
+3,css + gulp + html,14,14,,112100.0,True
+3,css + gulp + html5,12,12,,85000.0,True
+3,css + gulp + javascript,16,16,,115000.0,True
+3,css + html + html/css,10,10,,73750.0,True
+3,css + html + java script,17,17,,100000.0,True
+3,css + html + json api,11,11,,130000.0,True
+3,css + html + laravel,11,11,,120000.0,True
+3,css + html + less,22,22,,110000.0,True
+3,css + html + linux,20,20,,70450.0,True
+3,css + html + next.js,18,18,,90000.0,True
+3,css + html + nextjs,10,10,,115000.0,True
+3,css + html + nuxt,11,11,,120000.0,True
+3,css + html + nuxt.js,14,14,,85000.0,True
+3,css + html + postgresql,12,12,,105000.0,True
+3,css + html + react native,23,23,,110000.0,True
+3,css + html + reactjs,16,16,,112500.0,True
+3,css + html + rest,20,20,,130000.0,True
+3,css + html + spa,15,15,,150000.0,True
+3,css + html + sql,22,22,,72210.0,True
+3,css + html + stylus,14,14,,115000.0,True
+3,css + html + vuejs,19,19,,120000.0,True
+3,css + html + vuex,11,11,,130000.0,True
+3,css + html + веб-программирование,26,26,,100000.0,True
+3,css + html + верстка,14,14,,110000.0,True
+3,css + html + работа в команде,19,19,,70000.0,True
+3,css + html/css + java script,10,10,,175000.0,True
+3,css + html/css + javascript,15,15,,105000.0,True
+3,css + html5 + java script,15,15,,120000.0,True
+3,css + html5 + js,15,15,,100050.0,True
+3,css + html5 + less,18,18,,130000.0,True
+3,css + html5 + linux,12,12,,70450.0,True
+3,css + html5 + node.js,11,11,,115000.0,True
+3,css + html5 + nuxt.js,11,11,,110000.0,True
+3,css + html5 + php,19,19,,70000.0,True
+3,css + html5 + react.js,25,25,,100000.0,True
+3,css + html5 + redux,20,20,,122500.0,True
+3,css + html5 + rest api,13,13,,120000.0,True
+3,css + html5 + scss,22,22,,108750.0,True
+3,css + html5 + vue,27,27,,85000.0,True
+3,css + html5 + vuejs,10,10,,90025.0,True
+3,css + html5 + webpack,14,14,,85000.0,True
+3,css + html5 + адаптивная верстка,19,19,,75000.0,True
+3,css + html5 + кроссбраузерная верстка,27,27,,73950.0,True
+3,css + html5 + ооп,12,12,,77500.0,True
+3,css + html5 + работа в команде,12,12,,77500.0,True
+3,css + java script + javascript,12,12,,102500.0,True
+3,css + java script + js,12,12,,175000.0,True
+3,css + java script + react,12,12,,100000.0,True
+3,css + java script + react.js,13,13,,121800.0,True
+3,css + java script + typescript,14,14,,152500.0,True
+3,css + javascript + laravel,12,12,,120000.0,True
+3,css + javascript + linux,24,24,,80000.0,True
+3,css + javascript + mysql,29,29,,105000.0,True
+3,css + javascript + next.js,15,15,,90000.0,True
+3,css + javascript + nextjs,10,10,,115000.0,True
+3,css + javascript + nuxt,11,11,,120000.0,True
+3,css + javascript + nuxt.js,23,23,,105000.0,True
+3,css + javascript + postgresql,11,11,,105000.0,True
+3,css + javascript + react native,23,23,,110000.0,True
+3,css + javascript + reactjs,18,18,,125000.0,True
+3,css + javascript + rest,16,16,,160000.0,True
+3,css + javascript + rxjs,11,11,,217500.0,True
+3,css + javascript + spa,14,14,,157500.0,True
+3,css + javascript + sql,21,21,,72210.0,True
+3,css + javascript + stylus,15,15,,120000.0,True
+3,css + javascript + vue2,10,10,,90000.0,True
+3,css + javascript + vuex,10,10,,125000.0,True
+3,css + javascript + wordpress,11,11,,70000.0,True
+3,css + javascript + адаптивная верстка,29,29,,85000.0,True
+3,css + javascript + веб-программирование,20,20,,72210.0,True
+3,css + javascript + верстка,11,11,,90000.0,True
+3,css + javascript + работа в команде,21,21,,85000.0,True
+3,css + javascript + разработка по,19,19,,205000.0,True
+3,css + jquery + php,13,13,,70000.0,True
+3,css + jquery + react,11,11,,73950.0,True
+3,css + jquery + react.js,12,12,,108750.0,True
+3,css + jquery + sass,17,17,,85000.0,True
+3,css + jquery + vue,15,15,,108750.0,True
+3,css + jquery + vue.js,14,14,,108750.0,True
+3,css + jquery + адаптивная верстка,15,15,,70000.0,True
+3,css + jquery + кроссбраузерная верстка,20,20,,70000.0,True
+3,css + js + react,29,29,,90000.0,True
+3,css + js + react.js,12,12,,167500.0,True
+3,css + js + redux,10,10,,90000.0,True
+3,css + js + typescript,20,20,,105000.0,True
+3,css + js + vue.js,12,12,,92500.0,True
+3,css + js + webpack,12,12,,90000.0,True
+3,css + js + веб-программирование,11,11,,100000.0,True
+3,css + laravel + php,10,10,,116000.0,True
+3,css + less + react,20,20,,110000.0,True
+3,css + less + sass,26,26,,130000.0,True
+3,css + less + typescript,27,27,,121800.0,True
+3,css + linux + typescript,12,12,,120000.0,True
+3,css + mysql + php,16,16,,84800.0,True
+3,css + mysql + react,10,10,,127500.0,True
+3,css + next.js + react,17,17,,108750.0,True
+3,css + next.js + typescript,14,14,,123400.0,True
+3,css + nextjs + react,10,10,,115000.0,True
+3,css + node.js + react,14,14,,151125.0,True
+3,css + node.js + typescript,19,19,,200000.0,True
+3,css + node.js + vue.js,16,16,,225000.0,True
+3,css + nuxt.js + vue.js,20,20,,102500.0,True
+3,css + nuxt.js + работа в команде,10,10,,105000.0,True
+3,css + php + react,13,13,,100000.0,True
+3,css + react + react native,24,24,,110000.0,True
+3,css + react + react.js,18,18,,110000.0,True
+3,css + react + rest api,24,24,,140000.0,True
+3,css + react + sass,27,27,,130000.0,True
+3,css + react + scss,17,17,,120000.0,True
+3,css + react + spa,10,10,,157500.0,True
+3,css + react + stylus,12,12,,110000.0,True
+3,css + react + vue,16,16,,88500.0,True
+3,css + react + адаптивная верстка,16,16,,86000.0,True
+3,css + react + кроссбраузерная верстка,17,17,,85000.0,True
+3,css + react + ооп,14,14,,125000.0,True
+3,css + react native + redux,15,15,,125000.0,True
+3,css + react native + typescript,24,24,,110000.0,True
+3,css + react.js + typescript,21,21,,121800.0,True
+3,css + react.js + vue.js,21,21,,105000.0,True
+3,css + redux + rest api,12,12,,145000.0,True
+3,css + redux + sass,10,10,,102500.0,True
+3,css + redux + webpack,20,20,,106550.0,True
+3,css + rest + typescript,13,13,,200000.0,True
+3,css + rest api + typescript,29,29,,140000.0,True
+3,css + rest api + webpack,10,10,,140000.0,True
+3,css + rxjs + typescript,12,12,,217500.0,True
+3,css + sass + webpack,14,14,,116000.0,True
+3,css + sass + адаптивная верстка,15,15,,85000.0,True
+3,css + sass + кроссбраузерная верстка,15,15,,80000.0,True
+3,css + scss + typescript,27,27,,130000.0,True
+3,css + scss + vue,11,11,,108750.0,True
+3,css + scss + webpack,10,10,,125000.0,True
+3,css + spa + typescript,10,10,,157500.0,True
+3,css + stylus + typescript,13,13,,110000.0,True
+3,css + typescript + vue,15,15,,150000.0,True
+3,css + typescript + vue.js,20,20,,150000.0,True
+3,css + typescript + адаптивная верстка,11,11,,125000.0,True
+3,css + typescript + ооп,16,16,,130000.0,True
+3,css + typescript + разработка по,12,12,,205000.0,True
+3,css + vue + vue.js,13,13,,108750.0,True
+3,css + vue.js + веб-программирование,11,11,,72210.0,True
+3,css + vue.js + работа в команде,12,12,,102500.0,True
+3,css + адаптивная верстка + кроссбраузерная верстка,25,25,,85000.0,True
+3,css3 + docker + git,14,14,,110000.0,True
+3,css3 + docker + html5,19,19,,104400.0,True
+3,css3 + docker + javascript,16,16,,120000.0,True
+3,css3 + docker + react,10,10,,104400.0,True
+3,css3 + docker + typescript,10,10,,119625.0,True
+3,css3 + es6 + html,13,13,,130000.0,True
+3,css3 + es6 + html5,29,29,,110000.0,True
+3,css3 + es6 + javascript,29,29,,120000.0,True
+3,css3 + es6 + react,15,15,,120000.0,True
+3,css3 + es6 + rest api,11,11,,130000.0,True
+3,css3 + es6 + typescript,16,16,,130000.0,True
+3,css3 + es6 + webpack,13,13,,110000.0,True
+3,css3 + figma + html,28,28,,65450.0,True
+3,css3 + figma + java script,11,11,,150000.0,True
+3,css3 + figma + jquery,18,18,,75000.0,True
+3,css3 + figma + react,13,13,,70000.0,True
+3,css3 + figma + sass,16,16,,67500.0,True
+3,css3 + figma + typescript,17,17,,138823.8,True
+3,css3 + figma + vue.js,14,14,,83825.0,True
+3,css3 + figma + webpack,10,10,,85000.0,True
+3,css3 + figma + адаптивная верстка,16,16,,72500.0,True
+3,css3 + figma + кроссбраузерная верстка,22,22,,65000.0,True
+3,css3 + flex + git,13,13,,150000.0,True
+3,css3 + flex + grid,12,12,,150000.0,True
+3,css3 + flex + html5,14,14,,125000.0,True
+3,css3 + flex + javascript,14,14,,125000.0,True
+3,css3 + frontend + github,10,10,,120000.0,True
+3,css3 + frontend + html,25,25,,130000.0,True
+3,css3 + frontend + java script,19,19,,120000.0,True
+3,css3 + frontend + jquery,14,14,,87500.0,True
+3,css3 + frontend + js,17,17,,120000.0,True
+3,css3 + frontend + node.js,10,10,,145000.0,True
+3,css3 + frontend + react,28,28,,127500.0,True
+3,css3 + frontend + rest,11,11,,80000.0,True
+3,css3 + frontend + rest api,10,10,,145000.0,True
+3,css3 + frontend + spa,19,19,,195000.0,True
+3,css3 + frontend + vue,15,15,,120000.0,True
+3,css3 + frontend + vue.js,27,27,,120000.0,True
+3,css3 + frontend + webpack,14,14,,104400.0,True
+3,css3 + frontend + адаптивная верстка,20,20,,150000.0,True
+3,css3 + frontend + кроссбраузерная верстка,16,16,,172500.0,True
+3,css3 + git + grid,12,12,,150000.0,True
+3,css3 + git + gulp,21,21,,110000.0,True
+3,css3 + git + java script,26,26,,112200.0,True
+3,css3 + git + jest,11,11,,150000.0,True
+3,css3 + git + less,20,20,,125000.0,True
+3,css3 + git + linux,14,14,,70450.0,True
+3,css3 + git + mysql,11,11,,70000.0,True
+3,css3 + git + ngrx,10,10,,150000.0,True
+3,css3 + git + react.js,23,23,,145000.0,True
+3,css3 + git + reactjs,17,17,,125000.0,True
+3,css3 + git + scss,21,21,,100000.0,True
+3,css3 + git + spa,16,16,,90000.0,True
+3,css3 + git + vuejs,26,26,,117500.0,True
+3,css3 + git + vuex,11,11,,115000.0,True
+3,css3 + git + бэм,10,10,,110000.0,True
+3,css3 + git + валидная верстка,15,15,,82650.0,True
+3,css3 + git + ооп,14,14,,80000.0,True
+3,css3 + github + html5,12,12,,120000.0,True
+3,css3 + github + react,11,11,,120000.0,True
+3,css3 + gitlab + html5,10,10,,112500.0,True
+3,css3 + gitlab + javascript,10,10,,115000.0,True
+3,css3 + grid + html5,12,12,,150000.0,True
+3,css3 + grid + javascript,12,12,,150000.0,True
+3,css3 + gulp + html,12,12,,85000.0,True
+3,css3 + gulp + html5,25,25,,110000.0,True
+3,css3 + gulp + javascript,25,25,,110000.0,True
+3,css3 + gulp + sass,17,17,,110000.0,True
+3,css3 + gulp + webpack,13,13,,115000.0,True
+3,css3 + html + html-верстка,14,14,,63750.0,True
+3,css3 + html + java script,15,15,,100261.0,True
+3,css3 + html + js,17,17,,140000.0,True
+3,css3 + html + less,11,11,,130000.0,True
+3,css3 + html + node.js,25,25,,150000.0,True
+3,css3 + html + php,26,26,,70000.0,True
+3,css3 + html + react native,13,13,,115000.0,True
+3,css3 + html + react.js,21,21,,120000.0,True
+3,css3 + html + reactjs,13,13,,125000.0,True
+3,css3 + html + redux,27,27,,125000.0,True
+3,css3 + html + rest api,20,20,,139600.0,True
+3,css3 + html + sass,25,25,,75000.0,True
+3,css3 + html + scss,13,13,,108750.0,True
+3,css3 + html + vuejs,15,15,,139200.0,True
+3,css3 + html + webpack,21,21,,139200.0,True
+3,css3 + html + валидная верстка,13,13,,70000.0,True
+3,css3 + html + веб-программирование,11,11,,67500.0,True
+3,css3 + html + верстка,13,13,,65000.0,True
+3,css3 + html-верстка + html5,12,12,,67500.0,True
+3,css3 + html-верстка + javascript,12,12,,67500.0,True
+3,css3 + html5 + jest,13,13,,150000.0,True
+3,css3 + html5 + json api,10,10,,140000.0,True
+3,css3 + html5 + less,28,28,,117500.0,True
+3,css3 + html5 + linux,17,17,,80000.0,True
+3,css3 + html5 + mobx,10,10,,225000.0,True
+3,css3 + html5 + mysql,15,15,,70000.0,True
+3,css3 + html5 + nextjs,10,10,,130000.0,True
+3,css3 + html5 + ngrx,10,10,,150000.0,True
+3,css3 + html5 + nuxt.js,14,14,,130000.0,True
+3,css3 + html5 + react.js,29,29,,108750.0,True
+3,css3 + html5 + reactjs,17,17,,110838.42,True
+3,css3 + html5 + spa,23,23,,170000.0,True
+3,css3 + html5 + vite,10,10,,100000.0,True
+3,css3 + html5 + vuejs,26,26,,110000.0,True
+3,css3 + html5 + английский язык,11,11,,130000.0,True
+3,css3 + html5 + бэм,12,12,,105000.0,True
+3,css3 + html5 + валидная верстка,20,20,,82650.0,True
+3,css3 + html5 + веб-программирование,19,19,,65000.0,True
+3,css3 + html5 + верстка,14,14,,67300.0,True
+3,css3 + html5 + ооп,18,18,,76975.0,True
+3,css3 + java script + javascript,22,22,,120000.0,True
+3,css3 + java script + js,17,17,,125000.0,True
+3,css3 + java script + react,15,15,,120000.0,True
+3,css3 + java script + typescript,21,21,,150000.0,True
+3,css3 + java script + vue.js,26,26,,122500.0,True
+3,css3 + javascript + jest,11,11,,150000.0,True
+3,css3 + javascript + less,28,28,,130000.0,True
+3,css3 + javascript + linux,13,13,,80000.0,True
+3,css3 + javascript + mobx,13,13,,200000.0,True
+3,css3 + javascript + mysql,14,14,,65450.0,True
+3,css3 + javascript + next.js,15,15,,120000.0,True
+3,css3 + javascript + nuxt.js,12,12,,132500.0,True
+3,css3 + javascript + postgresql,10,10,,120000.0,True
+3,css3 + javascript + react native,18,18,,115000.0,True
+3,css3 + javascript + reactjs,21,21,,125000.0,True
+3,css3 + javascript + spa,25,25,,170000.0,True
+3,css3 + javascript + vite,11,11,,100000.0,True
+3,css3 + javascript + vuex,12,12,,112500.0,True
+3,css3 + javascript + бэм,12,12,,105000.0,True
+3,css3 + javascript + валидная верстка,17,17,,82650.0,True
+3,css3 + javascript + веб-программирование,14,14,,64200.0,True
+3,css3 + javascript + верстка,13,13,,65000.0,True
+3,css3 + javascript + ооп,18,18,,76975.0,True
+3,css3 + javascript + оптимизация кода,10,10,,150000.0,True
+3,css3 + jest + typescript,10,10,,150000.0,True
+3,css3 + jquery + react,16,16,,76975.0,True
+3,css3 + jquery + sass,20,20,,77500.0,True
+3,css3 + jquery + typescript,10,10,,122500.0,True
+3,css3 + jquery + vue,13,13,,108750.0,True
+3,css3 + jquery + vue.js,20,20,,103125.0,True
+3,css3 + jquery + webpack,13,13,,100000.0,True
+3,css3 + jquery + адаптивная верстка,23,23,,70000.0,True
+3,css3 + jquery + валидная верстка,10,10,,70000.0,True
+3,css3 + jquery + кроссбраузерная верстка,29,29,,70000.0,True
+3,css3 + js + react,20,20,,120000.0,True
+3,css3 + js + react.js,10,10,,142500.0,True
+3,css3 + js + rest api,14,14,,137500.0,True
+3,css3 + js + typescript,22,22,,150000.0,True
+3,css3 + js + vue,12,12,,130000.0,True
+3,css3 + js + vue.js,16,16,,137500.0,True
+3,css3 + js + vuejs,10,10,,137500.0,True
+3,css3 + js + адаптивная верстка,13,13,,90000.0,True
+3,css3 + js + кроссбраузерная верстка,11,11,,140000.0,True
+3,css3 + less + react,10,10,,130000.0,True
+3,css3 + less + sass,22,22,,152500.0,True
+3,css3 + less + typescript,17,17,,175000.0,True
+3,css3 + mobx + react,10,10,,200000.0,True
+3,css3 + mobx + typescript,13,13,,200000.0,True
+3,css3 + next.js + typescript,10,10,,135000.0,True
+3,css3 + nextjs + react,10,10,,130000.0,True
+3,css3 + nextjs + typescript,10,10,,130000.0,True
+3,css3 + ngrx + typescript,11,11,,150000.0,True
+3,css3 + node.js + react,29,29,,140000.0,True
+3,css3 + node.js + rest api,10,10,,155000.0,True
+3,css3 + node.js + typescript,23,23,,150000.0,True
+3,css3 + node.js + vue.js,11,11,,150000.0,True
+3,css3 + nuxt.js + vue.js,13,13,,110000.0,True
+3,css3 + php + react,14,14,,71975.0,True
+3,css3 + php + vue.js,10,10,,120000.0,True
+3,css3 + php + адаптивная верстка,11,11,,70000.0,True
+3,css3 + php + кроссбраузерная верстка,12,12,,70000.0,True
+3,css3 + react + react native,18,18,,117500.0,True
+3,css3 + react + react.js,15,15,,120000.0,True
+3,css3 + react + reactjs,12,12,,107619.20999999999,True
+3,css3 + react + rest,23,23,,104400.0,True
+3,css3 + react + sass,15,15,,104400.0,True
+3,css3 + react + vue,16,16,,100000.0,True
+3,css3 + react + vue.js,25,25,,150000.0,True
+3,css3 + react + адаптивная верстка,19,19,,100000.0,True
+3,css3 + react + кроссбраузерная верстка,23,23,,73950.0,True
+3,css3 + react native + redux,12,12,,120000.0,True
+3,css3 + react native + typescript,14,14,,122500.0,True
+3,css3 + react.js + typescript,19,19,,150000.0,True
+3,css3 + redux + rest,10,10,,125000.0,True
+3,css3 + redux + rest api,16,16,,139200.0,True
+3,css3 + redux + webpack,13,13,,85000.0,True
+3,css3 + rest + typescript,20,20,,115000.0,True
+3,css3 + rest + vue.js,14,14,,60000.0,True
+3,css3 + rest api + vue,13,13,,175000.0,True
+3,css3 + rest api + webpack,15,15,,140000.0,True
+3,css3 + rxjs + typescript,10,10,,230000.0,True
+3,css3 + sass + scss,10,10,,75000.0,True
+3,css3 + sass + typescript,24,24,,152500.0,True
+3,css3 + sass + vue,14,14,,115000.0,True
+3,css3 + sass + vue.js,11,11,,115000.0,True
+3,css3 + sass + webpack,19,19,,125000.0,True
+3,css3 + sass + адаптивная верстка,18,18,,82500.0,True
+3,css3 + sass + кроссбраузерная верстка,24,24,,77500.0,True
+3,css3 + scss + typescript,20,20,,125000.0,True
+3,css3 + scss + vue,10,10,,125000.0,True
+3,css3 + scss + vue.js,12,12,,108750.0,True
+3,css3 + spa + typescript,15,15,,195000.0,True
+3,css3 + spa + vue.js,14,14,,83825.0,True
+3,css3 + spa + адаптивная верстка,11,11,,195000.0,True
+3,css3 + typescript + vue,26,26,,137500.0,True
+3,css3 + typescript + адаптивная верстка,26,26,,155000.0,True
+3,css3 + typescript + кроссбраузерная верстка,26,26,,162500.0,True
+3,css3 + vue + vue.js,24,24,,108750.0,True
+3,css3 + vue + vuex,10,10,,98500.0,True
+3,css3 + vue + webpack,18,18,,145000.0,True
+3,css3 + vue + адаптивная верстка,13,13,,80000.0,True
+3,css3 + vue + кроссбраузерная верстка,11,11,,70000.0,True
+3,css3 + vue.js + webpack,20,20,,150000.0,True
+3,css3 + vue.js + адаптивная верстка,24,24,,100000.0,True
+3,css3 + vue.js + валидная верстка,11,11,,82650.0,True
+3,css3 + vue.js + кроссбраузерная верстка,16,16,,100000.0,True
+3,css3 + vuejs + адаптивная верстка,11,11,,150000.0,True
+3,css3 + vuejs + кроссбраузерная верстка,10,10,,160000.0,True
+3,css3 + webpack + адаптивная верстка,12,12,,62500.0,True
+3,css3 + webpack + кроссбраузерная верстка,13,13,,140000.0,True
+3,css3 + адаптивная верстка + валидная верстка,13,13,,80000.0,True
+3,css3 + валидная верстка + кроссбраузерная верстка,14,14,,75000.0,True
+3,dart + flutter + ios,16,16,,120000.0,True
+3,dart + flutter + web,14,14,,120000.0,True
+3,dart + ios + web,14,14,,120000.0,True
+3,docker + figma + git,12,12,,153300.0,True
+3,docker + frontend + git,11,11,,75000.0,True
+3,docker + frontend + javascript,12,12,,112200.0,True
+3,docker + frontend + react,10,10,,104400.0,True
+3,docker + frontend + typescript,17,17,,160000.0,True
+3,docker + git + html,22,22,,142462.5,True
+3,docker + git + html5,18,18,,140287.5,True
+3,docker + git + react,24,24,,126150.0,True
+3,docker + git + reactjs,10,10,,169600.0,True
+3,docker + git + redux,16,16,,144600.0,True
+3,docker + git + rest api,10,10,,200000.0,True
+3,docker + git + vue.js,14,14,,100000.0,True
+3,docker + git + webpack,13,13,,200000.0,True
+3,docker + html + javascript,23,23,,200000.0,True
+3,docker + html + node.js,11,11,,434646.9,True
+3,docker + html + react,13,13,,139200.0,True
+3,docker + html + reactjs,10,10,,169600.0,True
+3,docker + html + redux,10,10,,130500.0,True
+3,docker + html + typescript,19,19,,156600.0,True
+3,docker + html + vue.js,12,12,,433442.92500000005,True
+3,docker + html5 + javascript,22,22,,132675.0,True
+3,docker + html5 + react,15,15,,120000.0,True
+3,docker + html5 + typescript,18,18,,151162.5,True
+3,docker + javascript + jest,10,10,,357539.80000000005,True
+3,docker + javascript + node.js,17,17,,400000.0,True
+3,docker + javascript + redux,20,20,,318583.33499999996,True
+3,docker + javascript + rest api,15,15,,200000.0,True
+3,docker + javascript + sass,16,16,,235500.0,True
+3,docker + javascript + scss,11,11,,104400.0,True
+3,docker + javascript + vue.js,22,22,,172500.0,True
+3,docker + javascript + webpack,26,26,,230000.0,True
+3,docker + jest + react,18,18,,130500.0,True
+3,docker + jest + redux,14,14,,245519.0,True
+3,docker + jest + typescript,15,15,,275000.0,True
+3,docker + jest + webpack,13,13,,351838.0,True
+3,docker + node.js + typescript,12,12,,250000.0,True
+3,docker + node.js + vue.js,10,10,,439930.80000000005,True
+3,docker + react + redux,25,25,,160000.0,True
+3,docker + react + rest api,14,14,,182500.0,True
+3,docker + react + sass,10,10,,357539.80000000005,True
+3,docker + react + webpack,19,19,,250000.0,True
+3,docker + reactjs + typescript,13,13,,200000.0,True
+3,docker + redux + typescript,25,25,,160000.0,True
+3,docker + redux + webpack,13,13,,362997.2,True
+3,docker + rest api + typescript,10,10,,210000.0,True
+3,docker + rest api + webpack,12,12,,205000.0,True
+3,docker + sass + typescript,16,16,,235500.0,True
+3,docker + sass + webpack,17,17,,210000.0,True
+3,docker + scss + typescript,13,13,,160000.0,True
+3,docker + scss + webpack,10,10,,160000.0,True
+3,docker + typescript + vue.js,13,13,,150000.0,True
+3,docker + typescript + webpack,22,22,,262500.0,True
+3,es6 + frontend + javascript,11,11,,150000.0,True
+3,es6 + git + html,14,14,,130000.0,True
+3,es6 + git + react,18,18,,130000.0,True
+3,es6 + git + redux,11,11,,130000.0,True
+3,es6 + git + rest api,12,12,,130000.0,True
+3,es6 + git + typescript,23,23,,138823.8,True
+3,es6 + git + webpack,16,16,,110000.0,True
+3,es6 + gulp + javascript,10,10,,120000.0,True
+3,es6 + html + html5,13,13,,122500.0,True
+3,es6 + html + javascript,24,24,,122500.0,True
+3,es6 + html + react,10,10,,125000.0,True
+3,es6 + html + typescript,15,15,,105000.0,True
+3,es6 + html5 + react,15,15,,120000.0,True
+3,es6 + html5 + rest api,10,10,,125000.0,True
+3,es6 + html5 + typescript,16,16,,130000.0,True
+3,es6 + html5 + webpack,13,13,,100000.0,True
+3,es6 + javascript + node.js,12,12,,131250.0,True
+3,es6 + javascript + react,21,21,,140000.0,True
+3,es6 + javascript + redux,14,14,,135000.0,True
+3,es6 + javascript + rest api,12,12,,134411.9,True
+3,es6 + javascript + sass,10,10,,110000.0,True
+3,es6 + javascript + typescript,28,28,,139411.9,True
+3,es6 + javascript + webpack,15,15,,120000.0,True
+3,es6 + node.js + typescript,10,10,,197500.0,True
+3,es6 + react + redux,10,10,,125000.0,True
+3,es6 + react + rest api,11,11,,130000.0,True
+3,es6 + react + typescript,18,18,,145000.0,True
+3,es6 + redux + typescript,11,11,,140000.0,True
+3,es6 + rest api + typescript,10,10,,134411.9,True
+3,es6 + typescript + webpack,10,10,,145000.0,True
+3,figma + frontend + git,15,15,,125000.0,True
+3,figma + frontend + javascript,13,13,,85000.0,True
+3,figma + git + gulp,10,10,,85000.0,True
+3,figma + git + java script,15,15,,138823.8,True
+3,figma + git + jquery,20,20,,80000.0,True
+3,figma + git + js,14,14,,147210.0,True
+3,figma + git + node.js,11,11,,150000.0,True
+3,figma + git + react.js,10,10,,158300.0,True
+3,figma + git + redux,11,11,,87000.0,True
+3,figma + git + rest api,12,12,,110000.0,True
+3,figma + git + sass,21,21,,85000.0,True
+3,figma + git + scss,12,12,,125000.0,True
+3,figma + git + vue,10,10,,137500.0,True
+3,figma + git + vue.js,15,15,,90000.0,True
+3,figma + git + vuejs,13,13,,200000.0,True
+3,figma + git + webpack,24,24,,125000.0,True
+3,figma + git + адаптивная верстка,17,17,,85000.0,True
+3,figma + git + кроссбраузерная верстка,23,23,,85000.0,True
+3,figma + gulp + javascript,11,11,,85000.0,True
+3,figma + html + html5,24,24,,77500.0,True
+3,figma + html + jquery,19,19,,75000.0,True
+3,figma + html + react,21,21,,87000.0,True
+3,figma + html + sass,18,18,,80000.0,True
+3,figma + html + typescript,10,10,,135000.0,True
+3,figma + html + vuejs,12,12,,212500.0,True
+3,figma + html + webpack,11,11,,135000.0,True
+3,figma + html + адаптивная верстка,16,16,,85000.0,True
+3,figma + html + кроссбраузерная верстка,22,22,,72500.0,True
+3,figma + html5 + java script,12,12,,144411.9,True
+3,figma + html5 + jquery,18,18,,77500.0,True
+3,figma + html5 + react,12,12,,92500.0,True
+3,figma + html5 + sass,16,16,,80000.0,True
+3,figma + html5 + typescript,22,22,,144411.9,True
+3,figma + html5 + vue.js,13,13,,82650.0,True
+3,figma + html5 + webpack,10,10,,85000.0,True
+3,figma + html5 + адаптивная верстка,17,17,,75000.0,True
+3,figma + html5 + валидная верстка,10,10,,82650.0,True
+3,figma + html5 + кроссбраузерная верстка,18,18,,75000.0,True
+3,figma + java script + typescript,11,11,,150000.0,True
+3,figma + javascript + jquery,18,18,,80000.0,True
+3,figma + javascript + js,13,13,,125000.0,True
+3,figma + javascript + react,28,28,,120250.0,True
+3,figma + javascript + redux,10,10,,120250.0,True
+3,figma + javascript + rest api,13,13,,120000.0,True
+3,figma + javascript + sass,17,17,,90000.0,True
+3,figma + javascript + scss,12,12,,125000.0,True
+3,figma + javascript + vue,10,10,,122500.0,True
+3,figma + javascript + vue.js,19,19,,90000.0,True
+3,figma + javascript + vuejs,17,17,,181755.42,True
+3,figma + javascript + webpack,25,25,,125000.0,True
+3,figma + javascript + адаптивная верстка,18,18,,85000.0,True
+3,figma + javascript + кроссбраузерная верстка,20,20,,85000.0,True
+3,figma + jquery + sass,12,12,,72500.0,True
+3,figma + jquery + адаптивная верстка,11,11,,75000.0,True
+3,figma + jquery + кроссбраузерная верстка,15,15,,75000.0,True
+3,figma + react + rest api,10,10,,85000.0,True
+3,figma + react + typescript,16,16,,134661.9,True
+3,figma + react + кроссбраузерная верстка,12,12,,65000.0,True
+3,figma + react.js + typescript,12,12,,200000.0,True
+3,figma + redux + typescript,11,11,,110000.0,True
+3,figma + sass + адаптивная верстка,10,10,,80000.0,True
+3,figma + sass + кроссбраузерная верстка,13,13,,60000.0,True
+3,figma + typescript + webpack,14,14,,160000.0,True
+3,figma + адаптивная верстка + кроссбраузерная верстка,19,19,,85000.0,True
+3,flex + git + grid,12,12,,150000.0,True
+3,flex + git + html5,14,14,,142500.0,True
+3,flex + git + javascript,15,15,,135000.0,True
+3,flex + grid + html5,12,12,,150000.0,True
+3,flex + grid + javascript,12,12,,150000.0,True
+3,flex + html5 + javascript,15,15,,135000.0,True
+3,flutter + ios + web,14,14,,120000.0,True
+3,frontend + git + java script,21,21,,120000.0,True
+3,frontend + git + jquery,18,18,,97500.0,True
+3,frontend + git + json api,10,10,,85000.0,True
+3,frontend + git + php,10,10,,85000.0,True
+3,frontend + git + react.js,15,15,,100000.0,True
+3,frontend + git + reactjs,15,15,,104400.0,True
+3,frontend + git + redux,22,22,,101500.0,True
+3,frontend + git + rest api,24,24,,127500.0,True
+3,frontend + git + scss,10,10,,125250.0,True
+3,frontend + git + spa,21,21,,100000.0,True
+3,frontend + git + vuejs,14,14,,110000.0,True
+3,frontend + git + vuex,10,10,,130500.0,True
+3,frontend + git + адаптивная верстка,19,19,,100000.0,True
+3,frontend + git + английский язык,11,11,,115000.0,True
+3,frontend + git + кроссбраузерная верстка,16,16,,100000.0,True
+3,frontend + git + ооп,11,11,,80000.0,True
+3,frontend + git + работа в команде,13,13,,85000.0,True
+3,frontend + github + html5,13,13,,120000.0,True
+3,frontend + github + java script,10,10,,150000.0,True
+3,frontend + github + react,11,11,,120000.0,True
+3,frontend + github + typescript,11,11,,150000.0,True
+3,frontend + github + vue.js,13,13,,150000.0,True
+3,frontend + html + html5,29,29,,108000.0,True
+3,frontend + html + java script,15,15,,85000.0,True
+3,frontend + html + jquery,18,18,,100000.0,True
+3,frontend + html + node.js,21,21,,150000.0,True
+3,frontend + html + react.js,14,14,,147266.995,True
+3,frontend + html + reactjs,17,17,,140000.0,True
+3,frontend + html + redux,15,15,,95000.0,True
+3,frontend + html + rest,16,16,,130000.0,True
+3,frontend + html + rest api,17,17,,150000.0,True
+3,frontend + html + vue,24,24,,120000.0,True
+3,frontend + html + webpack,27,27,,115000.0,True
+3,frontend + html + адаптивная верстка,19,19,,100000.0,True
+3,frontend + html + кроссбраузерная верстка,16,16,,100000.0,True
+3,frontend + html + работа в команде,12,12,,80000.0,True
+3,frontend + html5 + java script,25,25,,120000.0,True
+3,frontend + html5 + jquery,11,11,,80000.0,True
+3,frontend + html5 + js,23,23,,104400.0,True
+3,frontend + html5 + node.js,11,11,,140000.0,True
+3,frontend + html5 + reactjs,12,12,,149766.995,True
+3,frontend + html5 + redux,13,13,,104400.0,True
+3,frontend + html5 + rest,15,15,,108000.0,True
+3,frontend + html5 + rest api,13,13,,140000.0,True
+3,frontend + html5 + spa,18,18,,182500.0,True
+3,frontend + html5 + vue,19,19,,100000.0,True
+3,frontend + html5 + webpack,16,16,,85000.0,True
+3,frontend + html5 + адаптивная верстка,25,25,,100000.0,True
+3,frontend + html5 + кроссбраузерная верстка,22,22,,124000.0,True
+3,frontend + java script + javascript,23,23,,100000.0,True
+3,frontend + java script + js,23,23,,104400.0,True
+3,frontend + java script + react,15,15,,120000.0,True
+3,frontend + java script + typescript,28,28,,127500.0,True
+3,frontend + java script + vue,16,16,,110000.0,True
+3,frontend + javascript + jquery,18,18,,87500.0,True
+3,frontend + javascript + linux,10,10,,110000.0,True
+3,frontend + javascript + nuxt.js,10,10,,102500.0,True
+3,frontend + javascript + php,11,11,,80000.0,True
+3,frontend + javascript + redux,29,29,,110000.0,True
+3,frontend + javascript + rest,29,29,,135000.0,True
+3,frontend + javascript + rest api,28,28,,150000.0,True
+3,frontend + javascript + sass,12,12,,85000.0,True
+3,frontend + javascript + scss,14,14,,154766.995,True
+3,frontend + javascript + spa,26,26,,147500.0,True
+3,frontend + javascript + vuejs,16,16,,100000.0,True
+3,frontend + javascript + vuex,14,14,,105000.0,True
+3,frontend + javascript + адаптивная верстка,27,27,,108000.0,True
+3,frontend + javascript + английский язык,12,12,,115000.0,True
+3,frontend + javascript + веб-программирование,13,13,,100000.0,True
+3,frontend + javascript + кроссбраузерная верстка,27,27,,108000.0,True
+3,frontend + javascript + ооп,10,10,,80000.0,True
+3,frontend + javascript + работа в команде,12,12,,80000.0,True
+3,frontend + jquery + php,10,10,,75000.0,True
+3,frontend + jquery + vue,10,10,,87500.0,True
+3,frontend + jquery + vue.js,13,13,,75000.0,True
+3,frontend + js + node.js,18,18,,127500.0,True
+3,frontend + js + react,23,23,,104400.0,True
+3,frontend + js + react.js,10,10,,119700.0,True
+3,frontend + js + redux,10,10,,95000.0,True
+3,frontend + js + rest,15,15,,140000.0,True
+3,frontend + js + rest api,11,11,,150000.0,True
+3,frontend + js + spa,11,11,,110000.0,True
+3,frontend + js + vuex,10,10,,102500.0,True
+3,frontend + js + webpack,19,19,,108000.0,True
+3,frontend + js + адаптивная верстка,15,15,,85000.0,True
+3,frontend + js + кроссбраузерная верстка,14,14,,102200.0,True
+3,frontend + linux + vue.js,10,10,,120000.0,True
+3,frontend + node.js + react,17,17,,150000.0,True
+3,frontend + node.js + rest,13,13,,150000.0,True
+3,frontend + node.js + typescript,24,24,,155000.0,True
+3,frontend + node.js + vue,18,18,,127500.0,True
+3,frontend + node.js + vue.js,24,24,,146250.0,True
+3,frontend + node.js + webpack,12,12,,165000.0,True
+3,frontend + php + vue.js,10,10,,107500.0,True
+3,frontend + react + react.js,28,28,,240000.0,True
+3,frontend + react + reactjs,26,26,,210000.0,True
+3,frontend + react + rest,16,16,,125000.0,True
+3,frontend + react + rest api,21,21,,150000.0,True
+3,frontend + react + scss,10,10,,154766.995,True
+3,frontend + react + vue,11,11,,85000.0,True
+3,frontend + react + vue.js,19,19,,120000.0,True
+3,frontend + react + webpack,27,27,,115000.0,True
+3,frontend + react + адаптивная верстка,15,15,,90000.0,True
+3,frontend + react + кроссбраузерная верстка,12,12,,94700.0,True
+3,frontend + react.js + reactjs,16,16,,250000.0,True
+3,frontend + react.js + typescript,26,26,,250000.0,True
+3,frontend + reactjs + typescript,23,23,,250000.0,True
+3,frontend + redux + rest api,10,10,,146250.0,True
+3,frontend + redux + typescript,22,22,,154766.995,True
+3,frontend + redux + webpack,11,11,,104400.0,True
+3,frontend + rest + rest api,12,12,,130000.0,True
+3,frontend + rest + typescript,19,19,,135000.0,True
+3,frontend + rest + vue,11,11,,165000.0,True
+3,frontend + rest + vue.js,14,14,,150000.0,True
+3,frontend + rest + webpack,16,16,,127500.0,True
+3,frontend + rest api + typescript,19,19,,200000.0,True
+3,frontend + rest api + vue.js,10,10,,175000.0,True
+3,frontend + rest api + webpack,10,10,,205000.0,True
+3,frontend + rest api + адаптивная верстка,11,11,,150000.0,True
+3,frontend + sass + webpack,10,10,,155000.0,True
+3,frontend + scss + typescript,13,13,,160000.0,True
+3,frontend + scss + webpack,10,10,,160000.0,True
+3,frontend + spa + typescript,17,17,,195000.0,True
+3,frontend + spa + vue.js,12,12,,100000.0,True
+3,frontend + spa + адаптивная верстка,11,11,,195000.0,True
+3,frontend + typescript + vue,22,22,,130000.0,True
+3,frontend + typescript + vuex,10,10,,102500.0,True
+3,frontend + typescript + webpack,24,24,,155000.0,True
+3,frontend + typescript + адаптивная верстка,20,20,,195000.0,True
+3,frontend + typescript + кроссбраузерная верстка,15,15,,195000.0,True
+3,frontend + vue + vuex,11,11,,120000.0,True
+3,frontend + vue + webpack,11,11,,120000.0,True
+3,frontend + vue.js + vuex,16,16,,112500.0,True
+3,frontend + vue.js + webpack,20,20,,135000.0,True
+3,frontend + vue.js + адаптивная верстка,10,10,,82500.0,True
+3,frontend + webpack + адаптивная верстка,12,12,,85000.0,True
+3,frontend + webpack + кроссбраузерная верстка,10,10,,96500.0,True
+3,frontend + адаптивная верстка + кроссбраузерная верстка,22,22,,150000.0,True
+3,git + github + javascript,12,12,,125000.0,True
+3,git + graphql + html5,10,10,,115000.0,True
+3,git + graphql + javascript,16,16,,120900.0,True
+3,git + graphql + react,14,14,,130000.0,True
+3,git + graphql + typescript,13,13,,130000.0,True
+3,git + grid + html5,12,12,,150000.0,True
+3,git + grid + javascript,12,12,,150000.0,True
+3,git + gulp + html,14,14,,107500.0,True
+3,git + gulp + html5,21,21,,110000.0,True
+3,git + gulp + javascript,28,28,,112500.0,True
+3,git + gulp + jquery,11,11,,85000.0,True
+3,git + gulp + sass,18,18,,105000.0,True
+3,git + gulp + webpack,14,14,,112500.0,True
+3,git + html + java script,24,24,,110000.0,True
+3,git + html + json api,12,12,,125000.0,True
+3,git + html + laravel,11,11,,125000.0,True
+3,git + html + less,13,13,,120000.0,True
+3,git + html + linux,24,24,,95419.20999999999,True
+3,git + html + mysql,21,21,,110838.42,True
+3,git + html + next.js,12,12,,90000.0,True
+3,git + html + nextjs,16,16,,121800.0,True
+3,git + html + nuxt,10,10,,125000.0,True
+3,git + html + nuxt.js,11,11,,85000.0,True
+3,git + html + php,26,26,,76975.0,True
+3,git + html + react.js,26,26,,87000.0,True
+3,git + html + reactjs,22,22,,121800.0,True
+3,git + html + rest,26,26,,143950.0,True
+3,git + html + scss,27,27,,100000.0,True
+3,git + html + spa,15,15,,150000.0,True
+3,git + html + sql,24,24,,107500.0,True
+3,git + html + vuejs,28,28,,120000.0,True
+3,git + html + валидная верстка,10,10,,83500.0,True
+3,git + html + верстка,14,14,,90000.0,True
+3,git + html + работа в команде,16,16,,75000.0,True
+3,git + html/css + java script,12,12,,175000.0,True
+3,git + html/css + javascript,14,14,,140000.0,True
+3,git + html/css + typescript,10,10,,175000.0,True
+3,git + html5 + jest,12,12,,150000.0,True
+3,git + html5 + json api,12,12,,150000.0,True
+3,git + html5 + less,23,23,,130000.0,True
+3,git + html5 + linux,18,18,,80000.0,True
+3,git + html5 + mysql,11,11,,70000.0,True
+3,git + html5 + nuxt.js,17,17,,100000.0,True
+3,git + html5 + php,23,23,,73950.0,True
+3,git + html5 + react.js,28,28,,114700.0,True
+3,git + html5 + reactjs,21,21,,125000.0,True
+3,git + html5 + rxjs,10,10,,230000.0,True
+3,git + html5 + scrum,10,10,,142500.0,True
+3,git + html5 + spa,15,15,,90000.0,True
+3,git + html5 + sql,15,15,,150000.0,True
+3,git + html5 + vuejs,24,24,,100050.0,True
+3,git + html5 + бэм,12,12,,115000.0,True
+3,git + html5 + валидная верстка,18,18,,82650.0,True
+3,git + html5 + ооп,17,17,,75000.0,True
+3,git + html5 + работа в команде,12,12,,85000.0,True
+3,git + http + javascript,14,14,,150000.0,True
+3,git + java + javascript,11,11,,70000.0,True
+3,git + java + react,11,11,,70000.0,True
+3,git + java script + javascript,24,24,,120000.0,True
+3,git + java script + js,24,24,,120000.0,True
+3,git + java script + react,22,22,,100000.0,True
+3,git + java script + react.js,13,13,,87000.0,True
+3,git + java script + rest api,15,15,,100000.0,True
+3,git + java script + sass,11,11,,87000.0,True
+3,git + java script + typescript,28,28,,120900.0,True
+3,git + java script + vue.js,22,22,,120000.0,True
+3,git + java script + webpack,10,10,,92500.0,True
+3,git + java script + адаптивная верстка,11,11,,85000.0,True
+3,git + java script + кроссбраузерная верстка,11,11,,85000.0,True
+3,git + javascript + jest,13,13,,150000.0,True
+3,git + javascript + json api,23,23,,190000.0,True
+3,git + javascript + laravel,16,16,,122500.0,True
+3,git + javascript + less,28,28,,130000.0,True
+3,git + javascript + mobx,12,12,,175000.0,True
+3,git + javascript + mongodb,10,10,,78300.0,True
+3,git + javascript + nextjs,14,14,,122500.0,True
+3,git + javascript + nuxt,20,20,,130000.0,True
+3,git + javascript + nuxt.js,29,29,,100000.0,True
+3,git + javascript + react native,21,21,,110000.0,True
+3,git + javascript + rxjs,13,13,,230000.0,True
+3,git + javascript + scrum,18,18,,190000.0,True
+3,git + javascript + sql,29,29,,150000.0,True
+3,git + javascript + ssr,18,18,,190000.0,True
+3,git + javascript + vite,17,17,,100000.0,True
+3,git + javascript + vue2,10,10,,87500.0,True
+3,git + javascript + vuex,22,22,,125000.0,True
+3,git + javascript + websocket,15,15,,230000.0,True
+3,git + javascript + английский язык,20,20,,132500.0,True
+3,git + javascript + бэм,14,14,,115000.0,True
+3,git + javascript + валидная верстка,14,14,,82650.0,True
+3,git + javascript + веб-программирование,11,11,,60000.0,True
+3,git + javascript + верстка,15,15,,110838.42,True
+3,git + javascript + оптимизация кода,10,10,,106550.0,True
+3,git + javascript + работа в команде,24,24,,92500.0,True
+3,git + javascript + разработка по,11,11,,80000.0,True
+3,git + jest + react,15,15,,121800.0,True
+3,git + jest + redux,11,11,,135000.0,True
+3,git + jest + typescript,18,18,,140000.0,True
+3,git + jest + webpack,11,11,,140000.0,True
+3,git + jquery + js,13,13,,115000.0,True
+3,git + jquery + php,23,23,,80000.0,True
+3,git + jquery + react,25,25,,85000.0,True
+3,git + jquery + sass,19,19,,100000.0,True
+3,git + jquery + typescript,13,13,,140000.0,True
+3,git + jquery + vue,14,14,,97500.0,True
+3,git + jquery + vue.js,17,17,,90000.0,True
+3,git + jquery + vuejs,12,12,,107500.0,True
+3,git + jquery + webpack,13,13,,108750.0,True
+3,git + jquery + адаптивная верстка,20,20,,77500.0,True
+3,git + jquery + кроссбраузерная верстка,23,23,,73950.0,True
+3,git + js + node.js,17,17,,140000.0,True
+3,git + js + react.js,14,14,,180000.0,True
+3,git + js + reactjs,12,12,,116500.0,True
+3,git + js + redux,15,15,,95000.0,True
+3,git + js + rest,17,17,,140000.0,True
+3,git + js + rest api,19,19,,140000.0,True
+3,git + js + sass,11,11,,85000.0,True
+3,git + js + scss,10,10,,90000.0,True
+3,git + js + spa,13,13,,110000.0,True
+3,git + js + vue,26,26,,130000.0,True
+3,git + js + webpack,23,23,,115000.0,True
+3,git + js + адаптивная верстка,17,17,,100000.0,True
+3,git + js + кроссбраузерная верстка,15,15,,104400.0,True
+3,git + json api + next.js,10,10,,230000.0,True
+3,git + json api + postgresql,12,12,,210000.0,True
+3,git + json api + react,16,16,,190000.0,True
+3,git + json api + rest,17,17,,200000.0,True
+3,git + json api + typescript,11,11,,130000.0,True
+3,git + laravel + php,12,12,,120000.0,True
+3,git + laravel + vuejs,12,12,,140000.0,True
+3,git + less + react,12,12,,125000.0,True
+3,git + less + rest api,10,10,,120900.0,True
+3,git + less + sass,24,24,,150000.0,True
+3,git + less + typescript,21,21,,134850.0,True
+3,git + linux + react,10,10,,115419.20999999999,True
+3,git + linux + typescript,17,17,,120000.0,True
+3,git + linux + vue.js,15,15,,120000.0,True
+3,git + mobx + react,17,17,,138823.8,True
+3,git + mobx + redux,10,10,,121800.0,True
+3,git + mobx + typescript,21,21,,139200.0,True
+3,git + mysql + php,15,15,,70000.0,True
+3,git + mysql + react,11,11,,110838.42,True
+3,git + next.js + react.js,11,11,,110000.0,True
+3,git + next.js + redux,11,11,,165000.0,True
+3,git + next.js + rest,10,10,,230000.0,True
+3,git + next.js + scrum,12,12,,210000.0,True
+3,git + next.js + ssr,15,15,,190000.0,True
+3,git + next.js + typescript,22,22,,139925.0,True
+3,git + next.js + webpack,14,14,,177500.0,True
+3,git + nextjs + react,21,21,,121800.0,True
+3,git + nextjs + redux,12,12,,121800.0,True
+3,git + nextjs + typescript,20,20,,123400.0,True
+3,git + ngrx + typescript,13,13,,190000.0,True
+3,git + node.js + rest,16,16,,150000.0,True
+3,git + node.js + rest api,12,12,,155000.0,True
+3,git + node.js + vue,21,21,,135000.0,True
+3,git + node.js + vue.js,29,29,,150000.0,True
+3,git + node.js + webpack,17,17,,150000.0,True
+3,git + nuxt + vue,15,15,,145000.0,True
+3,git + nuxt.js + vue.js,27,27,,100000.0,True
+3,git + php + react,17,17,,70000.0,True
+3,git + php + vue.js,11,11,,115000.0,True
+3,git + php + vuejs,15,15,,120000.0,True
+3,git + php + кроссбраузерная верстка,10,10,,71975.0,True
+3,git + postgresql + react,18,18,,230000.0,True
+3,git + postgresql + rest,18,18,,190000.0,True
+3,git + postgresql + scrum,10,10,,230000.0,True
+3,git + postgresql + typescript,11,11,,150000.0,True
+3,git + postgresql + websocket,10,10,,230000.0,True
+3,git + react + react native,19,19,,85000.0,True
+3,git + react + react.js,26,26,,122500.0,True
+3,git + react + reactjs,27,27,,108750.0,True
+3,git + react + sass,24,24,,122750.0,True
+3,git + react + scrum,16,16,,210000.0,True
+3,git + react + scss,16,16,,115000.0,True
+3,git + react + spa,16,16,,140250.0,True
+3,git + react + sql,13,13,,152250.0,True
+3,git + react + ssr,12,12,,210000.0,True
+3,git + react + vue.js,27,27,,120000.0,True
+3,git + react + vuejs,13,13,,117500.0,True
+3,git + react + websocket,11,11,,230000.0,True
+3,git + react + адаптивная верстка,26,26,,88500.0,True
+3,git + react + английский язык,15,15,,135000.0,True
+3,git + react + кроссбраузерная верстка,27,27,,85000.0,True
+3,git + react native + typescript,12,12,,130000.0,True
+3,git + react.js + redux,17,17,,120000.0,True
+3,git + react.js + rest api,12,12,,132750.0,True
+3,git + react.js + vue.js,13,13,,85000.0,True
+3,git + react.js + webpack,11,11,,85000.0,True
+3,git + react.js + кроссбраузерная верстка,10,10,,85000.0,True
+3,git + reactjs + redux,22,22,,123400.0,True
+3,git + reactjs + typescript,23,23,,121800.0,True
+3,git + redux + rest,21,21,,150000.0,True
+3,git + redux + rest api,28,28,,140000.0,True
+3,git + redux + sass,12,12,,85000.0,True
+3,git + redux + spa,12,12,,120250.0,True
+3,git + redux + адаптивная верстка,11,11,,85000.0,True
+3,git + redux + кроссбраузерная верстка,14,14,,85000.0,True
+3,git + redux + ооп,13,13,,174000.0,True
+3,git + rest + rest api,14,14,,120000.0,True
+3,git + rest + sass,11,11,,140000.0,True
+3,git + rest + scrum,10,10,,230000.0,True
+3,git + rest + ssr,10,10,,230000.0,True
+3,git + rest + vue,17,17,,180000.0,True
+3,git + rest + vue.js,22,22,,150000.0,True
+3,git + rest + websocket,12,12,,215000.0,True
+3,git + rest + ооп,12,12,,300000.0,True
+3,git + rest api + scss,11,11,,150000.0,True
+3,git + rest api + spa,13,13,,150000.0,True
+3,git + rest api + vue,18,18,,150000.0,True
+3,git + rest api + vue.js,17,17,,150000.0,True
+3,git + rest api + адаптивная верстка,12,12,,125250.0,True
+3,git + rest api + кроссбраузерная верстка,10,10,,114375.0,True
+3,git + rxjs + typescript,19,19,,204450.0,True
+3,git + sass + scss,19,19,,80000.0,True
+3,git + sass + vue,11,11,,120000.0,True
+3,git + sass + vue.js,17,17,,82650.0,True
+3,git + sass + webpack,23,23,,112000.0,True
+3,git + sass + адаптивная верстка,17,17,,85000.0,True
+3,git + sass + кроссбраузерная верстка,23,23,,75000.0,True
+3,git + scrum + ssr,12,12,,210000.0,True
+3,git + scrum + typescript,10,10,,150000.0,True
+3,git + scss + vue,11,11,,130500.0,True
+3,git + scss + vue.js,11,11,,82650.0,True
+3,git + scss + webpack,14,14,,112500.0,True
+3,git + spa + typescript,20,20,,137750.0,True
+3,git + spa + vue.js,16,16,,100000.0,True
+3,git + ssr + webpack,11,11,,190000.0,True
+3,git + ssr + websocket,10,10,,230000.0,True
+3,git + typescript + vuejs,17,17,,140000.0,True
+3,git + typescript + адаптивная верстка,25,25,,108000.0,True
+3,git + typescript + английский язык,12,12,,135000.0,True
+3,git + typescript + кроссбраузерная верстка,18,18,,106200.0,True
+3,git + typescript + ооп,26,26,,150000.0,True
+3,git + vite + webpack,10,10,,109700.0,True
+3,git + vue + vuex,18,18,,130000.0,True
+3,git + vue + webpack,27,27,,140000.0,True
+3,git + vue + адаптивная верстка,12,12,,135000.0,True
+3,git + vue + кроссбраузерная верстка,12,12,,87500.0,True
+3,git + vue.js + vuejs,13,13,,125000.0,True
+3,git + vue.js + vuex,13,13,,130500.0,True
+3,git + vue.js + webpack,26,26,,150000.0,True
+3,git + vue.js + адаптивная верстка,19,19,,100000.0,True
+3,git + vue.js + кроссбраузерная верстка,14,14,,100000.0,True
+3,git + vue.js + ооп,14,14,,100000.0,True
+3,git + vue.js + работа в команде,13,13,,115000.0,True
+3,git + vuejs + адаптивная верстка,11,11,,100000.0,True
+3,git + vuejs + кроссбраузерная верстка,12,12,,110000.0,True
+3,git + webpack + websocket,11,11,,230000.0,True
+3,git + webpack + адаптивная верстка,16,16,,92500.0,True
+3,git + webpack + кроссбраузерная верстка,11,11,,90000.0,True
+3,git + webpack + ооп,15,15,,160000.0,True
+3,git + адаптивная верстка + валидная верстка,12,12,,88500.0,True
+3,git + валидная верстка + кроссбраузерная верстка,12,12,,88500.0,True
+3,github + html + javascript,12,12,,100000.0,True
+3,github + html5 + javascript,11,11,,100000.0,True
+3,github + html5 + react,13,13,,120000.0,True
+3,github + html5 + typescript,15,15,,120000.0,True
+3,github + html5 + vue.js,10,10,,150000.0,True
+3,github + java script + vue.js,10,10,,150000.0,True
+3,github + javascript + react,14,14,,142500.0,True
+3,github + javascript + rest api,10,10,,104000.0,True
+3,github + javascript + typescript,18,18,,130000.0,True
+3,github + react + typescript,21,21,,150000.0,True
+3,github + react + webpack,10,10,,150000.0,True
+3,github + typescript + vue.js,10,10,,150000.0,True
+3,gitlab + javascript + react,13,13,,150000.0,True
+3,graphql + html + javascript,12,12,,120900.0,True
+3,graphql + html + react,11,11,,121800.0,True
+3,graphql + html + typescript,13,13,,113100.0,True
+3,graphql + html5 + javascript,11,11,,115000.0,True
+3,graphql + javascript + node.js,13,13,,121800.0,True
+3,graphql + javascript + react,17,17,,130000.0,True
+3,graphql + javascript + typescript,21,21,,130000.0,True
+3,graphql + react + typescript,23,23,,121800.0,True
+3,graphql + redux + typescript,10,10,,116550.0,True
+3,grid + html5 + javascript,12,12,,150000.0,True
+3,gulp + html + html5,11,11,,85000.0,True
+3,gulp + html + javascript,17,17,,130000.0,True
+3,gulp + html + sass,11,11,,85000.0,True
+3,gulp + html5 + javascript,24,24,,110000.0,True
+3,gulp + html5 + sass,16,16,,105000.0,True
+3,gulp + html5 + webpack,12,12,,112500.0,True
+3,gulp + javascript + jquery,11,11,,100000.0,True
+3,gulp + javascript + sass,22,22,,117500.0,True
+3,gulp + javascript + webpack,19,19,,120000.0,True
+3,gulp + javascript + адаптивная верстка,10,10,,107500.0,True
+3,gulp + sass + webpack,15,15,,120000.0,True
+3,gulp + sass + адаптивная верстка,10,10,,107500.0,True
+3,html + html-верстка + html5,13,13,,67500.0,True
+3,html + html-верстка + javascript,13,13,,67500.0,True
+3,html + html/css + javascript,10,10,,75000.0,True
+3,html + html5 + java script,18,18,,85000.0,True
+3,html + html5 + js,20,20,,104000.0,True
+3,html + html5 + json api,10,10,,125000.0,True
+3,html + html5 + linux,12,12,,80000.0,True
+3,html + html5 + node.js,13,13,,120000.0,True
+3,html + html5 + php,20,20,,70000.0,True
+3,html + html5 + react.js,17,17,,100000.0,True
+3,html + html5 + reactjs,12,12,,125419.20999999999,True
+3,html + html5 + redux,24,24,,125000.0,True
+3,html + html5 + rest,10,10,,145000.0,True
+3,html + html5 + rest api,16,16,,125000.0,True
+3,html + html5 + sass,23,23,,75000.0,True
+3,html + html5 + scss,16,16,,108750.0,True
+3,html + html5 + sql,11,11,,150000.0,True
+3,html + html5 + vue,28,28,,104375.0,True
+3,html + html5 + vuejs,11,11,,100000.0,True
+3,html + html5 + webpack,17,17,,85000.0,True
+3,html + html5 + валидная верстка,14,14,,75000.0,True
+3,html + html5 + веб-программирование,11,11,,67500.0,True
+3,html + html5 + верстка,11,11,,69600.0,True
+3,html + http + javascript,10,10,,187000.0,True
+3,html + java script + javascript,19,19,,85000.0,True
+3,html + java script + js,15,15,,125000.0,True
+3,html + java script + react,13,13,,120000.0,True
+3,html + java script + typescript,13,13,,120000.0,True
+3,html + java script + vue.js,14,14,,120000.0,True
+3,html + java script + webpack,10,10,,85000.0,True
+3,html + java script + адаптивная верстка,12,12,,82500.0,True
+3,html + java script + кроссбраузерная верстка,11,11,,80000.0,True
+3,html + javascript + json,12,12,,52500.0,True
+3,html + javascript + json api,12,12,,130000.0,True
+3,html + javascript + laravel,15,15,,120000.0,True
+3,html + javascript + leaflet,10,10,,293625.0,True
+3,html + javascript + less,25,25,,110000.0,True
+3,html + javascript + linux,22,22,,80000.0,True
+3,html + javascript + mobx,10,10,,165000.0,True
+3,html + javascript + next.js,17,17,,90000.0,True
+3,html + javascript + nextjs,13,13,,125000.0,True
+3,html + javascript + nuxt,12,12,,122500.0,True
+3,html + javascript + nuxt.js,17,17,,100000.0,True
+3,html + javascript + postgresql,11,11,,105000.0,True
+3,html + javascript + python,18,18,,165000.0,True
+3,html + javascript + react native,25,25,,110000.0,True
+3,html + javascript + spa,15,15,,150000.0,True
+3,html + javascript + stylus,14,14,,115000.0,True
+3,html + javascript + ui,15,15,,293625.0,True
+3,html + javascript + ux,12,12,,293625.0,True
+3,html + javascript + vuex,13,13,,120000.0,True
+3,html + javascript + xml,15,15,,42500.0,True
+3,html + javascript + валидная верстка,11,11,,80000.0,True
+3,html + javascript + веб-программирование,22,22,,72210.0,True
+3,html + javascript + верстка,19,19,,90000.0,True
+3,html + javascript + работа в команде,18,18,,77500.0,True
+3,html + jest + react,11,11,,139200.0,True
+3,html + jquery + php,19,19,,70000.0,True
+3,html + jquery + react,15,15,,105000.0,True
+3,html + jquery + sass,19,19,,85000.0,True
+3,html + jquery + vue,19,19,,108750.0,True
+3,html + jquery + vue.js,18,18,,108750.0,True
+3,html + jquery + webpack,10,10,,114375.0,True
+3,html + jquery + адаптивная верстка,20,20,,70000.0,True
+3,html + jquery + кроссбраузерная верстка,27,27,,70000.0,True
+3,html + js + node.js,15,15,,135000.0,True
+3,html + js + reactjs,10,10,,116500.0,True
+3,html + js + redux,12,12,,92500.0,True
+3,html + js + rest,12,12,,150000.0,True
+3,html + js + typescript,24,24,,106500.0,True
+3,html + js + vue,17,17,,135000.0,True
+3,html + js + vue.js,25,25,,120000.0,True
+3,html + js + webpack,20,20,,111500.0,True
+3,html + js + адаптивная верстка,12,12,,85000.0,True
+3,html + js + веб-программирование,11,11,,100000.0,True
+3,html + js + кроссбраузерная верстка,13,13,,100000.0,True
+3,html + laravel + php,12,12,,120000.0,True
+3,html + laravel + vuejs,10,10,,165877.71000000002,True
+3,html + leaflet + ui,13,13,,293625.0,True
+3,html + leaflet + ux,13,13,,293625.0,True
+3,html + less + react,14,14,,110000.0,True
+3,html + less + rest api,11,11,,130000.0,True
+3,html + less + sass,22,22,,110000.0,True
+3,html + less + typescript,21,21,,110000.0,True
+3,html + linux + typescript,11,11,,120000.0,True
+3,html + mobx + react,11,11,,139200.0,True
+3,html + mobx + typescript,12,12,,144600.0,True
+3,html + mysql + php,18,18,,77300.0,True
+3,html + mysql + react,11,11,,125000.0,True
+3,html + mysql + sql,11,11,,80000.0,True
+3,html + next.js + react,16,16,,90675.0,True
+3,html + next.js + typescript,13,13,,108750.0,True
+3,html + nextjs + react,15,15,,121800.0,True
+3,html + nextjs + reactjs,10,10,,121800.0,True
+3,html + nextjs + typescript,17,17,,125000.0,True
+3,html + node.js + rest,10,10,,145000.0,True
+3,html + node.js + vue,20,20,,156125.0,True
+3,html + node.js + vue.js,25,25,,200000.0,True
+3,html + node.js + webpack,14,14,,150000.0,True
+3,html + nuxt.js + vue.js,15,15,,85000.0,True
+3,html + php + react,12,12,,86975.0,True
+3,html + php + адаптивная верстка,10,10,,70000.0,True
+3,html + php + кроссбраузерная верстка,10,10,,67500.0,True
+3,html + react + react native,23,23,,110000.0,True
+3,html + react + react.js,18,18,,117500.0,True
+3,html + react + reactjs,22,22,,121800.0,True
+3,html + react + rest,16,16,,124000.0,True
+3,html + react + scss,16,16,,150000.0,True
+3,html + react + spa,11,11,,150000.0,True
+3,html + react + stylus,11,11,,110000.0,True
+3,html + react + vue,21,21,,135000.0,True
+3,html + react + vue.js,13,13,,135000.0,True
+3,html + react + vuejs,11,11,,139200.0,True
+3,html + react + адаптивная верстка,23,23,,110000.0,True
+3,html + react + кроссбраузерная верстка,25,25,,85000.0,True
+3,html + react + ооп,14,14,,115000.0,True
+3,html + react native + redux,16,16,,120000.0,True
+3,html + react native + typescript,25,25,,110000.0,True
+3,html + react.js + redux,10,10,,85000.0,True
+3,html + react.js + scss,10,10,,108750.0,True
+3,html + react.js + typescript,19,19,,156600.0,True
+3,html + react.js + vue.js,21,21,,105000.0,True
+3,html + react.js + webpack,10,10,,85000.0,True
+3,html + react.js + адаптивная верстка,10,10,,120000.0,True
+3,html + reactjs + redux,10,10,,121800.0,True
+3,html + reactjs + typescript,20,20,,144600.0,True
+3,html + redux + rest api,18,18,,140000.0,True
+3,html + redux + sass,10,10,,85000.0,True
+3,html + redux + webpack,23,23,,120000.0,True
+3,html + rest + typescript,16,16,,135000.0,True
+3,html + rest + vue,14,14,,160000.0,True
+3,html + rest + vue.js,14,14,,148950.0,True
+3,html + rest + webpack,10,10,,130000.0,True
+3,html + rest api + sass,14,14,,170000.0,True
+3,html + rest api + vue,15,15,,150000.0,True
+3,html + rest api + webpack,18,18,,175000.0,True
+3,html + rest api + адаптивная верстка,11,11,,170000.0,True
+3,html + sass + scss,10,10,,80000.0,True
+3,html + sass + vue,11,11,,150000.0,True
+3,html + sass + webpack,21,21,,120000.0,True
+3,html + sass + адаптивная верстка,20,20,,82500.0,True
+3,html + sass + кроссбраузерная верстка,21,21,,75000.0,True
+3,html + scss + typescript,25,25,,130500.0,True
+3,html + scss + webpack,10,10,,157500.0,True
+3,html + spa + typescript,12,12,,157500.0,True
+3,html + sql + vue.js,15,15,,105000.0,True
+3,html + sql + веб-программирование,10,10,,72210.0,True
+3,html + stylus + typescript,13,13,,110000.0,True
+3,html + typescript + vue,26,26,,150000.0,True
+3,html + typescript + адаптивная верстка,22,22,,117500.0,True
+3,html + typescript + кроссбраузерная верстка,13,13,,110000.0,True
+3,html + typescript + ооп,14,14,,130000.0,True
+3,html + ui + ux,17,17,,150000.0,True
+3,html + vue + vue.js,27,27,,115000.0,True
+3,html + vue + webpack,20,20,,150000.0,True
+3,html + vue + адаптивная верстка,14,14,,92200.0,True
+3,html + vue + кроссбраузерная верстка,10,10,,80000.0,True
+3,html + vue.js + webpack,20,20,,127500.0,True
+3,html + vue.js + адаптивная верстка,15,15,,100000.0,True
+3,html + vue.js + веб-программирование,14,14,,72210.0,True
+3,html + vue.js + кроссбраузерная верстка,10,10,,100000.0,True
+3,html + vuejs + адаптивная верстка,10,10,,110000.0,True
+3,html + webpack + адаптивная верстка,13,13,,108000.0,True
+3,html + webpack + кроссбраузерная верстка,11,11,,90000.0,True
+3,html + адаптивная верстка + валидная верстка,13,13,,80000.0,True
+3,html + валидная верстка + кроссбраузерная верстка,14,14,,75000.0,True
+3,html + верстка + кроссбраузерная верстка,10,10,,67300.0,True
+3,html-верстка + html5 + javascript,11,11,,70000.0,True
+3,html/css + javascript + react,11,11,,139200.0,True
+3,html/css + javascript + typescript,11,11,,225000.0,True
+3,html5 + java script + javascript,25,25,,104400.0,True
+3,html5 + java script + js,20,20,,97200.0,True
+3,html5 + java script + react,21,21,,120000.0,True
+3,html5 + java script + typescript,26,26,,150000.0,True
+3,html5 + java script + vue,11,11,,120000.0,True
+3,html5 + java script + vue.js,27,27,,120000.0,True
+3,html5 + java script + адаптивная верстка,13,13,,70000.0,True
+3,html5 + java script + кроссбраузерная верстка,13,13,,65000.0,True
+3,html5 + javascript + jest,11,11,,150000.0,True
+3,html5 + javascript + json api,11,11,,130000.0,True
+3,html5 + javascript + less,28,28,,125000.0,True
+3,html5 + javascript + linux,19,19,,80000.0,True
+3,html5 + javascript + mysql,15,15,,60900.0,True
+3,html5 + javascript + next.js,10,10,,139925.0,True
+3,html5 + javascript + nuxt.js,20,20,,112500.0,True
+3,html5 + javascript + reactjs,22,22,,125000.0,True
+3,html5 + javascript + rxjs,10,10,,230000.0,True
+3,html5 + javascript + spa,21,21,,170000.0,True
+3,html5 + javascript + sql,14,14,,150000.0,True
+3,html5 + javascript + vite,10,10,,100000.0,True
+3,html5 + javascript + бэм,12,12,,105000.0,True
+3,html5 + javascript + валидная верстка,17,17,,82650.0,True
+3,html5 + javascript + веб-программирование,15,15,,67500.0,True
+3,html5 + javascript + верстка,12,12,,72500.0,True
+3,html5 + javascript + ооп,23,23,,75000.0,True
+3,html5 + javascript + работа в команде,14,14,,82500.0,True
+3,html5 + jest + typescript,10,10,,150000.0,True
+3,html5 + jest + webpack,10,10,,119700.0,True
+3,html5 + jquery + php,24,24,,71975.0,True
+3,html5 + jquery + react,13,13,,73950.0,True
+3,html5 + jquery + react.js,11,11,,85000.0,True
+3,html5 + jquery + sass,18,18,,77500.0,True
+3,html5 + jquery + scss,10,10,,108750.0,True
+3,html5 + jquery + vue,14,14,,104375.0,True
+3,html5 + jquery + vue.js,18,18,,90000.0,True
+3,html5 + jquery + vuejs,10,10,,90000.0,True
+3,html5 + jquery + webpack,10,10,,85000.0,True
+3,html5 + jquery + адаптивная верстка,23,23,,70000.0,True
+3,html5 + jquery + валидная верстка,11,11,,70000.0,True
+3,html5 + jquery + кроссбраузерная верстка,27,27,,70000.0,True
+3,html5 + js + react,19,19,,100000.0,True
+3,html5 + js + react.js,10,10,,127200.0,True
+3,html5 + js + rest,10,10,,124000.0,True
+3,html5 + js + rest api,15,15,,108000.0,True
+3,html5 + js + sass,10,10,,85000.0,True
+3,html5 + js + typescript,22,22,,150000.0,True
+3,html5 + js + vue,13,13,,120000.0,True
+3,html5 + js + vue.js,20,20,,117500.0,True
+3,html5 + js + webpack,13,13,,85000.0,True
+3,html5 + js + адаптивная верстка,16,16,,85000.0,True
+3,html5 + js + кроссбраузерная верстка,14,14,,97200.0,True
+3,html5 + less + react,10,10,,130000.0,True
+3,html5 + less + sass,23,23,,130000.0,True
+3,html5 + less + typescript,19,19,,134850.0,True
+3,html5 + linux + typescript,14,14,,120000.0,True
+3,html5 + linux + vue,10,10,,125000.0,True
+3,html5 + mobx + typescript,10,10,,225000.0,True
+3,html5 + next.js + typescript,10,10,,139925.0,True
+3,html5 + nextjs + react,10,10,,130000.0,True
+3,html5 + nextjs + typescript,10,10,,130000.0,True
+3,html5 + ngrx + typescript,10,10,,150000.0,True
+3,html5 + node.js + react,23,23,,130000.0,True
+3,html5 + node.js + typescript,22,22,,162500.0,True
+3,html5 + node.js + vue.js,14,14,,117500.0,True
+3,html5 + nuxt.js + vue.js,20,20,,112500.0,True
+3,html5 + php + react,11,11,,80000.0,True
+3,html5 + php + адаптивная верстка,11,11,,70000.0,True
+3,html5 + php + кроссбраузерная верстка,12,12,,70000.0,True
+3,html5 + react + react.js,14,14,,85000.0,True
+3,html5 + react + reactjs,11,11,,104400.0,True
+3,html5 + react + rest,22,22,,120000.0,True
+3,html5 + react + sass,16,16,,107200.0,True
+3,html5 + react + vue,19,19,,120000.0,True
+3,html5 + react + vue.js,26,26,,120000.0,True
+3,html5 + react + адаптивная верстка,18,18,,70000.0,True
+3,html5 + react + кроссбраузерная верстка,21,21,,85000.0,True
+3,html5 + react.js + redux,11,11,,145000.0,True
+3,html5 + react.js + typescript,19,19,,145000.0,True
+3,html5 + react.js + vue.js,10,10,,92500.0,True
+3,html5 + reactjs + typescript,12,12,,154766.995,True
+3,html5 + redux + rest,10,10,,125000.0,True
+3,html5 + redux + rest api,16,16,,135000.0,True
+3,html5 + redux + webpack,19,19,,85000.0,True
+3,html5 + redux + адаптивная верстка,11,11,,85000.0,True
+3,html5 + redux + кроссбраузерная верстка,11,11,,85000.0,True
+3,html5 + rest + rest api,12,12,,94000.0,True
+3,html5 + rest + typescript,23,23,,140000.0,True
+3,html5 + rest + vue.js,17,17,,60000.0,True
+3,html5 + rest + адаптивная верстка,11,11,,100000.0,True
+3,html5 + rest api + vue.js,11,11,,150000.0,True
+3,html5 + rest api + webpack,13,13,,100000.0,True
+3,html5 + rxjs + typescript,12,12,,230000.0,True
+3,html5 + sass + scss,12,12,,70000.0,True
+3,html5 + sass + typescript,25,25,,130000.0,True
+3,html5 + sass + vue,12,12,,79150.0,True
+3,html5 + sass + vue.js,12,12,,87500.0,True
+3,html5 + sass + webpack,18,18,,112500.0,True
+3,html5 + sass + адаптивная верстка,22,22,,85000.0,True
+3,html5 + sass + кроссбраузерная верстка,25,25,,85000.0,True
+3,html5 + scrum + typescript,12,12,,142500.0,True
+3,html5 + scss + typescript,29,29,,130500.0,True
+3,html5 + scss + vue,11,11,,108750.0,True
+3,html5 + scss + vue.js,12,12,,103125.0,True
+3,html5 + spa + typescript,14,14,,195000.0,True
+3,html5 + spa + vue.js,12,12,,83825.0,True
+3,html5 + spa + адаптивная верстка,10,10,,195000.0,True
+3,html5 + typescript + vuejs,11,11,,170000.0,True
+3,html5 + typescript + адаптивная верстка,26,26,,150000.0,True
+3,html5 + typescript + кроссбраузерная верстка,29,29,,155000.0,True
+3,html5 + typescript + ооп,11,11,,130000.0,True
+3,html5 + vue + vue.js,25,25,,108750.0,True
+3,html5 + vue + webpack,17,17,,125000.0,True
+3,html5 + vue.js + webpack,20,20,,142500.0,True
+3,html5 + vue.js + адаптивная верстка,21,21,,85000.0,True
+3,html5 + vue.js + валидная верстка,11,11,,82650.0,True
+3,html5 + vue.js + кроссбраузерная верстка,18,18,,95000.0,True
+3,html5 + vuejs + адаптивная верстка,14,14,,110000.0,True
+3,html5 + vuejs + кроссбраузерная верстка,12,12,,150000.0,True
+3,html5 + webpack + адаптивная верстка,16,16,,75000.0,True
+3,html5 + webpack + кроссбраузерная верстка,16,16,,119000.0,True
+3,html5 + адаптивная верстка + валидная верстка,14,14,,80000.0,True
+3,html5 + валидная верстка + кроссбраузерная верстка,15,15,,80000.0,True
+3,http + javascript + react,12,12,,202000.0,True
+3,http + javascript + typescript,14,14,,200000.0,True
+3,java + javascript + react,11,11,,70000.0,True
+3,java script + javascript + js,23,23,,120000.0,True
+3,java script + javascript + react,12,12,,112200.0,True
+3,java script + javascript + typescript,19,19,,120000.0,True
+3,java script + javascript + vue,16,16,,120000.0,True
+3,java script + javascript + vue.js,24,24,,110000.0,True
+3,java script + javascript + адаптивная верстка,10,10,,67500.0,True
+3,java script + javascript + кроссбраузерная верстка,10,10,,67500.0,True
+3,java script + js + react,14,14,,97200.0,True
+3,java script + js + react.js,12,12,,139700.0,True
+3,java script + js + typescript,23,23,,135000.0,True
+3,java script + js + vue,15,15,,120000.0,True
+3,java script + js + vue.js,25,25,,120000.0,True
+3,java script + react + react.js,10,10,,86000.0,True
+3,java script + react + typescript,17,17,,120000.0,True
+3,java script + react + vue.js,13,13,,120000.0,True
+3,java script + react.js + typescript,10,10,,113100.0,True
+3,java script + rest api + typescript,11,11,,121800.0,True
+3,java script + typescript + vue,13,13,,120000.0,True
+3,java script + typescript + vue.js,27,27,,135000.0,True
+3,java script + vue + vue.js,21,21,,120000.0,True
+3,java script + адаптивная верстка + кроссбраузерная верстка,13,13,,80000.0,True
+3,javascript + jest + react,18,18,,237500.0,True
+3,javascript + jest + redux,15,15,,150000.0,True
+3,javascript + jest + typescript,26,26,,153300.0,True
+3,javascript + jest + webpack,18,18,,175000.0,True
+3,javascript + jquery + mysql,10,10,,55000.0,True
+3,javascript + jquery + react,26,26,,82500.0,True
+3,javascript + jquery + react.js,13,13,,108750.0,True
+3,javascript + jquery + sass,12,12,,85000.0,True
+3,javascript + jquery + typescript,13,13,,120000.0,True
+3,javascript + jquery + vue,26,26,,97500.0,True
+3,javascript + jquery + vuejs,12,12,,90000.0,True
+3,javascript + jquery + webpack,16,16,,104375.0,True
+3,javascript + jquery + адаптивная верстка,19,19,,70000.0,True
+3,javascript + jquery + кроссбраузерная верстка,24,24,,70000.0,True
+3,javascript + js + node.js,18,18,,127500.0,True
+3,javascript + js + nuxt.js,13,13,,105000.0,True
+3,javascript + js + php,10,10,,127500.0,True
+3,javascript + js + postgresql,10,10,,150000.0,True
+3,javascript + js + react.js,17,17,,150000.0,True
+3,javascript + js + reactjs,15,15,,125000.0,True
+3,javascript + js + redux,13,13,,95000.0,True
+3,javascript + js + rest,18,18,,145000.0,True
+3,javascript + js + rest api,11,11,,145000.0,True
+3,javascript + js + sass,10,10,,85000.0,True
+3,javascript + js + scss,10,10,,90000.0,True
+3,javascript + js + spa,11,11,,110000.0,True
+3,javascript + js + vuejs,12,12,,137500.0,True
+3,javascript + js + vuex,12,12,,102525.0,True
+3,javascript + js + webpack,20,20,,117500.0,True
+3,javascript + js + адаптивная верстка,16,16,,85000.0,True
+3,javascript + js + кроссбраузерная верстка,15,15,,104400.0,True
+3,javascript + json + xml,10,10,,48750.0,True
+3,javascript + json api + next.js,10,10,,230000.0,True
+3,javascript + json api + postgresql,12,12,,210000.0,True
+3,javascript + json api + react,19,19,,150000.0,True
+3,javascript + json api + rest,18,18,,195000.0,True
+3,javascript + json api + rest api,10,10,,102500.0,True
+3,javascript + json api + typescript,12,12,,130000.0,True
+3,javascript + laravel + php,17,17,,112000.0,True
+3,javascript + laravel + vuejs,16,16,,172500.0,True
+3,javascript + less + react,23,23,,120000.0,True
+3,javascript + less + rest api,12,12,,140000.0,True
+3,javascript + less + vue,10,10,,140250.0,True
+3,javascript + less + webpack,16,16,,130000.0,True
+3,javascript + linux + react,11,11,,112500.0,True
+3,javascript + linux + typescript,20,20,,116250.0,True
+3,javascript + linux + vue,11,11,,100000.0,True
+3,javascript + linux + vue.js,14,14,,100000.0,True
+3,javascript + mobx + react,23,23,,180000.0,True
+3,javascript + mobx + redux,12,12,,150000.0,True
+3,javascript + mobx + typescript,27,27,,180000.0,True
+3,javascript + mongodb + node.js,10,10,,102500.0,True
+3,javascript + mysql + php,26,26,,77500.0,True
+3,javascript + mysql + react,16,16,,137500.0,True
+3,javascript + mysql + sql,12,12,,65000.0,True
+3,javascript + mysql + typescript,11,11,,150000.0,True
+3,javascript + mysql + vue.js,11,11,,105000.0,True
+3,javascript + next.js + postgresql,13,13,,230000.0,True
+3,javascript + next.js + react.js,14,14,,115000.0,True
+3,javascript + next.js + redux,17,17,,165000.0,True
+3,javascript + next.js + rest,14,14,,230000.0,True
+3,javascript + next.js + rest api,17,17,,130500.0,True
+3,javascript + next.js + scrum,12,12,,210000.0,True
+3,javascript + next.js + ssr,14,14,,190000.0,True
+3,javascript + next.js + webpack,18,18,,177500.0,True
+3,javascript + nextjs + react,20,20,,122500.0,True
+3,javascript + nextjs + typescript,20,20,,140000.0,True
+3,javascript + node.js + php,12,12,,85000.0,True
+3,javascript + node.js + postgresql,10,10,,122500.0,True
+3,javascript + node.js + react.js,12,12,,145000.0,True
+3,javascript + node.js + reactjs,13,13,,140000.0,True
+3,javascript + node.js + redux,11,11,,142500.0,True
+3,javascript + node.js + rest,19,19,,150000.0,True
+3,javascript + node.js + rest api,15,15,,140000.0,True
+3,javascript + node.js + sass,12,12,,130000.0,True
+3,javascript + node.js + vue,24,24,,150000.0,True
+3,javascript + node.js + webpack,21,21,,150000.0,True
+3,javascript + nuxt + vue,22,22,,135000.0,True
+3,javascript + nuxt + vue.js,13,13,,140000.0,True
+3,javascript + nuxt.js + typescript,14,14,,150000.0,True
+3,javascript + nuxt.js + работа в команде,10,10,,105000.0,True
+3,javascript + php + react,24,24,,71975.0,True
+3,javascript + php + vue,12,12,,92500.0,True
+3,javascript + php + vue.js,11,11,,80000.0,True
+3,javascript + php + vuejs,18,18,,120000.0,True
+3,javascript + php + адаптивная верстка,13,13,,70000.0,True
+3,javascript + php + кроссбраузерная верстка,15,15,,70000.0,True
+3,javascript + php + ооп,10,10,,65250.0,True
+3,javascript + postgresql + react,26,26,,190000.0,True
+3,javascript + postgresql + rest,18,18,,190000.0,True
+3,javascript + postgresql + scrum,10,10,,230000.0,True
+3,javascript + postgresql + typescript,19,19,,150000.0,True
+3,javascript + postgresql + vue.js,16,16,,115000.0,True
+3,javascript + postgresql + webpack,10,10,,230000.0,True
+3,javascript + postgresql + websocket,11,11,,230000.0,True
+3,javascript + react + scrum,18,18,,190000.0,True
+3,javascript + react + scss,27,27,,150000.0,True
+3,javascript + react + spa,19,19,,152250.0,True
+3,javascript + react + sql,12,12,,174000.0,True
+3,javascript + react + ssr,14,14,,190000.0,True
+3,javascript + react + stylus,12,12,,110000.0,True
+3,javascript + react + vite,11,11,,130000.0,True
+3,javascript + react + vuejs,20,20,,123750.0,True
+3,javascript + react + websocket,14,14,,230000.0,True
+3,javascript + react + английский язык,26,26,,154766.995,True
+3,javascript + react + ооп,26,26,,110000.0,True
+3,javascript + react native + redux,22,22,,122500.0,True
+3,javascript + react native + rest api,11,11,,140000.0,True
+3,javascript + react native + webpack,10,10,,140000.0,True
+3,javascript + react.js + reactjs,17,17,,250000.0,True
+3,javascript + react.js + redux,18,18,,145000.0,True
+3,javascript + react.js + rest api,14,14,,190000.0,True
+3,javascript + react.js + vue.js,26,26,,104700.0,True
+3,javascript + react.js + webpack,14,14,,103400.0,True
+3,javascript + react.js + адаптивная верстка,11,11,,120000.0,True
+3,javascript + react.js + кроссбраузерная верстка,11,11,,85000.0,True
+3,javascript + reactjs + redux,22,22,,125000.0,True
+3,javascript + reactjs + rest api,11,11,,140000.0,True
+3,javascript + reactjs + webpack,11,11,,140000.0,True
+3,javascript + reactjs + кроссбраузерная верстка,11,11,,108750.0,True
+3,javascript + redux + rest,22,22,,140000.0,True
+3,javascript + redux + sass,24,24,,145000.0,True
+3,javascript + redux + scss,12,12,,127200.0,True
+3,javascript + redux + spa,14,14,,120250.0,True
+3,javascript + redux + адаптивная верстка,10,10,,77500.0,True
+3,javascript + redux + английский язык,13,13,,362997.2,True
+3,javascript + redux + кроссбраузерная верстка,12,12,,85000.0,True
+3,javascript + rest + rest api,14,14,,145000.0,True
+3,javascript + rest + sass,12,12,,117500.0,True
+3,javascript + rest + scrum,10,10,,230000.0,True
+3,javascript + rest + vue,15,15,,150000.0,True
+3,javascript + rest + vue.js,28,28,,117500.0,True
+3,javascript + rest + webpack,29,29,,135000.0,True
+3,javascript + rest api + sass,15,15,,175000.0,True
+3,javascript + rest api + scss,13,13,,200000.0,True
+3,javascript + rest api + spa,13,13,,150000.0,True
+3,javascript + rest api + vue,28,28,,160000.0,True
+3,javascript + rest api + vue.js,17,17,,150000.0,True
+3,javascript + rest api + vuejs,10,10,,127200.0,True
+3,javascript + rest api + адаптивная верстка,16,16,,160000.0,True
+3,javascript + rest api + кроссбраузерная верстка,15,15,,140000.0,True
+3,javascript + rxjs + typescript,19,19,,230000.0,True
+3,javascript + sass + scss,20,20,,81325.0,True
+3,javascript + sass + vue,17,17,,110000.0,True
+3,javascript + sass + vue.js,17,17,,85000.0,True
+3,javascript + sass + vuejs,12,12,,159825.0,True
+3,javascript + sass + адаптивная верстка,27,27,,90000.0,True
+3,javascript + sass + английский язык,11,11,,352082.4,True
+3,javascript + sass + кроссбраузерная верстка,28,28,,90000.0,True
+3,javascript + scrum + ssr,14,14,,190000.0,True
+3,javascript + scrum + webpack,11,11,,190000.0,True
+3,javascript + scss + vue,13,13,,120000.0,True
+3,javascript + scss + vue.js,16,16,,108750.0,True
+3,javascript + scss + webpack,17,17,,115000.0,True
+3,javascript + solid + typescript,10,10,,235000.0,True
+3,javascript + spa + vue,11,11,,145000.0,True
+3,javascript + spa + vue.js,17,17,,100000.0,True
+3,javascript + spa + webpack,10,10,,160000.0,True
+3,javascript + spa + адаптивная верстка,11,11,,195000.0,True
+3,javascript + spa + кроссбраузерная верстка,10,10,,195000.0,True
+3,javascript + sql + vue.js,16,16,,102500.0,True
+3,javascript + sql + веб-программирование,10,10,,72210.0,True
+3,javascript + sql + ооп,10,10,,92500.0,True
+3,javascript + ssr + webpack,13,13,,190000.0,True
+3,javascript + ssr + websocket,10,10,,230000.0,True
+3,javascript + stylus + typescript,13,13,,110000.0,True
+3,javascript + typescript + ui,11,11,,140000.0,True
+3,javascript + typescript + unit testing,11,11,,215000.0,True
+3,javascript + typescript + vite,14,14,,125900.0,True
+3,javascript + typescript + vuex,18,18,,125000.0,True
+3,javascript + typescript + английский язык,25,25,,230000.0,True
+3,javascript + typescript + ооп,28,28,,135000.0,True
+3,javascript + typescript + оптимизация кода,10,10,,165000.0,True
+3,javascript + typescript + разработка по,12,12,,205000.0,True
+3,javascript + ui + ux,14,14,,293625.0,True
+3,javascript + vite + webpack,14,14,,120000.0,True
+3,javascript + vue + vuejs,16,16,,151125.0,True
+3,javascript + vue + vuex,20,20,,115000.0,True
+3,javascript + vue + адаптивная верстка,14,14,,90000.0,True
+3,javascript + vue + кроссбраузерная верстка,13,13,,85000.0,True
+3,javascript + vue.js + vuejs,14,14,,145000.0,True
+3,javascript + vue.js + vuex,19,19,,120000.0,True
+3,javascript + vue.js + адаптивная верстка,24,24,,100000.0,True
+3,javascript + vue.js + валидная верстка,11,11,,82650.0,True
+3,javascript + vue.js + веб-программирование,17,17,,72210.0,True
+3,javascript + vue.js + верстка,19,19,,261000.0,True
+3,javascript + vue.js + кроссбраузерная верстка,18,18,,100000.0,True
+3,javascript + vue.js + ооп,15,15,,100000.0,True
+3,javascript + vue.js + работа в команде,14,14,,105000.0,True
+3,javascript + vuejs + webpack,12,12,,172500.0,True
+3,javascript + vuejs + адаптивная верстка,17,17,,150000.0,True
+3,javascript + vuejs + кроссбраузерная верстка,17,17,,150000.0,True
+3,javascript + webpack + websocket,10,10,,230000.0,True
+3,javascript + webpack + адаптивная верстка,22,22,,130000.0,True
+3,javascript + webpack + английский язык,14,14,,300919.0,True
+3,javascript + webpack + кроссбраузерная верстка,21,21,,130000.0,True
+3,javascript + адаптивная верстка + валидная верстка,11,11,,80000.0,True
+3,javascript + валидная верстка + кроссбраузерная верстка,11,11,,80000.0,True
+3,javascript + кроссбраузерная верстка + оптимизация кода,10,10,,160000.0,True
+3,jest + react + redux,24,24,,140000.0,True
+3,jest + react + typescript,26,26,,170000.0,True
+3,jest + react + webpack,20,20,,140000.0,True
+3,jest + redux + typescript,23,23,,140000.0,True
+3,jest + redux + webpack,16,16,,225000.0,True
+3,jest + typescript + webpack,17,17,,250000.0,True
+3,jquery + mysql + php,11,11,,60000.0,True
+3,jquery + react + typescript,12,12,,150000.0,True
+3,jquery + sass + адаптивная верстка,10,10,,75000.0,True
+3,jquery + sass + кроссбраузерная верстка,11,11,,75000.0,True
+3,jquery + vue + vue.js,16,16,,90000.0,True
+3,jquery + адаптивная верстка + кроссбраузерная верстка,24,24,,70000.0,True
+3,jquery + валидная верстка + кроссбраузерная верстка,10,10,,70000.0,True
+3,js + node.js + typescript,12,12,,127500.0,True
+3,js + node.js + vue,11,11,,120000.0,True
+3,js + node.js + vue.js,15,15,,120000.0,True
+3,js + nuxt.js + vue.js,13,13,,105000.0,True
+3,js + php + vue.js,12,12,,120000.0,True
+3,js + postgresql + typescript,10,10,,150000.0,True
+3,js + react + react.js,19,19,,150000.0,True
+3,js + react + reactjs,11,11,,108000.0,True
+3,js + react + redux,15,15,,95000.0,True
+3,js + react + rest,11,11,,140000.0,True
+3,js + react + rest api,14,14,,121500.0,True
+3,js + react + typescript,27,27,,120000.0,True
+3,js + react + webpack,17,17,,90000.0,True
+3,js + react + адаптивная верстка,11,11,,85000.0,True
+3,js + react.js + typescript,16,16,,165000.0,True
+3,js + rest + vue,11,11,,150000.0,True
+3,js + rest + vue.js,10,10,,150000.0,True
+3,js + rest + webpack,10,10,,130000.0,True
+3,js + rest api + typescript,12,12,,165000.0,True
+3,js + typescript + vue,23,23,,135000.0,True
+3,js + typescript + vue.js,27,27,,135000.0,True
+3,js + typescript + vuex,10,10,,100025.0,True
+3,js + vue + webpack,10,10,,150000.0,True
+3,js + vue.js + vuex,12,12,,102525.0,True
+3,js + vue.js + webpack,15,15,,150000.0,True
+3,js + адаптивная верстка + кроссбраузерная верстка,13,13,,100000.0,True
+3,json api + postgresql + react,10,10,,230000.0,True
+3,json api + postgresql + rest,13,13,,220000.0,True
+3,json api + react + rest,12,12,,210000.0,True
+3,laravel + php + vuejs,11,11,,130000.0,True
+3,leaflet + ui + ux,13,13,,293625.0,True
+3,less + react + sass,16,16,,120000.0,True
+3,less + react + typescript,22,22,,125000.0,True
+3,less + rest api + sass,10,10,,162500.0,True
+3,less + rest api + typescript,11,11,,130000.0,True
+3,less + sass + vue,10,10,,140250.0,True
+3,less + sass + webpack,15,15,,140000.0,True
+3,less + typescript + webpack,11,11,,160000.0,True
+3,linux + typescript + vue,11,11,,120000.0,True
+3,linux + typescript + vue.js,12,12,,110000.0,True
+3,linux + vue + vue.js,10,10,,120000.0,True
+3,mobx + nextjs + typescript,10,10,,121800.0,True
+3,mobx + react + redux,17,17,,139200.0,True
+3,mobx + reactjs + typescript,10,10,,144600.0,True
+3,mobx + redux + typescript,17,17,,139200.0,True
+3,next.js + postgresql + react,14,14,,210000.0,True
+3,next.js + react + redux,21,21,,165000.0,True
+3,next.js + react + rest,15,15,,230000.0,True
+3,next.js + react + rest api,15,15,,152250.0,True
+3,next.js + react + ssr,11,11,,230000.0,True
+3,next.js + react + webpack,18,18,,165000.0,True
+3,next.js + react + websocket,10,10,,230000.0,True
+3,next.js + react.js + typescript,11,11,,125000.0,True
+3,next.js + redux + rest api,10,10,,155891.995,True
+3,next.js + redux + typescript,19,19,,160000.0,True
+3,next.js + rest + websocket,10,10,,230000.0,True
+3,next.js + rest api + typescript,18,18,,145000.0,True
+3,next.js + scrum + ssr,12,12,,210000.0,True
+3,next.js + typescript + webpack,10,10,,162500.0,True
+3,nextjs + react + redux,18,18,,121800.0,True
+3,nextjs + redux + typescript,17,17,,121800.0,True
+3,node.js + react + redux,14,14,,147375.0,True
+3,node.js + react + rest api,15,15,,140000.0,True
+3,node.js + react + webpack,17,17,,152250.0,True
+3,node.js + rest + typescript,10,10,,175000.0,True
+3,node.js + rest + vue.js,11,11,,150000.0,True
+3,node.js + rest api + typescript,10,10,,225000.0,True
+3,node.js + typescript + vue,15,15,,152250.0,True
+3,node.js + typescript + vue.js,19,19,,150000.0,True
+3,node.js + typescript + webpack,17,17,,160000.0,True
+3,node.js + vue + vue.js,14,14,,135000.0,True
+3,node.js + vue.js + webpack,10,10,,150000.0,True
+3,nuxt + typescript + vue,16,16,,250000.0,True
+3,nuxt + vue + vue.js,12,12,,140000.0,True
+3,nuxt.js + typescript + vue.js,15,15,,105000.0,True
+3,php + адаптивная верстка + кроссбраузерная верстка,10,10,,70000.0,True
+3,postgresql + react + rest,14,14,,210000.0,True
+3,postgresql + react + scrum,10,10,,230000.0,True
+3,postgresql + react + typescript,12,12,,165000.0,True
+3,postgresql + react + websocket,10,10,,230000.0,True
+3,react + react native + redux,21,21,,115000.0,True
+3,react + react native + rest api,10,10,,140000.0,True
+3,react + react.js + reactjs,17,17,,250000.0,True
+3,react + react.js + redux,12,12,,86000.0,True
+3,react + react.js + rest api,11,11,,210000.0,True
+3,react + react.js + кроссбраузерная верстка,10,10,,85000.0,True
+3,react + reactjs + redux,21,21,,121800.0,True
+3,react + reactjs + rest api,12,12,,149766.995,True
+3,react + reactjs + webpack,12,12,,145000.0,True
+3,react + reactjs + кроссбраузерная верстка,11,11,,108000.0,True
+3,react + redux + rest,26,26,,150000.0,True
+3,react + redux + sass,24,24,,145000.0,True
+3,react + redux + scss,15,15,,105000.0,True
+3,react + redux + spa,14,14,,140250.0,True
+3,react + redux + адаптивная верстка,12,12,,85000.0,True
+3,react + redux + английский язык,15,15,,352082.4,True
+3,react + redux + кроссбраузерная верстка,11,11,,85000.0,True
+3,react + redux + ооп,12,12,,174000.0,True
+3,react + rest + rest api,13,13,,140000.0,True
+3,react + rest + sass,11,11,,150000.0,True
+3,react + rest + scrum,10,10,,230000.0,True
+3,react + rest + webpack,27,27,,140000.0,True
+3,react + rest + websocket,10,10,,230000.0,True
+3,react + rest api + scss,10,10,,154766.995,True
+3,react + rest api + vue,11,11,,150000.0,True
+3,react + rest api + webpack,29,29,,140000.0,True
+3,react + rest api + адаптивная верстка,14,14,,124000.0,True
+3,react + rest api + кроссбраузерная верстка,10,10,,124375.0,True
+3,react + sass + webpack,22,22,,172500.0,True
+3,react + sass + адаптивная верстка,11,11,,150000.0,True
+3,react + sass + английский язык,10,10,,357539.80000000005,True
+3,react + sass + кроссбраузерная верстка,13,13,,85000.0,True
+3,react + scrum + ssr,11,11,,230000.0,True
+3,react + scrum + webpack,11,11,,190000.0,True
+3,react + scss + typescript,27,27,,150000.0,True
+3,react + scss + webpack,15,15,,130000.0,True
+3,react + spa + typescript,22,22,,142500.0,True
+3,react + ssr + webpack,12,12,,190000.0,True
+3,react + stylus + typescript,11,11,,110000.0,True
+3,react + typescript + vue,25,25,,150000.0,True
+3,react + typescript + vue.js,18,18,,150000.0,True
+3,react + typescript + адаптивная верстка,26,26,,117500.0,True
+3,react + typescript + английский язык,25,25,,300000.0,True
+3,react + typescript + кроссбраузерная верстка,17,17,,108750.0,True
+3,react + typescript + ооп,16,16,,145000.0,True
+3,react + vue + webpack,13,13,,140000.0,True
+3,react + vue.js + webpack,10,10,,142500.0,True
+3,react + webpack + адаптивная верстка,13,13,,108000.0,True
+3,react + webpack + английский язык,14,14,,300919.0,True
+3,react + webpack + кроссбраузерная верстка,11,11,,108000.0,True
+3,react + webpack + ооп,12,12,,140000.0,True
+3,react + адаптивная верстка + кроссбраузерная верстка,18,18,,102200.0,True
+3,react native + redux + typescript,21,21,,125000.0,True
+3,react.js + reactjs + typescript,15,15,,250000.0,True
+3,react.js + redux + typescript,14,14,,153300.0,True
+3,react.js + rest api + typescript,14,14,,152266.995,True
+3,react.js + адаптивная верстка + кроссбраузерная верстка,10,10,,95700.0,True
+3,reactjs + redux + typescript,21,21,,121800.0,True
+3,reactjs + typescript + webpack,10,10,,197500.0,True
+3,redux + rest + typescript,24,24,,150000.0,True
+3,redux + rest api + webpack,15,15,,140000.0,True
+3,redux + sass + typescript,18,18,,165000.0,True
+3,redux + sass + webpack,14,14,,265919.0,True
+3,redux + scss + typescript,10,10,,104400.0,True
+3,redux + spa + typescript,14,14,,140250.0,True
+3,redux + typescript + адаптивная верстка,11,11,,87000.0,True
+3,redux + typescript + английский язык,13,13,,362997.2,True
+3,redux + адаптивная верстка + кроссбраузерная верстка,10,10,,85000.0,True
+3,rest + rest api + typescript,10,10,,129000.0,True
+3,rest + sass + typescript,15,15,,120000.0,True
+3,rest + typescript + vue.js,16,16,,135000.0,True
+3,rest + typescript + webpack,20,20,,135000.0,True
+3,rest + vue + vue.js,13,13,,180000.0,True
+3,rest + vue + webpack,11,11,,180000.0,True
+3,rest api + sass + typescript,14,14,,170000.0,True
+3,rest api + sass + webpack,12,12,,187500.0,True
+3,rest api + scss + typescript,13,13,,165000.0,True
+3,rest api + spa + typescript,11,11,,152250.0,True
+3,rest api + typescript + vue,15,15,,170000.0,True
+3,rest api + typescript + vue.js,10,10,,182500.0,True
+3,rest api + typescript + адаптивная верстка,15,15,,150000.0,True
+3,rest api + webpack + адаптивная верстка,13,13,,140000.0,True
+3,rest api + адаптивная верстка + кроссбраузерная верстка,10,10,,172500.0,True
+3,sass + scss + typescript,14,14,,140250.0,True
+3,sass + typescript + vue,14,14,,100000.0,True
+3,sass + typescript + vue.js,13,13,,80000.0,True
+3,sass + typescript + webpack,25,25,,175000.0,True
+3,sass + typescript + адаптивная верстка,10,10,,192500.0,True
+3,sass + webpack + адаптивная верстка,10,10,,180000.0,True
+3,sass + webpack + кроссбраузерная верстка,12,12,,140000.0,True
+3,sass + адаптивная верстка + кроссбраузерная верстка,25,25,,85000.0,True
+3,scss + typescript + vue.js,12,12,,80000.0,True
+3,scss + typescript + webpack,21,21,,160000.0,True
+3,spa + typescript + адаптивная верстка,11,11,,195000.0,True
+3,spa + адаптивная верстка + кроссбраузерная верстка,10,10,,195000.0,True
+3,typescript + vue + vue.js,29,29,,135000.0,True
+3,typescript + vue + vuex,13,13,,120000.0,True
+3,typescript + vue + webpack,17,17,,175000.0,True
+3,typescript + vue.js + vuex,12,12,,105000.0,True
+3,typescript + vue.js + webpack,15,15,,150000.0,True
+3,typescript + vuejs + адаптивная верстка,10,10,,160000.0,True
+3,typescript + webpack + адаптивная верстка,14,14,,165000.0,True
+3,typescript + webpack + английский язык,14,14,,300919.0,True
+3,typescript + webpack + кроссбраузерная верстка,11,11,,180000.0,True
+3,typescript + webpack + ооп,14,14,,220000.0,True
+3,typescript + адаптивная верстка + кроссбраузерная верстка,27,27,,150000.0,True
+3,vue + vue.js + vuex,11,11,,120000.0,True
+3,vue + vue.js + webpack,13,13,,150000.0,True
+3,vue.js + адаптивная верстка + кроссбраузерная верстка,16,16,,95000.0,True
+3,vuejs + адаптивная верстка + кроссбраузерная верстка,12,12,,150000.0,True
+3,webpack + адаптивная верстка + кроссбраузерная верстка,16,16,,114000.0,True
+3,адаптивная верстка + валидная верстка + кроссбраузерная верстка,15,15,,80000.0,True

@@ -1,0 +1,8 @@
+{
+  "file": "it_vacancies_2024.csv",
+  "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "bytes": 847619384,
+  "rows": 229388,
+  "hw3_input_identical": true,
+  "schema": "source: string\nvacancy_id: string\nstatus: string\nsnapshot_date: string\npublished_at: string\narea: string\nemployer_id: string\nemployer_inn: string\nemployer_ogrn: string\nemployer_name: string\nname: string\nrole: string\nsphere: string\nsalary_from: string\nsalary_to: string\ncurrency: string\ngross: string\nexperience: string\nschedule: string\nemployment: string\nkey_skills: string\ndescription: string\nurl: string"
+}

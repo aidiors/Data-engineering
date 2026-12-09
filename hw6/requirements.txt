@@ -1,0 +1,7 @@
+pyspark==3.5.8
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+pandas==2.3.3
+requests==2.32.5
+fastavro==1.12.1
+setuptools==80.9.0

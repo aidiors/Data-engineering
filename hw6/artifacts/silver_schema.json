@@ -1,0 +1,132 @@
+{
+  "type": "struct",
+  "fields": [
+    {
+      "id": 1,
+      "name": "source",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 2,
+      "name": "vacancy_id",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 3,
+      "name": "vacancy_id_num",
+      "type": "long",
+      "required": false
+    },
+    {
+      "id": 4,
+      "name": "name",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 5,
+      "name": "role",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 6,
+      "name": "area",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 7,
+      "name": "published_date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "id": 8,
+      "name": "published_ts",
+      "type": "timestamp",
+      "required": false
+    },
+    {
+      "id": 9,
+      "name": "skills",
+      "type": {
+        "type": "list",
+        "element-id": 21,
+        "element": "string",
+        "element-required": false
+      },
+      "required": false
+    },
+    {
+      "id": 10,
+      "name": "salary_from_num",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 11,
+      "name": "salary_to_num",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 12,
+      "name": "currency",
+      "type": "string",
+      "required": false
+    },
+    {
+      "id": 13,
+      "name": "gross_bool",
+      "type": "boolean",
+      "required": false
+    },
+    {
+      "id": 14,
+      "name": "fx_rub",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 15,
+      "name": "fx_date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "id": 16,
+      "name": "salary_original",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 17,
+      "name": "salary_bounds_valid",
+      "type": "boolean",
+      "required": false
+    },
+    {
+      "id": 18,
+      "name": "salary_hw3",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 19,
+      "name": "salary_net_rub",
+      "type": "double",
+      "required": false
+    },
+    {
+      "id": 20,
+      "name": "experience",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "schema-id": 0,
+  "identifier-field-ids": []
+}

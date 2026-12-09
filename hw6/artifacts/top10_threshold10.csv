@@ -1,0 +1,31 @@
+﻿k,stack,skills,vacancies,salary_count,median_salary,min_salary_count,rank
+1,"[""jenkins""]",jenkins,17,12,433442.92500000005,10,1
+1,"[""управление командой""]",управление командой,21,10,304500.0,10,2
+1,"[""leaflet""]",leaflet,20,19,265000.0,10,3
+1,"[""webrtc""]",webrtc,16,10,245000.0,10,4
+1,"[""ci/cd""]",ci/cd,64,19,230000.0,10,5
+1,"[""websockets""]",websockets,52,13,230000.0,10,6
+1,"[""rxjs""]",rxjs,100,38,209725.0,10,7
+1,"[""websocket""]",websocket,61,33,200000.0,10,8
+1,"[""atlassian jira""]",atlassian jira,88,28,200000.0,10,9
+1,"[""unit testing""]",unit testing,44,21,200000.0,10,10
+2,"[""javascript"", ""jenkins""]",javascript + jenkins,16,12,433442.92500000005,10,1
+2,"[""sass"", ""английский язык""]",sass + английский язык,13,11,352082.4,10,2
+2,"[""redux"", ""английский язык""]",redux + английский язык,21,16,351960.2,10,3
+2,"[""webpack"", ""английский язык""]",webpack + английский язык,17,14,300919.0,10,4
+2,"[""rest"", ""ооп""]",rest + ооп,13,12,300000.0,10,5
+2,"[""html"", ""leaflet""]",html + leaflet,16,15,293625.0,10,6
+2,"[""leaflet"", ""ui""]",leaflet + ui,13,13,293625.0,10,7
+2,"[""leaflet"", ""ux""]",leaflet + ux,13,13,293625.0,10,8
+2,"[""javascript"", ""leaflet""]",javascript + leaflet,13,12,293625.0,10,9
+2,"[""vue.js"", ""верстка""]",vue.js + верстка,29,19,261000.0,10,10
+3,"[""docker"", ""node.js"", ""vue.js""]",docker + node.js + vue.js,13,10,439930.80000000005,10,1
+3,"[""docker"", ""html"", ""node.js""]",docker + html + node.js,21,11,434646.9,10,2
+3,"[""css"", ""docker"", ""node.js""]",css + docker + node.js,17,12,433442.92500000005,10,3
+3,"[""docker"", ""html"", ""vue.js""]",docker + html + vue.js,16,12,433442.92500000005,10,4
+3,"[""css"", ""docker"", ""vue.js""]",css + docker + vue.js,19,13,432238.95,10,5
+3,"[""docker"", ""javascript"", ""node.js""]",docker + javascript + node.js,38,17,400000.0,10,6
+3,"[""docker"", ""redux"", ""webpack""]",docker + redux + webpack,28,13,362997.2,10,7
+3,"[""javascript"", ""redux"", ""английский язык""]",javascript + redux + английский язык,17,13,362997.2,10,8
+3,"[""redux"", ""typescript"", ""английский язык""]",redux + typescript + английский язык,16,13,362997.2,10,9
+3,"[""docker"", ""javascript"", ""jest""]",docker + javascript + jest,12,10,357539.80000000005,10,10

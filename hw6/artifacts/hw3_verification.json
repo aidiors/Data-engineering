@@ -1,0 +1,9 @@
+{
+  "published_groups": 1192,
+  "legacy_mismatches": 0,
+  "new_definition_changed_groups": 1133,
+  "original_threshold": 20,
+  "assignment_initial_threshold": 30,
+  "ranking": "median descending, salary_count descending, skills ascending",
+  "explanation": "HW3: net RUR only, threshold 20, ranked by delta vs complement. Current assignment: gross converted to net, historical FX, DQ range, threshold 30, ranked by median. Legacy recomputation uses HW3's exact salary and skill definitions."
+}

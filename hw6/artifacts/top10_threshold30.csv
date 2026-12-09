@@ -1,0 +1,31 @@
+﻿k,stack,skills,vacancies,salary_count,median_salary,min_salary_count,rank
+1,"[""rxjs""]",rxjs,100,38,209725.0,30,1
+1,"[""websocket""]",websocket,61,33,200000.0,30,2
+1,"[""docker""]",docker,256,115,175000.0,30,3
+1,"[""mobx""]",mobx,142,46,170000.0,30,4
+1,"[""typescript""]",typescript,2341,934,155000.0,30,5
+1,"[""angular""]",angular,448,149,155000.0,30,6
+1,"[""nuxt""]",nuxt,103,50,152500.0,30,7
+1,"[""react""]",react,1964,827,150000.0,30,8
+1,"[""redux""]",redux,713,314,150000.0,30,9
+1,"[""webpack""]",webpack,461,237,150000.0,30,10
+2,"[""typescript"", ""английский язык""]",typescript + английский язык,59,33,230000.0,30,1
+2,"[""react"", ""английский язык""]",react + английский язык,61,35,217434.71,30,2
+2,"[""rxjs"", ""typescript""]",rxjs + typescript,75,35,215000.0,30,3
+2,"[""frontend"", ""react.js""]",frontend + react.js,58,33,210000.0,30,4
+2,"[""docker"", ""webpack""]",docker + webpack,57,34,205000.0,30,5
+2,"[""react.js"", ""typescript""]",react.js + typescript,147,82,200000.0,30,6
+2,"[""docker"", ""javascript""]",docker + javascript,174,80,200000.0,30,7
+2,"[""reactjs"", ""typescript""]",reactjs + typescript,133,67,200000.0,30,8
+2,"[""angular"", ""typescript""]",angular + typescript,291,106,191350.0,30,9
+2,"[""javascript"", ""mobx""]",javascript + mobx,99,32,190000.0,30,10
+3,"[""react"", ""react.js"", ""typescript""]",react + react.js + typescript,63,35,250000.0,30,1
+3,"[""frontend"", ""javascript"", ""react.js""]",frontend + javascript + react.js,56,31,212500.0,30,2
+3,"[""javascript"", ""reactjs"", ""typescript""]",javascript + reactjs + typescript,108,54,208800.0,30,3
+3,"[""react"", ""reactjs"", ""typescript""]",react + reactjs + typescript,75,42,208800.0,30,4
+3,"[""javascript"", ""react.js"", ""typescript""]",javascript + react.js + typescript,122,61,205000.0,30,5
+3,"[""docker"", ""javascript"", ""react""]",docker + javascript + react,95,32,205000.0,30,6
+3,"[""angular"", ""javascript"", ""typescript""]",angular + javascript + typescript,197,68,202500.0,30,7
+3,"[""docker"", ""git"", ""javascript""]",docker + git + javascript,92,42,200000.0,30,8
+3,"[""docker"", ""javascript"", ""typescript""]",docker + javascript + typescript,108,38,200000.0,30,9
+3,"[""docker"", ""react"", ""typescript""]",docker + react + typescript,94,32,190000.0,30,10
