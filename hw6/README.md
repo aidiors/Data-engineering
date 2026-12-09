@@ -4,6 +4,7 @@
 
 - [Отчёт PDF](output/pdf/Dubovik_Nikita_hw6.pdf)
 - [Отчёт HTML](report.html)
+- [Архив для сдачи с каталогом и таблицами Iceberg](https://github.com/aidiors/Data-engineering/releases/download/hw6/hw6_submission.zip)
 - [Конвейер](pipeline.py), [тесты](test_pipeline.py)
 - [Результаты и метаданные](artifacts/)
 - [Восстановление каталога после переноса](restore_catalog.py)
