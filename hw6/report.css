@@ -1,0 +1,9 @@
+body { background: #0a101d; color: #edf1fa; font: 18px/1.5 "Times New Roman", serif; max-width: 1000px; margin: 48px auto; padding: 0 24px; }
+.cover { font-size: 42px; font-weight: bold; }
+.title { font-size: 30px; font-weight: bold; margin-top: 60px; }
+.heading { color: #79dcff; font-size: 23px; font-weight: bold; }
+.small { color: #b8c5dc; font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #0f1929; }
+th, td { padding: 9px; border: 1px solid #293b55; text-align: left; }
+th { background: #1c2940; }
+pre { background: #0f1929; padding: 18px; font: 14px/1.5 Consolas, monospace; overflow: auto; }

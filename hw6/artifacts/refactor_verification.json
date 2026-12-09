@@ -1,0 +1,9 @@
+{
+  "silver.frontend": 6057,
+  "gold.skill_salaries": 184443,
+  "ml_predictions_equal": true,
+  "max_probability_difference": 6.48925357893404e-13,
+  "roc_auc_difference": 1.3281906292572643e-06,
+  "pr_auc_difference": 5.562673303094456e-07,
+  "aggregate_artifacts_equal": true
+}

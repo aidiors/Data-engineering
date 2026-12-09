@@ -1,64 +1,250 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><title>ДЗ 6 — PySpark и Iceberg</title>
-<style>body{font:16px/1.55 system-ui,sans-serif;max-width:1180px;margin:40px auto;padding:0 24px;color:#152239;background:#f7f9fc}h1,h2,h3{line-height:1.2}h2{margin-top:42px;border-bottom:2px solid #d5deee;padding-bottom:8px}table{border-collapse:collapse;background:white;font-size:13px;width:100%}td,th{padding:9px 10px;text-align:left;border:1px solid #dce3ee}th{background:#e8effa}code,pre{background:#e9edf4;padding:3px 6px;border-radius:4px}pre{white-space:pre-wrap;padding:16px}.scroll{overflow:auto}a{color:#145aba}.lead{font-size:20px}.note{border-left:4px solid #4076b7;padding:8px 18px;background:#edf3fb}@media print{body{background:white;margin:0;font-size:11px}h2{break-after:avoid}.scroll{overflow:visible}table{font-size:9px}tr{break-inside:avoid}}</style>
-<h1>Медианные зарплаты навыков на PySpark и Apache Iceberg</h1>
-<p class="lead">Дубовик Никита · Вариант 8: программист, разработчик Frontend · Домашнее задание 6</p>
-<p>Дата выполнения: 2026-12-09. PySpark 3.5.8, Python 3.12, PyIceberg 0.10.0, Java 17, локальный запуск в Ubuntu/WSL2.</p>
-<h2>1. Исходные данные и воспроизводимость</h2>
-<p>Использован полный <code>it_vacancies_2024.csv</code>, а не общий файл всех вакансий. SHA-256 совпадает с манифестом ДЗ 3: <code>303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65</code>. Размер — 847 619 384 байта. Сравнение опирается на код и сохранённые результаты ветки main репозитория <a href="https://github.com/aidiors/Data-engineering">Data-engineering</a>, коммит <code>f1abea89658dd42f1613faf291a28b0caa8e5432</code>. Ветки hw4 и hw5 проверены; они посвящены ZooKeeper и Kubernetes и не меняют определение сегмента из ДЗ 3.</p>
-<div class="scroll"><table><thead><tr><th>слой</th><th>строки</th><th>содержание</th></tr></thead><tbody><tr><td>Bronze</td><td>229388</td><td>Все ИТ-вакансии, все поля string</td></tr><tr><td>Silver</td><td>6057</td><td>Frontend; 2513 сопоставимых зарплат</td></tr><tr><td>Gold</td><td>184443</td><td>Навыки, пары, тройки; обе версии в одной таблице</td></tr></tbody></table></div>
-<h2>2. Bronze: сырые данные</h2>
-<p>CSV читается с учётом кавычек, многострочных описаний и BOM. Каждые 20 000 записей записываются через PyIceberg в <code>bronze.vacancies</code>. Все 23 исходные колонки имеют тип string, в том числе зарплаты, даты и gross; пустые исходные строки сохранены. Физический формат — Parquet. Локальный SQL-каталог хранится в <code>lake/catalog.db</code>, файлы таблиц — в <code>lake/warehouse</code>.</p>
-<p>Чтение в Spark выполняется по списку файлов конкретного снапшота, который планирует PyIceberg. Так не попадают старые и незафиксированные файлы. Адаптер рассчитан на используемые здесь append/overwrite таблицы; при наличии row-delete файлов он явно прекращает чтение. Нативный Spark SQL Iceberg-коннектор в этом варианте не используется.</p>
-<h2>3. Silver: сегмент, типы и деньги</h2>
-<p>Отбор в PySpark: роль <code>Программист, разработчик</code> и регулярное выражение из ДЗ 3 для Frontend/Front-end/фронтенд в названии. ID преобразован в bigint, дата публикации — в date/timestamp UTC, границы зарплаты — в double, gross — в boolean. Навыки разделяются по точке с запятой, очищаются от Unicode-пробелов, переводятся в нижний регистр, дедуплицируются и сортируются. Синонимы react/react.js не объединяются, как в основном расчёте ДЗ 3.</p>
-<p>Зарплаты в USD/EUR/KZT/UZS переводятся в RUB по официальному курсу ЦБ, действовавшему на дату публикации: стоимость делится на номинал валюты; на выходные берётся последний опубликованный курс. XML-ответы ЦБ и готовая таблица курсов сохранены в artifacts. Для RUR коэффициент равен 1. При gross=false сумма уже чистая. При gross=true применяется учебная модель НДФЛ 2024 года: налоговый резидент РФ, одинаковая месячная зарплата весь год, без вычетов и иных доходов; 13% до 5 млн RUB годового дохода, 15% с превышения. Сначала пересчитываются обе границы в чистые RUB, затем берётся их среднее; при одной границе используется она. Сумма округляется до копеек. Это сопоставимая оценка месячной зарплаты, а не расчёт индивидуального налога или фактического дохода.</p>
-<p>Основание ставок: <a href="https://www.nalog.gov.ru/html/sites/www.rn24.nalog.ru/nvkk/07-2024.pdf">ФНС, июль 2024, с. 4</a>. Исторические курсы: <a href="https://www.cbr.ru/development/SXML/">XML-сервисы Банка России</a>.</p>
-<p>Для сопоставления сохранена колонка <code>salary_hw3</code>: только исходные RUR и gross=false, без нового ограничения 10 000–2 000 000. Основная колонка <code>salary_net_rub</code> использует новые правила.</p>
-<p>Таблица <code>silver.frontend</code> имеет реальную Iceberg-партицию <code>months(published_date)</code>; это не просто папки с названием месяца. Метаданные схемы и партиций сохранены.</p>
-<div class="scroll"><table><thead><tr><th>month</th><th>vacancies</th><th>salary_count</th></tr></thead><tbody><tr><td>2023-12</td><td>303</td><td>138</td></tr><tr><td>2024-01</td><td>326</td><td>139</td></tr><tr><td>2024-02</td><td>663</td><td>291</td></tr><tr><td>2024-03</td><td>990</td><td>372</td></tr><tr><td>2024-04</td><td>289</td><td>109</td></tr><tr><td>2024-05</td><td>434</td><td>202</td></tr><tr><td>2024-06</td><td>328</td><td>170</td></tr><tr><td>2024-07</td><td>634</td><td>282</td></tr><tr><td>2024-08</td><td>1241</td><td>477</td></tr><tr><td>2024-09</td><td>849</td><td>333</td></tr></tbody></table></div>
-<h3>Проверки качества</h3>
-<div class="scroll"><table><thead><tr><th>проверка</th><th>аномалии</th></tr></thead><tbody><tr><td>required_fields</td><td>0</td></tr><tr><td>publication_date</td><td>0</td></tr><tr><td>salary_bounds</td><td>0</td></tr><tr><td>salary_unit</td><td>0</td></tr><tr><td>salary_range</td><td>4</td></tr><tr><td>skills_structure</td><td>0</td></tr><tr><td>duplicate_identity</td><td>0</td></tr></tbody></table></div>
-<ol><li>Обязательные source, числовой ID и название: без них нельзя надёжно идентифицировать и считать вакансии.</li><li>Дата должна разбираться и не превышать дату запуска: это защищает партиции и временную проверку ML.</li><li>Границы зарплаты должны быть конечными положительными числами и from≤to: отсеиваются опечатки и обратные интервалы.</li><li>При наличии суммы обязательны известные gross и валютный курс: иначе нельзя сопоставлять единицы.</li><li>Итоговая чистая зарплата должна быть в диапазоне 10 000–2 000 000 RUB: ловятся аномалии суммы, валюты или периода.</li><li>Навыки не должны содержать пустых элементов, дубликатов и краевых пробелов: это защищает число комбинаций.</li><li>Пара source/vacancy_id уникальна: повторное наблюдение не должно увеличивать число вакансий.</li></ol><p>Ошибочные суммы становятся NULL, сама вакансия сохраняется для подсчёта спроса. Записи без идентичности или даты уходят в карантин; при дубликатах ID расчёт останавливается. Отсутствие зарплаты или навыков само по себе не считается ошибкой. Логика каждой проверки объяснена также в комментариях к коду.</p>
-<div class="scroll"><table><thead><tr><th>currency</th><th>gross_bool</th><th>vacancies</th><th>salary_count</th></tr></thead><tbody><tr><td>KZT</td><td>False</td><td>1</td><td>1</td></tr><tr><td>USD</td><td>True</td><td>33</td><td>33</td></tr><tr><td>USD</td><td>False</td><td>80</td><td>80</td></tr><tr><td>RUR</td><td>False</td><td>1851</td><td>1849</td></tr><tr><td>EUR</td><td>False</td><td>12</td><td>12</td></tr><tr><td></td><td>—</td><td>3540</td><td>0</td></tr><tr><td>EUR</td><td>True</td><td>3</td><td>3</td></tr><tr><td>RUR</td><td>True</td><td>535</td><td>533</td></tr><tr><td>UZS</td><td>False</td><td>2</td><td>2</td></tr></tbody></table></div>
-<h3>Четыре аномальные зарплаты</h3>
-<div class="scroll"><table><thead><tr><th>source</th><th>vacancy_id</th><th>name</th><th>salary_from</th><th>salary_to</th><th>currency</th><th>gross</th><th>salary_net_candidate</th></tr></thead><tbody><tr><td>hh</td><td>90729105</td><td>WEB-программист/разработчик сайтов интернет-магазинов (Full-stack, Frontend)</td><td>120</td><td>120</td><td>RUR</td><td>false</td><td>120</td></tr><tr><td>hh</td><td>92003928</td><td>Frontend-разработчик</td><td></td><td>1600</td><td>RUR</td><td>false</td><td>1,600</td></tr><tr><td>hh</td><td>92889628</td><td>Frontend-разработчик</td><td>90</td><td>150</td><td>RUR</td><td>true</td><td>104.4</td></tr><tr><td>hh</td><td>92506905</td><td>Frontend-разработчик на Битрикс</td><td>1000</td><td></td><td>RUR</td><td>true</td><td>870</td></tr></tbody></table></div>
-<h2>4. Gold: навыки и точная медиана</h2>
-<p>PySpark перечисляет неупорядоченные комбинации из 1, 2 и 3 различных навыков одной вакансии. Каждая вакансия даёт каждому своему стеку один голос; вакансии без навыков не дают комбинаций. Для стека считаются общее число вакансий, число пригодных зарплат и точная <code>median</code> (при чётном количестве — среднее двух центральных значений). Approximate percentile не используется. Медиана публикуется по числу указанных пригодных зарплат, а не по общему числу вакансий. Строки малых групп сохраняются с NULL-медианой. Таблица — <code>gold.skill_salaries</code>.</p>
-<h3>Топ-10: порог 30</h3>
-<div class="scroll"><table><thead><tr><th>k</th><th>rank</th><th>skills</th><th>vacancies</th><th>salary_count</th><th>median_salary</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>rxjs</td><td>100</td><td>38</td><td>209,725</td></tr><tr><td>1</td><td>2</td><td>websocket</td><td>61</td><td>33</td><td>200,000</td></tr><tr><td>1</td><td>3</td><td>docker</td><td>256</td><td>115</td><td>175,000</td></tr><tr><td>1</td><td>4</td><td>mobx</td><td>142</td><td>46</td><td>170,000</td></tr><tr><td>1</td><td>5</td><td>typescript</td><td>2341</td><td>934</td><td>155,000</td></tr><tr><td>1</td><td>6</td><td>angular</td><td>448</td><td>149</td><td>155,000</td></tr><tr><td>1</td><td>7</td><td>nuxt</td><td>103</td><td>50</td><td>152,500</td></tr><tr><td>1</td><td>8</td><td>react</td><td>1964</td><td>827</td><td>150,000</td></tr><tr><td>1</td><td>9</td><td>redux</td><td>713</td><td>314</td><td>150,000</td></tr><tr><td>1</td><td>10</td><td>webpack</td><td>461</td><td>237</td><td>150,000</td></tr><tr><td>2</td><td>1</td><td>typescript + английский язык</td><td>59</td><td>33</td><td>230,000</td></tr><tr><td>2</td><td>2</td><td>react + английский язык</td><td>61</td><td>35</td><td>217,434.71</td></tr><tr><td>2</td><td>3</td><td>rxjs + typescript</td><td>75</td><td>35</td><td>215,000</td></tr><tr><td>2</td><td>4</td><td>frontend + react.js</td><td>58</td><td>33</td><td>210,000</td></tr><tr><td>2</td><td>5</td><td>docker + webpack</td><td>57</td><td>34</td><td>205,000</td></tr><tr><td>2</td><td>6</td><td>react.js + typescript</td><td>147</td><td>82</td><td>200,000</td></tr><tr><td>2</td><td>7</td><td>docker + javascript</td><td>174</td><td>80</td><td>200,000</td></tr><tr><td>2</td><td>8</td><td>reactjs + typescript</td><td>133</td><td>67</td><td>200,000</td></tr><tr><td>2</td><td>9</td><td>angular + typescript</td><td>291</td><td>106</td><td>191,350</td></tr><tr><td>2</td><td>10</td><td>javascript + mobx</td><td>99</td><td>32</td><td>190,000</td></tr><tr><td>3</td><td>1</td><td>react + react.js + typescript</td><td>63</td><td>35</td><td>250,000</td></tr><tr><td>3</td><td>2</td><td>frontend + javascript + react.js</td><td>56</td><td>31</td><td>212,500</td></tr><tr><td>3</td><td>3</td><td>javascript + reactjs + typescript</td><td>108</td><td>54</td><td>208,800</td></tr><tr><td>3</td><td>4</td><td>react + reactjs + typescript</td><td>75</td><td>42</td><td>208,800</td></tr><tr><td>3</td><td>5</td><td>javascript + react.js + typescript</td><td>122</td><td>61</td><td>205,000</td></tr><tr><td>3</td><td>6</td><td>docker + javascript + react</td><td>95</td><td>32</td><td>205,000</td></tr><tr><td>3</td><td>7</td><td>angular + javascript + typescript</td><td>197</td><td>68</td><td>202,500</td></tr><tr><td>3</td><td>8</td><td>docker + git + javascript</td><td>92</td><td>42</td><td>200,000</td></tr><tr><td>3</td><td>9</td><td>docker + javascript + typescript</td><td>108</td><td>38</td><td>200,000</td></tr><tr><td>3</td><td>10</td><td>docker + react + typescript</td><td>94</td><td>32</td><td>190,000</td></tr></tbody></table></div>
-<h3>Топ-10: порог 10</h3>
-<div class="scroll"><table><thead><tr><th>k</th><th>rank</th><th>skills</th><th>vacancies</th><th>salary_count</th><th>median_salary</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>jenkins</td><td>17</td><td>12</td><td>433,442.925</td></tr><tr><td>1</td><td>2</td><td>управление командой</td><td>21</td><td>10</td><td>304,500</td></tr><tr><td>1</td><td>3</td><td>leaflet</td><td>20</td><td>19</td><td>265,000</td></tr><tr><td>1</td><td>4</td><td>webrtc</td><td>16</td><td>10</td><td>245,000</td></tr><tr><td>1</td><td>5</td><td>ci/cd</td><td>64</td><td>19</td><td>230,000</td></tr><tr><td>1</td><td>6</td><td>websockets</td><td>52</td><td>13</td><td>230,000</td></tr><tr><td>1</td><td>7</td><td>rxjs</td><td>100</td><td>38</td><td>209,725</td></tr><tr><td>1</td><td>8</td><td>websocket</td><td>61</td><td>33</td><td>200,000</td></tr><tr><td>1</td><td>9</td><td>atlassian jira</td><td>88</td><td>28</td><td>200,000</td></tr><tr><td>1</td><td>10</td><td>unit testing</td><td>44</td><td>21</td><td>200,000</td></tr><tr><td>2</td><td>1</td><td>javascript + jenkins</td><td>16</td><td>12</td><td>433,442.925</td></tr><tr><td>2</td><td>2</td><td>sass + английский язык</td><td>13</td><td>11</td><td>352,082.4</td></tr><tr><td>2</td><td>3</td><td>redux + английский язык</td><td>21</td><td>16</td><td>351,960.2</td></tr><tr><td>2</td><td>4</td><td>webpack + английский язык</td><td>17</td><td>14</td><td>300,919</td></tr><tr><td>2</td><td>5</td><td>rest + ооп</td><td>13</td><td>12</td><td>300,000</td></tr><tr><td>2</td><td>6</td><td>html + leaflet</td><td>16</td><td>15</td><td>293,625</td></tr><tr><td>2</td><td>7</td><td>leaflet + ui</td><td>13</td><td>13</td><td>293,625</td></tr><tr><td>2</td><td>8</td><td>leaflet + ux</td><td>13</td><td>13</td><td>293,625</td></tr><tr><td>2</td><td>9</td><td>javascript + leaflet</td><td>13</td><td>12</td><td>293,625</td></tr><tr><td>2</td><td>10</td><td>vue.js + верстка</td><td>29</td><td>19</td><td>261,000</td></tr><tr><td>3</td><td>1</td><td>docker + node.js + vue.js</td><td>13</td><td>10</td><td>439,930.8</td></tr><tr><td>3</td><td>2</td><td>docker + html + node.js</td><td>21</td><td>11</td><td>434,646.9</td></tr><tr><td>3</td><td>3</td><td>css + docker + node.js</td><td>17</td><td>12</td><td>433,442.925</td></tr><tr><td>3</td><td>4</td><td>docker + html + vue.js</td><td>16</td><td>12</td><td>433,442.925</td></tr><tr><td>3</td><td>5</td><td>css + docker + vue.js</td><td>19</td><td>13</td><td>432,238.95</td></tr><tr><td>3</td><td>6</td><td>docker + javascript + node.js</td><td>38</td><td>17</td><td>400,000</td></tr><tr><td>3</td><td>7</td><td>docker + redux + webpack</td><td>28</td><td>13</td><td>362,997.2</td></tr><tr><td>3</td><td>8</td><td>javascript + redux + английский язык</td><td>17</td><td>13</td><td>362,997.2</td></tr><tr><td>3</td><td>9</td><td>redux + typescript + английский язык</td><td>16</td><td>13</td><td>362,997.2</td></tr><tr><td>3</td><td>10</td><td>docker + javascript + jest</td><td>12</td><td>10</td><td>357,539.8</td></tr></tbody></table></div>
-<h2>5. Сверка с ДЗ 3</h2>
-<p>Пересчитаны все 1192 опубликованных групп ДЗ 3 с исходными определениями. Расхождений в числе зарплат и медиане: <strong>0</strong>. При новых правилах число наблюдений или медиана меняются у 1133 из этих групп.</p>
-<p>Выявлены три причины отличий от старого отчёта. В ДЗ 3 использовались только уже чистые рублёвые зарплаты; теперь включены gross после налога и валютные суммы после конвертации, введён контроль диапазона. Фактический config.json ДЗ 3 задаёт порог 20 и минимум 20 вакансий в дополнении; в новом условии первая версия имеет порог 30. В старом отчёте рейтинг строился по разнице медиан с/без навыка и содержал топ-8; здесь нужен топ-10, который однозначно задан как медиана по убыванию, затем число зарплат по убыванию, затем строка навыков. Поэтому для корректного сравнения старый полный CSV дополнительно отсортирован по новой метрике. Метка hw3 обозначает первую версию новой витрины по условию (порог 30), а не буквальную копию старой методики.</p>
-<p>Таблица ниже показывает новую первую десятку каждого размера стека и значения старого расчёта для тех же групп. Полная сверка всех опубликованных групп — <code>artifacts/hw3_comparison_all.csv</code>; старый топ-10 по медиане — <code>artifacts/hw3_published_top10_by_median.csv</code>. Пустое published-значение означает, что группа отсутствовала в опубликованном CSV ДЗ 3; hw3_count и hw3_median показывают её пересчёт по старой методике.</p>
-<div class="scroll"><table><thead><tr><th>k</th><th>rank</th><th>skills</th><th>published_count</th><th>hw3_count</th><th>published_median</th><th>hw3_median</th><th>salary_count</th><th>median_salary</th><th>legacy_equal</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>rxjs</td><td>29</td><td>29</td><td>230,000</td><td>230,000</td><td>38</td><td>209,725</td><td>True</td></tr><tr><td>1</td><td>2</td><td>websocket</td><td>26</td><td>26</td><td>200,000</td><td>200,000</td><td>33</td><td>200,000</td><td>True</td></tr><tr><td>1</td><td>3</td><td>docker</td><td>65</td><td>65</td><td>165,000</td><td>165,000</td><td>115</td><td>175,000</td><td>True</td></tr><tr><td>1</td><td>4</td><td>mobx</td><td>34</td><td>34</td><td>200,000</td><td>200,000</td><td>46</td><td>170,000</td><td>True</td></tr><tr><td>1</td><td>5</td><td>typescript</td><td>725</td><td>725</td><td>155,000</td><td>155,000</td><td>934</td><td>155,000</td><td>True</td></tr><tr><td>1</td><td>6</td><td>angular</td><td>122</td><td>122</td><td>153,000</td><td>153,000</td><td>149</td><td>155,000</td><td>True</td></tr><tr><td>1</td><td>7</td><td>nuxt</td><td>45</td><td>45</td><td>150,000</td><td>150,000</td><td>50</td><td>152,500</td><td>True</td></tr><tr><td>1</td><td>8</td><td>react</td><td>608</td><td>608</td><td>150,000</td><td>150,000</td><td>827</td><td>150,000</td><td>True</td></tr><tr><td>1</td><td>9</td><td>redux</td><td>225</td><td>225</td><td>150,000</td><td>150,000</td><td>314</td><td>150,000</td><td>True</td></tr><tr><td>1</td><td>10</td><td>webpack</td><td>194</td><td>194</td><td>150,000</td><td>150,000</td><td>237</td><td>150,000</td><td>True</td></tr><tr><td>2</td><td>1</td><td>typescript + английский язык</td><td>—</td><td>15</td><td>—</td><td>135,000</td><td>33</td><td>230,000</td><td>—</td></tr><tr><td>2</td><td>2</td><td>react + английский язык</td><td>—</td><td>17</td><td>—</td><td>135,000</td><td>35</td><td>217,434.71</td><td>—</td></tr><tr><td>2</td><td>3</td><td>rxjs + typescript</td><td>26</td><td>26</td><td>230,000</td><td>230,000</td><td>35</td><td>215,000</td><td>True</td></tr><tr><td>2</td><td>4</td><td>frontend + react.js</td><td>30</td><td>30</td><td>221,250</td><td>221,250</td><td>33</td><td>210,000</td><td>True</td></tr><tr><td>2</td><td>5</td><td>docker + webpack</td><td>—</td><td>18</td><td>—</td><td>177,500</td><td>34</td><td>205,000</td><td>—</td></tr><tr><td>2</td><td>6</td><td>react.js + typescript</td><td>66</td><td>66</td><td>202,500</td><td>202,500</td><td>82</td><td>200,000</td><td>True</td></tr><tr><td>2</td><td>7</td><td>docker + javascript</td><td>40</td><td>40</td><td>170,000</td><td>170,000</td><td>80</td><td>200,000</td><td>True</td></tr><tr><td>2</td><td>8</td><td>reactjs + typescript</td><td>43</td><td>43</td><td>200,000</td><td>200,000</td><td>67</td><td>200,000</td><td>True</td></tr><tr><td>2</td><td>9</td><td>angular + typescript</td><td>88</td><td>88</td><td>190,000</td><td>190,000</td><td>106</td><td>191,350</td><td>True</td></tr><tr><td>2</td><td>10</td><td>javascript + mobx</td><td>26</td><td>26</td><td>190,000</td><td>190,000</td><td>32</td><td>190,000</td><td>True</td></tr><tr><td>3</td><td>1</td><td>react + react.js + typescript</td><td>29</td><td>29</td><td>250,000</td><td>250,000</td><td>35</td><td>250,000</td><td>True</td></tr><tr><td>3</td><td>2</td><td>frontend + javascript + react.js</td><td>29</td><td>29</td><td>230,000</td><td>230,000</td><td>31</td><td>212,500</td><td>True</td></tr><tr><td>3</td><td>3</td><td>javascript + reactjs + typescript</td><td>39</td><td>39</td><td>200,000</td><td>200,000</td><td>54</td><td>208,800</td><td>True</td></tr><tr><td>3</td><td>4</td><td>react + reactjs + typescript</td><td>24</td><td>24</td><td>250,000</td><td>250,000</td><td>42</td><td>208,800</td><td>True</td></tr><tr><td>3</td><td>5</td><td>javascript + react.js + typescript</td><td>54</td><td>54</td><td>205,000</td><td>205,000</td><td>61</td><td>205,000</td><td>True</td></tr><tr><td>3</td><td>6</td><td>docker + javascript + react</td><td>—</td><td>16</td><td>—</td><td>205,000</td><td>32</td><td>205,000</td><td>—</td></tr><tr><td>3</td><td>7</td><td>angular + javascript + typescript</td><td>56</td><td>56</td><td>205,000</td><td>205,000</td><td>68</td><td>202,500</td><td>True</td></tr><tr><td>3</td><td>8</td><td>docker + git + javascript</td><td>24</td><td>24</td><td>157,500</td><td>157,500</td><td>42</td><td>200,000</td><td>True</td></tr><tr><td>3</td><td>9</td><td>docker + javascript + typescript</td><td>21</td><td>21</td><td>200,000</td><td>200,000</td><td>38</td><td>200,000</td><td>True</td></tr><tr><td>3</td><td>10</td><td>docker + react + typescript</td><td>—</td><td>12</td><td>—</td><td>205,000</td><td>32</td><td>190,000</td><td>—</td></tr></tbody></table></div>
-<h2>6. Снапшоты, метка hw3 и смена правила</h2>
-<p>Первая витрина записана с порогом 30, её снапшоту присвоена Iceberg tag <code>hw3</code>. После этого витрина пересчитана с порогом 10 и перезаписана через PyIceberg overwrite. Старая версия читается через разрешение имени <code>table.refs()['hw3'].snapshot_id</code> и snapshot scan. Сравнение выполняется в Spark по размеру и составу стека, а не по позиции строки. Системные операции overwrite могут создавать промежуточный снапшот удаления; все они отражены ниже.</p>
-<div class="scroll"><table><thead><tr><th>committed_at</th><th>snapshot_id</th><th>parent_id</th><th>operation</th><th>manifest_list</th><th>summary</th></tr></thead><tbody><tr><td>2026-12-09 16:41:08.091000</td><td>6431900597695289943</td><td>—</td><td>append</td><td>file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-6431900597695289943-0-6b5f26ba-b2a3-413d-b224-4dd0546f387a.avro</td><td>[[&#x27;added-files-size&#x27;, &#x27;2493149&#x27;], [&#x27;added-data-files&#x27;, &#x27;1&#x27;], [&#x27;added-records&#x27;, &#x27;184443&#x27;], [&#x27;salary.threshold&#x27;, &#x27;30&#x27;], [&#x27;version.label&#x27;, &#x27;hw3&#x27;], [&#x27;total-data-files&#x27;, &#x27;1&#x27;], [&#x27;total-delete-files&#x27;, &#x27;0&#x27;], [&#x27;total-records&#x27;, &#x27;184443&#x27;], [&#x27;total-files-size&#x27;, &#x27;2493149&#x27;], [&#x27;total-position-deletes&#x27;, &#x27;0&#x27;], [&#x27;total-equality-deletes&#x27;, &#x27;0&#x27;]]</td></tr><tr><td>2026-12-09 16:41:12.262000</td><td>8283070823399013016</td><td>6431900597695289943</td><td>delete</td><td>file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-8283070823399013016-0-abc498b4-9531-4494-a887-bc00930de3d2.avro</td><td>[[&#x27;removed-files-size&#x27;, &#x27;2493149&#x27;], [&#x27;deleted-data-files&#x27;, &#x27;1&#x27;], [&#x27;deleted-records&#x27;, &#x27;184443&#x27;], [&#x27;salary.threshold&#x27;, &#x27;10&#x27;], [&#x27;version.label&#x27;, &#x27;threshold10&#x27;], [&#x27;total-data-files&#x27;, &#x27;0&#x27;], [&#x27;total-delete-files&#x27;, &#x27;0&#x27;], [&#x27;total-records&#x27;, &#x27;0&#x27;], [&#x27;total-files-size&#x27;, &#x27;0&#x27;], [&#x27;total-position-deletes&#x27;, &#x27;0&#x27;], [&#x27;total-equality-deletes&#x27;, &#x27;0&#x27;]]</td></tr><tr><td>2026-12-09 16:41:12.368000</td><td>2961803283353110820</td><td>8283070823399013016</td><td>append</td><td>file:///mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/outputs/Data-engineering/hw6/lake/warehouse/gold/skill_salaries/metadata/snap-2961803283353110820-0-a96f96a9-ef00-49f0-aae7-97a77ff232bd.avro</td><td>[[&#x27;added-files-size&#x27;, &#x27;2500515&#x27;], [&#x27;added-data-files&#x27;, &#x27;1&#x27;], [&#x27;added-records&#x27;, &#x27;184443&#x27;], [&#x27;salary.threshold&#x27;, &#x27;10&#x27;], [&#x27;version.label&#x27;, &#x27;threshold10&#x27;], [&#x27;total-data-files&#x27;, &#x27;1&#x27;], [&#x27;total-delete-files&#x27;, &#x27;0&#x27;], [&#x27;total-records&#x27;, &#x27;184443&#x27;], [&#x27;total-files-size&#x27;, &#x27;2500515&#x27;], [&#x27;total-position-deletes&#x27;, &#x27;0&#x27;], [&#x27;total-equality-deletes&#x27;, &#x27;0&#x27;]]</td></tr></tbody></table></div>
-<h3>История и ссылки</h3>
-<div class="scroll"><table><thead><tr><th>made_current_at</th><th>snapshot_id</th><th>parent_id</th><th>is_current_ancestor</th></tr></thead><tbody><tr><td>2026-12-09 16:41:08.091000</td><td>6431900597695289943</td><td>—</td><td>True</td></tr><tr><td>2026-12-09 16:41:12.262000</td><td>8283070823399013016</td><td>6431900597695289943</td><td>True</td></tr><tr><td>2026-12-09 16:41:12.368000</td><td>2961803283353110820</td><td>8283070823399013016</td><td>True</td></tr></tbody></table></div>
-<div class="scroll"><table><thead><tr><th>name</th><th>type</th><th>snapshot_id</th><th>max_reference_age_in_ms</th><th>min_snapshots_to_keep</th><th>max_snapshot_age_in_ms</th></tr></thead><tbody><tr><td>main</td><td>BRANCH</td><td>2961803283353110820</td><td>—</td><td>—</td><td>—</td></tr><tr><td>hw3</td><td>TAG</td><td>6431900597695289943</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
-<h3>Результат сравнения версий</h3>
-<div class="scroll"><table><thead><tr><th>k</th><th>groups</th><th>newly_available_medians</th><th>medians_at_30</th><th>medians_at_10</th></tr></thead><tbody><tr><td>1</td><td>1470</td><td>66</td><td>68</td><td>134</td></tr><tr><td>2</td><td>22963</td><td>694</td><td>328</td><td>1022</td></tr><tr><td>3</td><td>160010</td><td>2054</td><td>475</td><td>2529</td></tr></tbody></table></div>
-<p>Автоматически проверено: набор стеков и число вакансий/зарплат неизменны; опубликованные при ≥30 зарплатах медианы совпадают; изменения допустимы только для групп с 10–29 зарплатами. Полный список новых медиан — <code>artifacts/version_changes.csv</code>.</p>
-<div class="scroll"><table><thead><tr><th>k</th><th>skills</th><th>old_count</th><th>new_count</th><th>old_median</th><th>new_median</th><th>changed</th></tr></thead><tbody><tr><td>1</td><td>adobe photoshop</td><td>21</td><td>21</td><td>—</td><td>69,600</td><td>True</td></tr><tr><td>1</td><td>agile</td><td>14</td><td>14</td><td>—</td><td>200,000</td><td>True</td></tr><tr><td>1</td><td>agile project management</td><td>15</td><td>15</td><td>—</td><td>142,500</td><td>True</td></tr><tr><td>1</td><td>android</td><td>23</td><td>23</td><td>—</td><td>120,000</td><td>True</td></tr><tr><td>1</td><td>ant design</td><td>12</td><td>12</td><td>—</td><td>200,000</td><td>True</td></tr><tr><td>1</td><td>asp.net</td><td>10</td><td>10</td><td>—</td><td>49,500</td><td>True</td></tr><tr><td>1</td><td>atlassian jira</td><td>28</td><td>28</td><td>—</td><td>200,000</td><td>True</td></tr><tr><td>1</td><td>axios</td><td>22</td><td>22</td><td>—</td><td>152,348.395</td><td>True</td></tr><tr><td>1</td><td>bem</td><td>24</td><td>24</td><td>—</td><td>105,000</td><td>True</td></tr><tr><td>1</td><td>c#</td><td>18</td><td>18</td><td>—</td><td>49,750</td><td>True</td></tr><tr><td>1</td><td>ci/cd</td><td>19</td><td>19</td><td>—</td><td>230,000</td><td>True</td></tr><tr><td>1</td><td>cms wordpress</td><td>22</td><td>22</td><td>—</td><td>69,600</td><td>True</td></tr><tr><td>1</td><td>dart</td><td>22</td><td>22</td><td>—</td><td>120,000</td><td>True</td></tr><tr><td>1</td><td>docker-compose</td><td>15</td><td>15</td><td>—</td><td>121,800</td><td>True</td></tr><tr><td>1</td><td>flex</td><td>16</td><td>16</td><td>—</td><td>117,500</td><td>True</td></tr></tbody></table></div>
-<h2>7. Усложнение: Spark ML и временная проверка</h2>
-<p>Выбрана модель классификации по описанию вакансии: она расширяет аналитический конвейер и не требует отдельного кластера. Разметка — принадлежность варианту 8 по роли и названию; в признаки поступает только очищенное от HTML описание. Название, роль и список навыков не подаются в модель. RegexTokenizer → HashingTF (32 768 признаков) → IDF → LogisticRegression (40 итераций, regParam=0.05, порог=0.5). Веса классов вычислены только по обучению. IDF также обучается только на ранних месяцах; тест не используется для подбора параметров или порога.</p>
-<p>Обучение: 2023-12, 2024-01, 2024-02, 2024-03, 2024-04, 2024-05, 2024-06, 2024-07. Проверка: <strong>2024-08, 2024-09</strong> — два последних месяца, присутствующих в исходном CSV (последний месяц неполный). Случайного смешивания месяцев нет.</p>
-<div class="scroll"><table><thead><tr><th>train_rows</th><th>train_positive</th><th>test_rows</th><th>test_positive</th></tr></thead><tbody><tr><td>151107</td><td>3967</td><td>78281</td><td>2090</td></tr></tbody></table></div>
-<div class="scroll"><table><thead><tr><th>precision</th><th>recall</th><th>positive_f1</th><th>roc_auc</th><th>pr_auc</th><th>accuracy</th><th>majority_baseline_accuracy</th><th>majority_baseline_positive_f1</th><th>random_baseline_pr_auc</th></tr></thead><tbody><tr><td>0.6923</td><td>0.9</td><td>0.7826</td><td>0.9905</td><td>0.8299</td><td>0.9867</td><td>0.9733</td><td>0</td><td>0.0267</td></tr></tbody></table></div>
-<p>На отложенных данных F1 положительного класса = 0.7826, PR-AUC = 0.8299; базовая доля положительного класса = 0.0267. Это результат единственного зафиксированного временного теста.</p>
-<div class="scroll"><table><thead><tr><th>фактический класс</th><th>предсказан Frontend</th><th>предсказан другой</th></tr></thead><tbody><tr><td>Frontend</td><td>1881</td><td>209</td></tr><tr><td>Другой</td><td>836</td><td>75355</td></tr></tbody></table></div>
-<p>Основная трудность — дисбаланс классов: высокая accuracy достигается даже постоянным ответом «другой». Поэтому приведены precision/recall/F1 положительного класса и PR-AUC вместе с базовыми моделями. Модель воспроизводит правило варианта по текстовым признакам; это не независимая экспертная разметка. Полные предсказания, метрики и обученный Spark PipelineModel сохранены. Второй практический вопрос — совместимость: установленная в Windows Java 26 заменена для запуска изолированным окружением Java 17 в WSL; каталоги и результаты остаются на диске пользователя.</p>
-<h2>8. Проверки, файлы и повторный запуск</h2>
-<p>Интеграционные тесты проверяют пересчёт gross/FX, открытые и ошибочные интервалы, будущие даты, очистку навыков, учёт вакансий без зарплаты, чётную медиану и включение границ 10/30. Дополнительно полный запуск проверяет исходный SHA-256, паритет всех групп ДЗ 3, ограничения сравнения снапшотов и чтение обеих версий из извлечённой копии архива после переноса путей.</p>
-<h3>Проверка восстановленного архива</h3>
-<div class="scroll"><table><thead><tr><th>bronze_rows</th><th>silver_rows</th><th>gold_rows</th><th>tag_hw3_rows</th><th>snapshots</th><th>tag_hw3_snapshot</th><th>current_snapshot</th><th>verified</th></tr></thead><tbody><tr><td>229388</td><td>6057</td><td>184443</td><td>184443</td><td>3</td><td>6431900597695289943</td><td>2961803283353110820</td><td>True</td></tr></tbody></table></div>
-<pre>
-----------------------------------------------------------------------
-Ran 4 tests in 19.665s
-
-OK</pre>
-<p>Программа: <code>pipeline.py</code>. Тесты: <code>test_pipeline.py</code>. Отчёт собран из фактических JSON/CSV в <code>artifacts/</code>; журналы выполнения и lock-файл зависимостей лежат рядом. Архив сдачи содержит исходники, отчёт, SQLite-каталог и все три таблицы Iceberg, включая старую и новую Gold. После распаковки в другую папку запустите <code>python restore_catalog.py lake</code>: скрипт переносит URI в метаданных и манифестах и проверяет чтение обеих версий. Полный расчёт: <code>python pipeline.py --csv /path/to/it_vacancies_2024.csv --as-of 2026-12-09</code>. Исходный CSV не дублируется в архиве: его точная копия уже представлена таблицей Bronze.</p>
-</html>
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<title>ДЗ 6. PySpark и Iceberg</title>
+<link rel="stylesheet" href="report.css"><body>
+<p class="heading">ДОМАШНЕЕ ЗАДАНИЕ 6</p>
+<p class="cover">Медианные зарплаты Frontend-разработчиков</p>
+<p class="body">PySpark, Apache Iceberg и SQLite</p>
+<p class="body">Выполнил Дубовик Никита</p>
+<p class="small">Индивидуальный вариант 8</p>
+<p class="small">Дата выполнения: 2026-12-09</p>
+<p class="title">Данные и слои Iceberg</p>
+<p class="body">Взял it_vacancies_2024.csv из ДЗ 3. Размер файла 847 619 384 байта. SHA-256 совпал с исходным манифестом.</p>
+<p class="body">CSV читается с учётом кавычек, BOM и многострочных описаний. Пакеты по 20 000 записей записаны через PyIceberg в Parquet. Все 23 исходные колонки оставлены строковыми. Пустые строки сохранены.</p>
+<p class="body">Каталог находится в lake/catalog.db. Файлы таблиц лежат в lake/warehouse. При чтении PyIceberg выбирает файлы заданного снапшота, затем их читает Spark. Старые и незафиксированные файлы в расчёт не попадают. Адаптер прекращает работу при наличии файлов удаления отдельных строк.</p>
+<p class="body">Расчёт выполнен в WSL2 с Ubuntu 24.04, Python 3.12 и Java 17. Использованы PySpark 3.5.8 и PyIceberg 0.10.0. Spark работает локально с четырьмя потоками и памятью драйвера 6 GB.</p>
+<pre>SHA-256
+303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65</pre>
+<table>
+<tr><th>Таблица</th><th>Строк</th><th>Содержание</th></tr>
+<tr><td>bronze.vacancies</td><td>229 388</td><td>Все ИТ-вакансии</td></tr>
+<tr><td>silver.frontend</td><td>6 057</td><td>Frontend, вариант 8</td></tr>
+<tr><td>gold.skill_salaries</td><td>184 443</td><td>Навыки, пары и тройки</td></tr>
+</table>
+<p class="title">Очистка и расчёт зарплат</p>
+<p class="body">В Silver отобраны вакансии с ролью «Программист, разработчик» и названием Frontend, Front-end или фронтенд по выражению из ДЗ 3. ID приведён к bigint, даты к date и timestamp, суммы к double, gross к boolean.</p>
+<p class="body">Навыки разделены по точке с запятой, очищены от краевых пробелов, переведены в нижний регистр и отсортированы. Повторы удалены. Синонимы react и react.js оставлены разными навыками.</p>
+<p class="body">USD, EUR, KZT и UZS пересчитаны в RUB по курсу ЦБ на дату публикации. Курс разделён на номинал валюты. На выходные взят последний действовавший курс. Исходные XML и таблица курсов сохранены в artifacts.</p>
+<p class="body">Для gross=true принята постоянная месячная зарплата налогового резидента РФ без вычетов и иных доходов. По правилам 2024 года вычтено 13% до 5 млн рублей годового дохода и 15% с превышения. Обе границы переведены в чистые RUB, затем взято их среднее. При одной границе использована она. Итог округлён до копеек.</p>
+<p class="body">Silver разбита по months(published_date) средствами Iceberg. Пригодная зарплата есть у 2 513 из 6 057 вакансий.</p>
+<table>
+<tr><th>Месяц</th><th>Вакансий</th><th>С зарплатой</th></tr>
+<tr><td>2023-12</td><td>303</td><td>138</td></tr>
+<tr><td>2024-01</td><td>326</td><td>139</td></tr>
+<tr><td>2024-02</td><td>663</td><td>291</td></tr>
+<tr><td>2024-03</td><td>990</td><td>372</td></tr>
+<tr><td>2024-04</td><td>289</td><td>109</td></tr>
+<tr><td>2024-05</td><td>434</td><td>202</td></tr>
+<tr><td>2024-06</td><td>328</td><td>170</td></tr>
+<tr><td>2024-07</td><td>634</td><td>282</td></tr>
+<tr><td>2024-08</td><td>1 241</td><td>477</td></tr>
+<tr><td>2024-09</td><td>849</td><td>333</td></tr>
+</table>
+<p class="title">Проверки качества данных</p>
+<p class="body">Ошибочная зарплата заменяется на NULL. Вакансия остаётся в числе вакансий со стеком. Записи без обязательных полей или даты попадают в карантин. При повторном source/ID расчёт останавливается. Отсутствие зарплаты или списка навыков не считается ошибкой.</p>
+<p class="body">Найдено четыре суммы ниже 10 000 RUB. Другие проверки не выявили нарушений. В коде у каждой проверки указаны её причина и аномалия.</p>
+<table>
+<tr><th>Проверка</th><th>Что выявляет</th><th>Строк</th></tr>
+<tr><td>required_fields</td><td>Пустые source, ID и название мешают учёту</td><td>0</td></tr>
+<tr><td>publication_date</td><td>Ошибочная или будущая дата искажает месяцы</td><td>0</td></tr>
+<tr><td>salary_bounds</td><td>Нечисловые, неположительные и обратные границы</td><td>0</td></tr>
+<tr><td>salary_unit</td><td>Неизвестный gross или курс мешает сравнению сумм</td><td>0</td></tr>
+<tr><td>salary_range</td><td>Чистая сумма вне 10 000-2 000 000 RUB</td><td>4</td></tr>
+<tr><td>skills_structure</td><td>Пустые и повторные навыки искажают сочетания</td><td>0</td></tr>
+<tr><td>duplicate_identity</td><td>Повтор source/ID увеличивает число вакансий</td><td>0</td></tr>
+</table>
+<p class="heading">Зарплаты вне диапазона</p>
+<table>
+<tr><th>ID</th><th>Валюта</th><th>gross</th><th>Чистая сумма, RUB</th></tr>
+<tr><td>90729105</td><td>RUR</td><td>false</td><td>120,00</td></tr>
+<tr><td>92003928</td><td>RUR</td><td>false</td><td>1 600,00</td></tr>
+<tr><td>92889628</td><td>RUR</td><td>true</td><td>104,40</td></tr>
+<tr><td>92506905</td><td>RUR</td><td>true</td><td>870,00</td></tr>
+</table>
+<p class="title">Отдельные навыки</p>
+<p class="body">Стек входит в вакансию один раз. В число вакансий входят записи без зарплаты. Медиана считается по пригодным зарплатам. При чётном числе значений берётся среднее двух центральных. Рейтинг отсортирован по медиане, числу зарплат и названию стека. Малые группы сохранены с NULL вместо медианы.</p>
+<p class="heading">Топ-10 при пороге 30 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>rxjs</td><td>100</td><td>38</td><td>209 725,00</td></tr>
+<tr><td>websocket</td><td>61</td><td>33</td><td>200 000,00</td></tr>
+<tr><td>docker</td><td>256</td><td>115</td><td>175 000,00</td></tr>
+<tr><td>mobx</td><td>142</td><td>46</td><td>170 000,00</td></tr>
+<tr><td>typescript</td><td>2 341</td><td>934</td><td>155 000,00</td></tr>
+<tr><td>angular</td><td>448</td><td>149</td><td>155 000,00</td></tr>
+<tr><td>nuxt</td><td>103</td><td>50</td><td>152 500,00</td></tr>
+<tr><td>react</td><td>1 964</td><td>827</td><td>150 000,00</td></tr>
+<tr><td>redux</td><td>713</td><td>314</td><td>150 000,00</td></tr>
+<tr><td>webpack</td><td>461</td><td>237</td><td>150 000,00</td></tr>
+</table>
+<p class="heading">Топ-10 при пороге 10 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>jenkins</td><td>17</td><td>12</td><td>433 442,93</td></tr>
+<tr><td>управление командой</td><td>21</td><td>10</td><td>304 500,00</td></tr>
+<tr><td>leaflet</td><td>20</td><td>19</td><td>265 000,00</td></tr>
+<tr><td>webrtc</td><td>16</td><td>10</td><td>245 000,00</td></tr>
+<tr><td>ci/cd</td><td>64</td><td>19</td><td>230 000,00</td></tr>
+<tr><td>websockets</td><td>52</td><td>13</td><td>230 000,00</td></tr>
+<tr><td>rxjs</td><td>100</td><td>38</td><td>209 725,00</td></tr>
+<tr><td>websocket</td><td>61</td><td>33</td><td>200 000,00</td></tr>
+<tr><td>atlassian jira</td><td>88</td><td>28</td><td>200 000,00</td></tr>
+<tr><td>unit testing</td><td>44</td><td>21</td><td>200 000,00</td></tr>
+</table>
+<p class="title">Пары навыков</p>
+<p class="body">Для каждой вакансии сформированы все пары различных навыков. Пара учитывается один раз независимо от порядка навыков в исходной строке. Правила медианы и сортировки совпадают с расчётом отдельных навыков.</p>
+<p class="heading">Топ-10 при пороге 30 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>typescript + английский язык</td><td>59</td><td>33</td><td>230 000,00</td></tr>
+<tr><td>react + английский язык</td><td>61</td><td>35</td><td>217 434,71</td></tr>
+<tr><td>rxjs + typescript</td><td>75</td><td>35</td><td>215 000,00</td></tr>
+<tr><td>frontend + react.js</td><td>58</td><td>33</td><td>210 000,00</td></tr>
+<tr><td>docker + webpack</td><td>57</td><td>34</td><td>205 000,00</td></tr>
+<tr><td>react.js + typescript</td><td>147</td><td>82</td><td>200 000,00</td></tr>
+<tr><td>docker + javascript</td><td>174</td><td>80</td><td>200 000,00</td></tr>
+<tr><td>reactjs + typescript</td><td>133</td><td>67</td><td>200 000,00</td></tr>
+<tr><td>angular + typescript</td><td>291</td><td>106</td><td>191 350,00</td></tr>
+<tr><td>javascript + mobx</td><td>99</td><td>32</td><td>190 000,00</td></tr>
+</table>
+<p class="heading">Топ-10 при пороге 10 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>javascript + jenkins</td><td>16</td><td>12</td><td>433 442,93</td></tr>
+<tr><td>sass + английский язык</td><td>13</td><td>11</td><td>352 082,40</td></tr>
+<tr><td>redux + английский язык</td><td>21</td><td>16</td><td>351 960,20</td></tr>
+<tr><td>webpack + английский язык</td><td>17</td><td>14</td><td>300 919,00</td></tr>
+<tr><td>rest + ооп</td><td>13</td><td>12</td><td>300 000,00</td></tr>
+<tr><td>html + leaflet</td><td>16</td><td>15</td><td>293 625,00</td></tr>
+<tr><td>leaflet + ui</td><td>13</td><td>13</td><td>293 625,00</td></tr>
+<tr><td>leaflet + ux</td><td>13</td><td>13</td><td>293 625,00</td></tr>
+<tr><td>javascript + leaflet</td><td>13</td><td>12</td><td>293 625,00</td></tr>
+<tr><td>vue.js + верстка</td><td>29</td><td>19</td><td>261 000,00</td></tr>
+</table>
+<p class="title">Тройки навыков</p>
+<p class="body">Для каждой вакансии сформированы все тройки различных навыков. Один и тот же навык не повторяется внутри тройки. После снижения порога в рейтинге появились группы с 10-29 пригодными зарплатами.</p>
+<p class="heading">Топ-10 при пороге 30 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>react + react.js + typescript</td><td>63</td><td>35</td><td>250 000,00</td></tr>
+<tr><td>frontend + javascript + react.js</td><td>56</td><td>31</td><td>212 500,00</td></tr>
+<tr><td>javascript + reactjs + typescript</td><td>108</td><td>54</td><td>208 800,00</td></tr>
+<tr><td>react + reactjs + typescript</td><td>75</td><td>42</td><td>208 800,00</td></tr>
+<tr><td>javascript + react.js + typescript</td><td>122</td><td>61</td><td>205 000,00</td></tr>
+<tr><td>docker + javascript + react</td><td>95</td><td>32</td><td>205 000,00</td></tr>
+<tr><td>angular + javascript + typescript</td><td>197</td><td>68</td><td>202 500,00</td></tr>
+<tr><td>docker + git + javascript</td><td>92</td><td>42</td><td>200 000,00</td></tr>
+<tr><td>docker + javascript + typescript</td><td>108</td><td>38</td><td>200 000,00</td></tr>
+<tr><td>docker + react + typescript</td><td>94</td><td>32</td><td>190 000,00</td></tr>
+</table>
+<p class="heading">Топ-10 при пороге 10 зарплат</p>
+<table>
+<tr><th>Навыки</th><th>Вакансий</th><th>Зарплат</th><th>Медиана, RUB</th></tr>
+<tr><td>docker + node.js + vue.js</td><td>13</td><td>10</td><td>439 930,80</td></tr>
+<tr><td>docker + html + node.js</td><td>21</td><td>11</td><td>434 646,90</td></tr>
+<tr><td>css + docker + node.js</td><td>17</td><td>12</td><td>433 442,93</td></tr>
+<tr><td>docker + html + vue.js</td><td>16</td><td>12</td><td>433 442,93</td></tr>
+<tr><td>css + docker + vue.js</td><td>19</td><td>13</td><td>432 238,95</td></tr>
+<tr><td>docker + javascript + node.js</td><td>38</td><td>17</td><td>400 000,00</td></tr>
+<tr><td>docker + redux + webpack</td><td>28</td><td>13</td><td>362 997,20</td></tr>
+<tr><td>javascript + redux + английский язык</td><td>17</td><td>13</td><td>362 997,20</td></tr>
+<tr><td>redux + typescript + английский язык</td><td>16</td><td>13</td><td>362 997,20</td></tr>
+<tr><td>docker + javascript + jest</td><td>12</td><td>10</td><td>357 539,80</td></tr>
+</table>
+<p class="title">Сверка с ДЗ 3</p>
+<p class="body">Повторил старый расчёт для всех 1 192 опубликованных групп. Число зарплат и медиана совпали во всех группах. В ДЗ 3 использовались только RUR с gross=false. Порог в config.json равен 20, также требовалось 20 вакансий вне группы. Рейтинг старого отчёта строился по разнице медиан с навыком и без него.</p>
+<p class="body">В новом задании исходный порог равен 30. В расчёт добавлены зарплаты до налога и валютные суммы, введена проверка диапазона. Из-за этих правил изменились 1 133 из 1 192 старых групп. Отбор вакансий и очистка навыков совпадают.</p>
+<p class="body">Для сверки сохранена salary_hw3 по старым правилам. Первая версия новой витрины получила метку hw3, как требует условие. Она использует новые правила зарплаты и порог 30.</p>
+<p class="body">Полная сверка лежит в artifacts/hw3_comparison_all.csv. Новый топ-10 каждого размера стека сопоставлен со старым расчётом в hw3_top10_comparison.csv. Старые группы отсортированы по медиане в hw3_published_top10_by_median.csv.</p>
+<p class="heading">Примеры сверки</p>
+<table>
+<tr><th>Стек</th><th>Зарплат ДЗ 3</th><th>Медиана ДЗ 3</th><th>Новая медиана</th></tr>
+<tr><td>rxjs</td><td>29</td><td>230 000,00</td><td>209 725,00</td></tr>
+<tr><td>websocket</td><td>26</td><td>200 000,00</td><td>200 000,00</td></tr>
+<tr><td>docker</td><td>65</td><td>165 000,00</td><td>175 000,00</td></tr>
+<tr><td>typescript + английский язык</td><td>15</td><td>135 000,00</td><td>230 000,00</td></tr>
+<tr><td>react + английский язык</td><td>17</td><td>135 000,00</td><td>217 434,71</td></tr>
+<tr><td>rxjs + typescript</td><td>26</td><td>230 000,00</td><td>215 000,00</td></tr>
+<tr><td>react + react.js + typescript</td><td>29</td><td>250 000,00</td><td>250 000,00</td></tr>
+<tr><td>frontend + javascript + react.js</td><td>29</td><td>230 000,00</td><td>212 500,00</td></tr>
+<tr><td>javascript + reactjs + typescript</td><td>39</td><td>200 000,00</td><td>208 800,00</td></tr>
+</table>
+<p class="title">История снапшотов и смена порога</p>
+<p class="body">Сначала записана витрина с порогом 30 и создана метка hw3. Затем записана версия с порогом 10. История Gold содержит три снапшота. Overwrite сначала удалил старые файлы, затем добавил новые.</p>
+<p class="body">Старая версия прочитана через refs()[&#x27;hw3&#x27;].snapshot_id. Сравнение выполнено по размеру и составу стека.</p>
+<p class="body">Добавлено 2 814 медиан для групп с 10-29 зарплатами. Набор стеков и числа вакансий не изменились. Медианы групп с 30 зарплатами и более совпали. Полный список изменений сохранён в artifacts/version_changes.csv.</p>
+<p class="heading">Вывод истории таблицы, время UTC</p>
+<pre>2026-12-09 16:41:08.091000
+  snapshot_id = 6431900597695289943
+  parent_id   = None
+2026-12-09 16:41:12.262000
+  snapshot_id = 8283070823399013016
+  parent_id   = 6431900597695289943
+2026-12-09 16:41:12.368000
+  snapshot_id = 2961803283353110820
+  parent_id   = 8283070823399013016</pre>
+<pre>main  BRANCH 2961803283353110820
+hw3   TAG    6431900597695289943</pre>
+<table>
+<tr><th>Размер</th><th>Групп</th><th>Медиан при 30</th><th>При 10</th><th>Добавлено</th></tr>
+<tr><td>1</td><td>1 470</td><td>68</td><td>134</td><td>66</td></tr>
+<tr><td>2</td><td>22 963</td><td>328</td><td>1 022</td><td>694</td></tr>
+<tr><td>3</td><td>160 010</td><td>475</td><td>2 529</td><td>2 054</td></tr>
+</table>
+<p class="title">Усложнение со Spark ML</p>
+<p class="body">Выбрал классификацию вакансий по описанию, чтобы проверить, можно ли находить Frontend-вакансии без названия должности в признаках. Метка класса получена по роли и названию из варианта 8. В признаки передано только описание с удалёнными HTML-тегами.</p>
+<p class="body">RegexTokenizer разбивает текст на слова. HashingTF формирует 32 768 признаков. Далее применены IDF и LogisticRegression с regParam=0.05, 40 итерациями и порогом 0.5. Веса классов и IDF рассчитаны только на обучающей части.</p>
+<p class="body">Для обучения использованы месяцы с декабря 2023 по июль 2024. Проверка проведена на августе и сентябре 2024. Последний месяц в CSV неполный. Тестовые месяцы не участвовали в обучении или подборе порога.</p>
+<p class="body">Frontend составляет 2,67% тестовой части. Из-за дисбаланса постоянный ответ «другой» даёт accuracy 0,9733, но F1 для Frontend равен нулю. Поэтому для оценки использованы также F1 и PR-AUC. Модель воспроизводит правило варианта по тексту. Предсказания, метрики и обученная модель сохранены в artifacts.</p>
+<table>
+<tr><th>Часть</th><th>Вакансий</th><th>Frontend</th></tr>
+<tr><td>Обучение</td><td>151 107</td><td>3 967</td></tr>
+<tr><td>Проверка</td><td>78 281</td><td>2 090</td></tr>
+</table>
+<table>
+<tr><th>Метрика</th><th>Значение</th><th>Метрика</th><th>Значение</th></tr>
+<tr><td>Precision</td><td>0,6923</td><td>Recall</td><td>0,9000</td></tr>
+<tr><td>F1 класса Frontend</td><td>0,7826</td><td>PR-AUC</td><td>0,8299</td></tr>
+<tr><td>ROC-AUC</td><td>0,9905</td><td>Accuracy</td><td>0,9867</td></tr>
+</table>
+<table>
+<tr><th>Фактический класс</th><th>Предсказан Frontend</th><th>Предсказан другой</th></tr>
+<tr><td>Frontend</td><td>1 881</td><td>209</td></tr>
+<tr><td>Другой</td><td>836</td><td>75 355</td></tr>
+</table>
+<p class="title">Проверки и запуск</p>
+<p class="body">Четыре интеграционных теста проверяют налог и валюту, открытые и ошибочные интервалы, будущие даты, очистку навыков, чётную медиану, пороги 10 и 30, запись Iceberg и чтение по метке. Ruff проверен с E, F, I, UP, B, SIM. Форматирование использует LF. Проверка типов выполнена через ty.</p>
+<p class="body">Для запуска PySpark потребовалась Java 17 в WSL. Для toPandas в Python 3.12 добавлен setuptools, поскольку Spark 3.5 использует distutils.</p>
+<p class="body">Архив распакован в другую папку. restore_catalog.py обновил пути в SQLite, JSON и Avro. Обе версии Gold прочитаны, их ID сохранены.</p>
+<p class="body">Модули storage.py, transforms.py, validation.py и model.py содержат работу с таблицами, преобразования, сверку и обучение. pipeline.py запускает этапы. Для нового расчёта задаётся пустая папка через --lake. Архив содержит код, отчёты, SQLite-каталог, модель и таблицы трёх слоёв. Исходный CSV представлен в Bronze.</p>
+<pre>Ruff
+ruff 0.17.6
+ruff check .
+All checks passed!
+ruff format --check .
+11 files already formatted
+ty check .
+ty 1.3.0
+All checks passed!
+Code comments
+7 data quality checks
+LF line endings
+unittest
+Ran 4 tests
+OK
+</pre>
+<pre>bronze_rows = 229388
+silver_rows = 6057
+gold_rows = 184443
+snapshots = 3</pre>
+<p class="heading">Команды из каталога hw6</p>
+<pre>pip install -r requirements-lock.txt
+python -m unittest -v test_pipeline
+ruff check .
+ruff format --check .
+ty check .
+python pipeline.py --csv /path/it_vacancies_2024.csv
+python make_report.py
+python restore_catalog.py lake</pre>
+<p class="heading">Источники</p>
+<p class="small">ДЗ 3: github.com/aidiors/Data-engineering, коммит f1abea89658dd42f1613faf291a28b0caa8e5432. Курсы валют: www.cbr.ru/development/SXML/. Ставки НДФЛ 2024 года: «Налоговые вести Красноярского края», № 7, июль 2024, с. 4.</p>
+</body></html>

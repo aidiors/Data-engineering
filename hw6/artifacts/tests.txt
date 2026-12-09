@@ -1,48 +1,51 @@
 Setting default log level to "WARN".
 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
-26/12/09 19:40:23 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 20:00:07 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
 test_iceberg_sqlite_month_partition_and_tag_survive_overwrite (test_pipeline.PipelineTests.test_iceberg_sqlite_month_partition_and_tag_survive_overwrite) ... /mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
   if LooseVersion(pandas.__version__) < LooseVersion(minimum_pandas_version):
-[Stage 0:>                                                          (0 + 2) / 2]                                                                                /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 42692), raddr=('127.0.0.1', 37459)>
+[Stage 0:>                                                          (0 + 2) / 2]                                                                                /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 33070), raddr=('127.0.0.1', 35121)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 /mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyiceberg/table/__init__.py:715: UserWarning: Delete operation did not match any records
   warnings.warn("Delete operation did not match any records")
 /mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
   if LooseVersion(pandas.__version__) < LooseVersion(minimum_pandas_version):
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 42904), raddr=('127.0.0.1', 33909)>
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 56058), raddr=('127.0.0.1', 43681)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 47190), raddr=('127.0.0.1', 39683)>
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 48832), raddr=('127.0.0.1', 37389)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 42038), raddr=('127.0.0.1', 41767)>
-  self._sock = None
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-ok
-test_salary_normalization_and_quality_policy (test_pipeline.PipelineTests.test_salary_normalization_and_quality_policy) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 36102), raddr=('127.0.0.1', 35929)>
-  self._sock = None
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 36100), raddr=('127.0.0.1', 35957)>
-  self._sock = None
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 41732), raddr=('127.0.0.1', 36881)>
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 59798), raddr=('127.0.0.1', 44609)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ok
-test_threshold_uses_paid_count_and_inclusive_boundaries (test_pipeline.PipelineTests.test_threshold_uses_paid_count_and_inclusive_boundaries) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 58686), raddr=('127.0.0.1', 40521)>
+test_salary_normalization_and_quality_policy (test_pipeline.PipelineTests.test_salary_normalization_and_quality_policy) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 59092), raddr=('127.0.0.1', 38781)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 51886), raddr=('127.0.0.1', 37611)>
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 54444), raddr=('127.0.0.1', 45693)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 60200), raddr=('127.0.0.1', 38557)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 49752), raddr=('127.0.0.1', 34789)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ok
-test_vacancy_combinations_include_unpaid_and_exact_even_median (test_pipeline.PipelineTests.test_vacancy_combinations_include_unpaid_and_exact_even_median) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 54874), raddr=('127.0.0.1', 40715)>
+test_threshold_uses_paid_count_and_inclusive_boundaries (test_pipeline.PipelineTests.test_threshold_uses_paid_count_and_inclusive_boundaries) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 46150), raddr=('127.0.0.1', 45295)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 38254), raddr=('127.0.0.1', 38203)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_vacancy_combinations_include_unpaid_and_exact_even_median (test_pipeline.PipelineTests.test_vacancy_combinations_include_unpaid_and_exact_even_median) ... /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 33316), raddr=('127.0.0.1', 44047)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 19.665s
+Ran 4 tests in 21.960s
 
 OK

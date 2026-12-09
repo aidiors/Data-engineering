@@ -1,158 +1,415 @@
-"""Generate a standalone Russian HTML report from measured artifacts."""
 import html
 import json
+import os
 from pathlib import Path
+from xml.sax.saxutils import escape
+
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import (
+    HRFlowable,
+    PageBreak,
+    Paragraph,
+    Preformatted,
+    SimpleDocTemplate,
+    Spacer,
+    Table,
+    TableStyle,
+)
 
 ROOT = Path(__file__).resolve().parent
 ART = ROOT / "artifacts"
+WIDTH = A4[0] - 64
+PALETTE = {
+    "background": "#0A101D",
+    "panel": "#0F1929",
+    "header": "#1C2940",
+    "border": "#293B55",
+    "text": "#EDF1FA",
+    "cyan": "#79DCFF",
+    "muted": "#B8C5DC",
+}
+COLORS = {name: colors.HexColor(value) for name, value in PALETTE.items()}
 
 
 def read(name):
     return json.loads((ART / f"{name}.json").read_text(encoding="utf-8"))
 
 
-def table(rows, columns=None):
-    if not rows:
-        return "<p>Строк нет.</p>"
-    columns = columns or list(rows[0])
-    def cell(value):
-        if value is None:
-            return "—"
-        if isinstance(value, float):
-            return f"{value:,.4f}".rstrip("0").rstrip(".")
-        return html.escape(str(value))
-    return '<div class="scroll"><table><thead><tr>' + "".join(f"<th>{html.escape(c)}</th>" for c in columns) + \
-        "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{cell(r.get(c))}</td>" for c in columns) +
-        "</tr>" for r in rows) + "</tbody></table></div>"
+def text(value):
+    result = str(value)
+    if any(char in result for char in ";\u2010\u2011\u2012\u2013\u2014\u2015"):
+        raise ValueError(f"Invalid punctuation: {result}")
+    return result
+
+
+def number(value, decimals=0):
+    if value is None:
+        return "нет"
+    return f"{value:,.{decimals}f}".replace(",", " ").replace(".", ",")
+
+
+def register_fonts():
+    directory = Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts"
+    names = {"Text": "times.ttf", "Bold": "timesbd.ttf", "Mono": "consola.ttf"}
+    if not (directory / "times.ttf").exists():
+        directory = Path("/usr/share/fonts/truetype/dejavu")
+        names = {
+            "Text": "DejaVuSerif.ttf",
+            "Bold": "DejaVuSerif-Bold.ttf",
+            "Mono": "DejaVuSansMono.ttf",
+        }
+    for name, filename in names.items():
+        pdfmetrics.registerFont(TTFont(name, str(directory / filename)))
+    pdfmetrics.registerFontFamily(
+        "Text", normal="Text", bold="Bold", italic="Text", boldItalic="Bold"
+    )
+
+
+class Report:
+    def __init__(self):
+        self.story = []
+        self.html = [
+            '<!doctype html><html lang="ru"><meta charset="utf-8">',
+            "<title>ДЗ 6. PySpark и Iceberg</title>",
+            '<link rel="stylesheet" href="report.css"><body>',
+        ]
+        self.styles = {}
+        for name, font, size, leading, color in [
+            ("body", "Text", 11.5, 15.6, "text"),
+            ("small", "Text", 9.4, 12.5, "muted"),
+            ("title", "Bold", 22, 26, "text"),
+            ("heading", "Bold", 14, 18, "cyan"),
+            ("cover", "Bold", 29, 33, "text"),
+            ("code", "Mono", 8, 11, "text"),
+        ]:
+            self.styles[name] = ParagraphStyle(
+                name,
+                fontName=font,
+                fontSize=size,
+                leading=leading,
+                textColor=COLORS[color],
+                spaceAfter=12,
+                keepWithNext=name in {"title", "heading"},
+            )
+
+    def paragraph(self, value, style="body"):
+        value = text(value)
+        self.story.append(Paragraph(escape(value), self.styles[style]))
+        self.html.append(f'<p class="{style}">{html.escape(value)}</p>')
+
+    def section(self, title):
+        self.story.append(PageBreak())
+        self.paragraph(title, "title")
+
+    def heading(self, title):
+        self.paragraph(title, "heading")
+
+    def output(self, value):
+        value = text(value)
+        self.story.append(Preformatted(value, self.styles["code"]))
+        self.html.append(f"<pre>{html.escape(value)}</pre>")
+
+    def table(self, headers, rows, widths, size=9.5):
+        style = ParagraphStyle(
+            "cell",
+            fontName="Text",
+            fontSize=size,
+            leading=size + 3,
+            textColor=COLORS["text"],
+        )
+        data = [
+            [Paragraph(escape(text(v)), style) for v in row] for row in [headers, *rows]
+        ]
+        table = Table(data, colWidths=widths, repeatRows=1, hAlign="LEFT")
+        table.setStyle(
+            TableStyle(
+                [
+                    ("BACKGROUND", (0, 0), (-1, -1), COLORS["panel"]),
+                    ("BACKGROUND", (0, 0), (-1, 0), COLORS["header"]),
+                    ("BOX", (0, 0), (-1, -1), 0.7, COLORS["border"]),
+                    ("LINEBELOW", (0, 0), (-1, 0), 0.7, COLORS["cyan"]),
+                    ("LINEBELOW", (0, 1), (-1, -1), 0.35, COLORS["border"]),
+                    ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                    ("LEFTPADDING", (0, 0), (-1, -1), 7),
+                    ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+                    ("TOPPADDING", (0, 0), (-1, -1), 6),
+                    ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+                ]
+            )
+        )
+        self.story.extend([table, Spacer(1, 10)])
+        self.html.append("<table>")
+        for i, row in enumerate([headers, *rows]):
+            tag = "th" if i == 0 else "td"
+            cells = "".join(f"<{tag}>{html.escape(text(v))}</{tag}>" for v in row)
+            self.html.append(f"<tr>{cells}</tr>")
+        self.html.append("</table>")
+
+    def save(self):
+        target = ROOT / "output/pdf/Dubovik_Nikita_variant8_hw6.pdf"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        document = SimpleDocTemplate(
+            str(target),
+            pagesize=A4,
+            leftMargin=32,
+            rightMargin=32,
+            topMargin=48,
+            bottomMargin=42,
+            title="PySpark и Iceberg",
+            author="Дубовик Никита",
+        )
+        document.build(self.story, onFirstPage=background, onLaterPages=background)
+        (ROOT / "report.html").write_text(
+            "\n".join([*self.html, "</body></html>"]), encoding="utf-8", newline="\n"
+        )
+        print(target)
+
+
+def background(canvas, document):
+    canvas.saveState()
+    canvas.setFillColor(COLORS["background"])
+    canvas.rect(0, 0, *A4, fill=1, stroke=0)
+    canvas.setStrokeColor(COLORS["border"])
+    canvas.setLineWidth(0.45)
+    canvas.circle(A4[0] + 8, A4[1] + 8, 115, stroke=1, fill=0)
+    canvas.circle(-35, -32, 114, stroke=1, fill=0)
+    if document.page > 1:
+        canvas.setFont("Text", 10)
+        canvas.setFillColor(COLORS["cyan"])
+        canvas.drawString(32, A4[1] - 23, "FRONTEND")
+        canvas.setStrokeColor(COLORS["cyan"])
+        canvas.setLineWidth(1.6)
+        canvas.line(32, A4[1] - 32, A4[0] - 100, A4[1] - 32)
+        canvas.setStrokeColor(colors.HexColor("#A78BFA"))
+        canvas.line(A4[0] - 100, A4[1] - 32, A4[0] - 32, A4[1] - 32)
+    canvas.setFillColor(colors.HexColor("#7285A2"))
+    canvas.setFont("Text", 9)
+    canvas.drawString(32, 22, "Инженерия данных")
+    canvas.drawRightString(A4[0] - 32, 22, str(document.page))
+    canvas.restoreState()
 
 
 def main():
-    run, quality, hw3, ml = (read(n) for n in ["run", "quality", "hw3_verification", "ml_metrics"])
-    parts = ["""<!doctype html><html lang="ru"><meta charset="utf-8"><title>ДЗ 6 — PySpark и Iceberg</title>
-<style>body{font:16px/1.55 system-ui,sans-serif;max-width:1180px;margin:40px auto;padding:0 24px;color:#152239;background:#f7f9fc}h1,h2,h3{line-height:1.2}h2{margin-top:42px;border-bottom:2px solid #d5deee;padding-bottom:8px}table{border-collapse:collapse;background:white;font-size:13px;width:100%}td,th{padding:9px 10px;text-align:left;border:1px solid #dce3ee}th{background:#e8effa}code,pre{background:#e9edf4;padding:3px 6px;border-radius:4px}pre{white-space:pre-wrap;padding:16px}.scroll{overflow:auto}a{color:#145aba}.lead{font-size:20px}.note{border-left:4px solid #4076b7;padding:8px 18px;background:#edf3fb}@media print{body{background:white;margin:0;font-size:11px}h2{break-after:avoid}.scroll{overflow:visible}table{font-size:9px}tr{break-inside:avoid}}</style>
-<h1>Медианные зарплаты навыков на PySpark и Apache Iceberg</h1>
-<p class="lead">Дубовик Никита · Вариант 8: программист, разработчик Frontend · Домашнее задание 6</p>""",
-    f"<p>Дата выполнения: {run['as_of']}. PySpark {run['spark']}, Python 3.12, PyIceberg 0.10.0, Java 17, локальный запуск в Ubuntu/WSL2.</p>",
-    "<h2>1. Исходные данные и воспроизводимость</h2>",
-    "<p>Использован полный <code>it_vacancies_2024.csv</code>, а не общий файл всех вакансий. "
-    "SHA-256 совпадает с манифестом ДЗ 3: <code>303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65</code>. "
-    "Размер — 847 619 384 байта. Сравнение опирается на код и сохранённые результаты ветки main репозитория "
-    '<a href="https://github.com/aidiors/Data-engineering">Data-engineering</a>, коммит <code>f1abea89658dd42f1613faf291a28b0caa8e5432</code>. '
-    "Ветки hw4 и hw5 проверены; они посвящены ZooKeeper и Kubernetes и не меняют определение сегмента из ДЗ 3.</p>",
-    table([{"слой": "Bronze", "строки": run["bronze_rows"], "содержание": "Все ИТ-вакансии, все поля string"},
-           {"слой": "Silver", "строки": run["silver_rows"], "содержание": f"Frontend; {run['silver_paid']} сопоставимых зарплат"},
-           {"слой": "Gold", "строки": run["gold_groups"], "содержание": "Навыки, пары, тройки; обе версии в одной таблице"}]),
-    "<h2>2. Bronze: сырые данные</h2>",
-    "<p>CSV читается с учётом кавычек, многострочных описаний и BOM. Каждые 20 000 записей записываются через "
-    "PyIceberg в <code>bronze.vacancies</code>. Все 23 исходные колонки имеют тип string, в том числе зарплаты, даты и gross; "
-    "пустые исходные строки сохранены. Физический формат — Parquet. Локальный SQL-каталог хранится в <code>lake/catalog.db</code>, "
-    "файлы таблиц — в <code>lake/warehouse</code>.</p>",
-    "<p>Чтение в Spark выполняется по списку файлов конкретного снапшота, который планирует PyIceberg. "
-    "Так не попадают старые и незафиксированные файлы. Адаптер рассчитан на используемые здесь append/overwrite "
-    "таблицы; при наличии row-delete файлов он явно прекращает чтение. Нативный Spark SQL Iceberg-коннектор в этом варианте не используется.</p>",
-    "<h2>3. Silver: сегмент, типы и деньги</h2>",
-    "<p>Отбор в PySpark: роль <code>Программист, разработчик</code> и регулярное выражение из ДЗ 3 для Frontend/Front-end/фронтенд в названии. "
-    "ID преобразован в bigint, дата публикации — в date/timestamp UTC, границы зарплаты — в double, gross — в boolean. "
-    "Навыки разделяются по точке с запятой, очищаются от Unicode-пробелов, переводятся в нижний регистр, "
-    "дедуплицируются и сортируются. Синонимы react/react.js не объединяются, как в основном расчёте ДЗ 3.</p>",
-    "<p>Зарплаты в USD/EUR/KZT/UZS переводятся в RUB по официальному курсу ЦБ, действовавшему на дату публикации: "
-    "стоимость делится на номинал валюты; на выходные берётся последний опубликованный курс. XML-ответы ЦБ и готовая таблица курсов сохранены в artifacts. "
-    "Для RUR коэффициент равен 1. При gross=false сумма уже чистая. При gross=true применяется учебная модель НДФЛ 2024 года: "
-    "налоговый резидент РФ, одинаковая месячная зарплата весь год, без вычетов и иных доходов; 13% до 5 млн RUB годового дохода, "
-    "15% с превышения. Сначала пересчитываются обе границы в чистые RUB, затем берётся их среднее; при одной границе используется она. "
-    "Сумма округляется до копеек. Это сопоставимая оценка месячной зарплаты, а не расчёт индивидуального налога или фактического дохода.</p>",
-    '<p>Основание ставок: <a href="https://www.nalog.gov.ru/html/sites/www.rn24.nalog.ru/nvkk/07-2024.pdf">ФНС, июль 2024, с. 4</a>. '
-    'Исторические курсы: <a href="https://www.cbr.ru/development/SXML/">XML-сервисы Банка России</a>.</p>',
-    "<p>Для сопоставления сохранена колонка <code>salary_hw3</code>: только исходные RUR и gross=false, "
-    "без нового ограничения 10 000–2 000 000. Основная колонка <code>salary_net_rub</code> использует новые правила.</p>",
-    "<p>Таблица <code>silver.frontend</code> имеет реальную Iceberg-партицию <code>months(published_date)</code>; "
-    "это не просто папки с названием месяца. Метаданные схемы и партиций сохранены.</p>", table(read("silver_months")),
-    "<h3>Проверки качества</h3>",
-    table([{"проверка": name, "аномалии": count} for name, count in quality["failed_rows"].items()]),
-    "<ol><li>Обязательные source, числовой ID и название: без них нельзя надёжно идентифицировать и считать вакансии.</li>"
-    "<li>Дата должна разбираться и не превышать дату запуска: это защищает партиции и временную проверку ML.</li>"
-    "<li>Границы зарплаты должны быть конечными положительными числами и from≤to: отсеиваются опечатки и обратные интервалы.</li>"
-    "<li>При наличии суммы обязательны известные gross и валютный курс: иначе нельзя сопоставлять единицы.</li>"
-    "<li>Итоговая чистая зарплата должна быть в диапазоне 10 000–2 000 000 RUB: ловятся аномалии суммы, валюты или периода.</li>"
-    "<li>Навыки не должны содержать пустых элементов, дубликатов и краевых пробелов: это защищает число комбинаций.</li>"
-    "<li>Пара source/vacancy_id уникальна: повторное наблюдение не должно увеличивать число вакансий.</li></ol>"
-    "<p>Ошибочные суммы становятся NULL, сама вакансия сохраняется для подсчёта спроса. Записи без идентичности или даты уходят в карантин; "
-    "при дубликатах ID расчёт останавливается. Отсутствие зарплаты или навыков само по себе не считается ошибкой. "
-    "Логика каждой проверки объяснена также в комментариях к коду.</p>", table(read("salary_population")),
-    "<h3>Четыре аномальные зарплаты</h3>", table(read("salary_anomalies")),
-    "<h2>4. Gold: навыки и точная медиана</h2>",
-    "<p>PySpark перечисляет неупорядоченные комбинации из 1, 2 и 3 различных навыков одной вакансии. "
-    "Каждая вакансия даёт каждому своему стеку один голос; вакансии без навыков не дают комбинаций. "
-    "Для стека считаются общее число вакансий, число пригодных зарплат и точная <code>median</code> "
-    "(при чётном количестве — среднее двух центральных значений). Approximate percentile не используется. "
-    "Медиана публикуется по числу указанных пригодных зарплат, а не по общему числу вакансий. "
-    "Строки малых групп сохраняются с NULL-медианой. Таблица — <code>gold.skill_salaries</code>.</p>",
-    "<h3>Топ-10: порог 30</h3>", table(read("top10_threshold30"), ["k", "rank", "skills", "vacancies", "salary_count", "median_salary"]),
-    "<h3>Топ-10: порог 10</h3>", table(read("top10_threshold10"), ["k", "rank", "skills", "vacancies", "salary_count", "median_salary"]),
-    "<h2>5. Сверка с ДЗ 3</h2>",
-    f"<p>Пересчитаны все {hw3['published_groups']} опубликованных групп ДЗ 3 с исходными определениями. "
-    f"Расхождений в числе зарплат и медиане: <strong>{hw3['legacy_mismatches']}</strong>. "
-    f"При новых правилах число наблюдений или медиана меняются у {hw3['new_definition_changed_groups']} из этих групп.</p>",
-    "<p>Выявлены три причины отличий от старого отчёта. В ДЗ 3 использовались только уже чистые рублёвые зарплаты; "
-    "теперь включены gross после налога и валютные суммы после конвертации, введён контроль диапазона. "
-    "Фактический config.json ДЗ 3 задаёт порог 20 и минимум 20 вакансий в дополнении; в новом условии первая версия имеет порог 30. "
-    "В старом отчёте рейтинг строился по разнице медиан с/без навыка и содержал топ-8; здесь нужен топ-10, "
-    "который однозначно задан как медиана по убыванию, затем число зарплат по убыванию, затем строка навыков. "
-    "Поэтому для корректного сравнения старый полный CSV дополнительно отсортирован по новой метрике. "
-    "Метка hw3 обозначает первую версию новой витрины по условию (порог 30), а не буквальную копию старой методики.</p>",
-    "<p>Таблица ниже показывает новую первую десятку каждого размера стека и значения старого расчёта для тех же групп. "
-    "Полная сверка всех опубликованных групп — <code>artifacts/hw3_comparison_all.csv</code>; "
-    "старый топ-10 по медиане — <code>artifacts/hw3_published_top10_by_median.csv</code>. "
-    "Пустое published-значение означает, что группа отсутствовала в опубликованном CSV ДЗ 3; "
-    "hw3_count и hw3_median показывают её пересчёт по старой методике.</p>",
-    table(read("hw3_top10_comparison"), ["k", "rank", "skills", "published_count", "hw3_count", "published_median", "hw3_median", "salary_count", "median_salary", "legacy_equal"]),
-    "<h2>6. Снапшоты, метка hw3 и смена правила</h2>",
-    "<p>Первая витрина записана с порогом 30, её снапшоту присвоена Iceberg tag <code>hw3</code>. "
-    "После этого витрина пересчитана с порогом 10 и перезаписана через PyIceberg overwrite. "
-    "Старая версия читается через разрешение имени <code>table.refs()['hw3'].snapshot_id</code> и snapshot scan. "
-    "Сравнение выполняется в Spark по размеру и составу стека, а не по позиции строки. "
-    "Системные операции overwrite могут создавать промежуточный снапшот удаления; все они отражены ниже.</p>",
-    table(read("snapshots")), "<h3>История и ссылки</h3>", table(read("history")), table(read("refs")),
-    "<h3>Результат сравнения версий</h3>", table(read("version_summary")),
-    "<p>Автоматически проверено: набор стеков и число вакансий/зарплат неизменны; опубликованные при ≥30 зарплатах медианы совпадают; "
-    "изменения допустимы только для групп с 10–29 зарплатами. Полный список новых медиан — <code>artifacts/version_changes.csv</code>.</p>",
-    table(read("version_changes")[:15]),
-    "<h2>7. Усложнение: Spark ML и временная проверка</h2>",
-    "<p>Выбрана модель классификации по описанию вакансии: она расширяет аналитический конвейер и не требует отдельного кластера. "
-    "Разметка — принадлежность варианту 8 по роли и названию; в признаки поступает только очищенное от HTML описание. "
-    "Название, роль и список навыков не подаются в модель. RegexTokenizer → HashingTF (32 768 признаков) → IDF → "
-    "LogisticRegression (40 итераций, regParam=0.05, порог=0.5). Веса классов вычислены только по обучению. "
-    "IDF также обучается только на ранних месяцах; тест не используется для подбора параметров или порога.</p>",
-    f"<p>Обучение: {', '.join(ml['train_months'])}. Проверка: <strong>{', '.join(ml['test_months'])}</strong> — "
-    "два последних месяца, присутствующих в исходном CSV (последний месяц неполный). Случайного смешивания месяцев нет.</p>",
-    table([{k: ml[k] for k in ["train_rows", "train_positive", "test_rows", "test_positive"]}]),
-    table([{k: ml[k] for k in ["precision", "recall", "positive_f1", "roc_auc", "pr_auc", "accuracy", "majority_baseline_accuracy", "majority_baseline_positive_f1", "random_baseline_pr_auc"]}]),
-    f"<p>На отложенных данных F1 положительного класса = {ml['positive_f1']:.4f}, PR-AUC = {ml['pr_auc']:.4f}; "
-    f"базовая доля положительного класса = {ml['random_baseline_pr_auc']:.4f}. "
-    "Это результат единственного зафиксированного временного теста.</p>",
-    table([{"фактический класс": "Frontend", "предсказан Frontend": ml["tp"], "предсказан другой": ml["fn"]},
-           {"фактический класс": "Другой", "предсказан Frontend": ml["fp"], "предсказан другой": ml["tn"]}]),
-    "<p>Основная трудность — дисбаланс классов: высокая accuracy достигается даже постоянным ответом «другой». "
-    "Поэтому приведены precision/recall/F1 положительного класса и PR-AUC вместе с базовыми моделями. "
-    "Модель воспроизводит правило варианта по текстовым признакам; это не независимая экспертная разметка. "
-    "Полные предсказания, метрики и обученный Spark PipelineModel сохранены. Второй практический вопрос — совместимость: "
-    "установленная в Windows Java 26 заменена для запуска изолированным окружением Java 17 в WSL; каталоги и результаты остаются на диске пользователя.</p>",
-    "<h2>8. Проверки, файлы и повторный запуск</h2>",
-    "<p>Интеграционные тесты проверяют пересчёт gross/FX, открытые и ошибочные интервалы, будущие даты, "
-    "очистку навыков, учёт вакансий без зарплаты, чётную медиану и включение границ 10/30. "
-    "Дополнительно полный запуск проверяет исходный SHA-256, паритет всех групп ДЗ 3, ограничения сравнения снапшотов "
-    "и чтение обеих версий из извлечённой копии архива после переноса путей.</p>",
-    "<h3>Проверка восстановленного архива</h3>", table([read("archive_verification")]),
-    "<pre>" + html.escape("\n".join((ART / "tests.txt").read_text(encoding="utf-8").splitlines()[-5:])) + "</pre>",
-    "<p>Программа: <code>pipeline.py</code>. Тесты: <code>test_pipeline.py</code>. "
-    "Отчёт собран из фактических JSON/CSV в <code>artifacts/</code>; журналы выполнения и lock-файл зависимостей лежат рядом. "
-    "Архив сдачи содержит исходники, отчёт, SQLite-каталог и все три таблицы Iceberg, включая старую и новую Gold. "
-    "После распаковки в другую папку запустите <code>python restore_catalog.py lake</code>: "
-    "скрипт переносит URI в метаданных и манифестах и проверяет чтение обеих версий. Полный расчёт: "
-    "<code>python pipeline.py --csv /path/to/it_vacancies_2024.csv --as-of 2026-12-09</code>. "
-    "Исходный CSV не дублируется в архиве: его точная копия уже представлена таблицей Bronze.</p>",
-    "</html>"]
-    (ROOT / "report.html").write_text("\n".join(parts), encoding="utf-8")
+    register_fonts()
+    report = Report()
+    content = json.loads((ROOT / "report_text.json").read_text(encoding="utf-8"))
+    p, h, table = report.paragraph, report.heading, report.table
+
+    def section(key):
+        report.section(content[key]["title"])
+        for paragraph in content[key]["paragraphs"]:
+            p(paragraph)
+
+    report.story.append(Spacer(1, 142))
+    p("ДОМАШНЕЕ ЗАДАНИЕ 6", "heading")
+    p("Медианные зарплаты Frontend-разработчиков", "cover")
+    report.story.append(
+        HRFlowable(
+            width=130, thickness=3, color=COLORS["cyan"], hAlign="LEFT", spaceAfter=30
+        )
+    )
+    p("PySpark, Apache Iceberg и SQLite")
+    p("Выполнил Дубовик Никита")
+    p("Индивидуальный вариант 8", "small")
+    p(f"Дата выполнения: {read('run')['as_of']}", "small")
+    section("data")
+    report.output("SHA-256\n" + read("source")["sha256"])
+    run = read("run")
+    table(
+        ["Таблица", "Строк", "Содержание"],
+        [
+            ["bronze.vacancies", number(run["bronze_rows"]), "Все ИТ-вакансии"],
+            ["silver.frontend", number(run["silver_rows"]), "Frontend, вариант 8"],
+            [
+                "gold.skill_salaries",
+                number(run["gold_groups"]),
+                "Навыки, пары и тройки",
+            ],
+        ],
+        [180, 90, WIDTH - 270],
+    )
+    section("silver")
+    table(
+        ["Месяц", "Вакансий", "С зарплатой"],
+        [
+            [r["month"], number(r["vacancies"]), number(r["salary_count"])]
+            for r in read("silver_months")
+        ],
+        [WIDTH / 3] * 3,
+    )
+    section("quality")
+    reasons = [
+        ("required_fields", "Пустые source, ID и название мешают учёту"),
+        ("publication_date", "Ошибочная или будущая дата искажает месяцы"),
+        ("salary_bounds", "Нечисловые, неположительные и обратные границы"),
+        ("salary_unit", "Неизвестный gross или курс мешает сравнению сумм"),
+        ("salary_range", "Чистая сумма вне 10 000-2 000 000 RUB"),
+        ("skills_structure", "Пустые и повторные навыки искажают сочетания"),
+        ("duplicate_identity", "Повтор source/ID увеличивает число вакансий"),
+    ]
+    failed = read("quality")["failed_rows"]
+    table(
+        ["Проверка", "Что выявляет", "Строк"],
+        [[key, reason, str(failed[key])] for key, reason in reasons],
+        [115, WIDTH - 160, 45],
+        size=9,
+    )
+    h("Зарплаты вне диапазона")
+    table(
+        ["ID", "Валюта", "gross", "Чистая сумма, RUB"],
+        [
+            [
+                r["vacancy_id"],
+                r["currency"],
+                r["gross"],
+                number(r["salary_net_candidate"], 2),
+            ]
+            for r in read("salary_anomalies")
+        ],
+        [100, 80, 80, WIDTH - 260],
+    )
+    for k, title in [
+        (1, "Отдельные навыки"),
+        (2, "Пары навыков"),
+        (3, "Тройки навыков"),
+    ]:
+        report.section(title)
+        p(content["gold"][str(k)])
+        for threshold in [30, 10]:
+            h(f"Топ-10 при пороге {threshold} зарплат")
+            rows = [r for r in read(f"top10_threshold{threshold}") if r["k"] == k]
+            table(
+                ["Навыки", "Вакансий", "Зарплат", "Медиана, RUB"],
+                [
+                    [
+                        r["skills"],
+                        number(r["vacancies"]),
+                        number(r["salary_count"]),
+                        number(r["median_salary"], 2),
+                    ]
+                    for r in rows
+                ],
+                [WIDTH - 200, 60, 55, 85],
+                size=9,
+            )
+    section("comparison")
+    h("Примеры сверки")
+    compared = [r for r in read("hw3_top10_comparison") if r["rank"] <= 3]
+    table(
+        ["Стек", "Зарплат ДЗ 3", "Медиана ДЗ 3", "Новая медиана"],
+        [
+            [
+                r["skills"],
+                number(r["hw3_count"]),
+                number(r["hw3_median"], 2),
+                number(r["median_salary"], 2),
+            ]
+            for r in compared
+        ],
+        [WIDTH - 230, 65, 80, 85],
+        size=9,
+    )
+    section("snapshots")
+    h("Вывод истории таблицы, время UTC")
+    report.output(
+        "\n".join(
+            f"{r['made_current_at']}\n"
+            f"  snapshot_id = {r['snapshot_id']}\n"
+            f"  parent_id   = {r['parent_id']}"
+            for r in read("history")
+        )
+    )
+    report.output(
+        "\n".join(
+            f"{r['name']:<5} {r['type']:<6} {r['snapshot_id']}" for r in read("refs")
+        )
+    )
+    table(
+        ["Размер", "Групп", "Медиан при 30", "При 10", "Добавлено"],
+        [
+            [
+                str(r["k"]),
+                number(r["groups"]),
+                number(r["medians_at_30"]),
+                number(r["medians_at_10"]),
+                number(r["newly_available_medians"]),
+            ]
+            for r in read("version_summary")
+        ],
+        [70, 105, 135, 105, WIDTH - 415],
+    )
+    section("ml")
+    ml = read("ml_metrics")
+    table(
+        ["Часть", "Вакансий", "Frontend"],
+        [
+            ["Обучение", number(ml["train_rows"]), number(ml["train_positive"])],
+            ["Проверка", number(ml["test_rows"]), number(ml["test_positive"])],
+        ],
+        [WIDTH / 3] * 3,
+    )
+    table(
+        ["Метрика", "Значение", "Метрика", "Значение"],
+        [
+            [
+                "Precision",
+                number(ml["precision"], 4),
+                "Recall",
+                number(ml["recall"], 4),
+            ],
+            [
+                "F1 класса Frontend",
+                number(ml["positive_f1"], 4),
+                "PR-AUC",
+                number(ml["pr_auc"], 4),
+            ],
+            [
+                "ROC-AUC",
+                number(ml["roc_auc"], 4),
+                "Accuracy",
+                number(ml["accuracy"], 4),
+            ],
+        ],
+        [170, 95, 170, WIDTH - 435],
+    )
+    table(
+        ["Фактический класс", "Предсказан Frontend", "Предсказан другой"],
+        [
+            ["Frontend", number(ml["tp"]), number(ml["fn"])],
+            ["Другой", number(ml["fp"]), number(ml["tn"])],
+        ],
+        [175, 180, WIDTH - 355],
+    )
+    section("checks")
+    report.output((ART / "quality_checks.txt").read_text(encoding="utf-8"))
+    verification = read("archive_verification")
+    report.output(
+        "\n".join(
+            f"{key} = {verification[key]}"
+            for key in ["bronze_rows", "silver_rows", "gold_rows", "snapshots"]
+        )
+    )
+    h("Команды из каталога hw6")
+    report.output(
+        "pip install -r requirements-lock.txt\n"
+        "python -m unittest -v test_pipeline\n"
+        "ruff check .\nruff format --check .\nty check .\n"
+        "python pipeline.py --csv /path/it_vacancies_2024.csv\n"
+        "python make_report.py\npython restore_catalog.py lake"
+    )
+    h("Источники")
+    p(
+        "ДЗ 3: github.com/aidiors/Data-engineering, коммит "
+        "f1abea89658dd42f1613faf291a28b0caa8e5432. Курсы валют: "
+        "www.cbr.ru/development/SXML/. Ставки НДФЛ 2024 года: "
+        "«Налоговые вести Красноярского края», № 7, июль 2024, с. 4.",
+        "small",
+    )
+    report.save()
 
 
 if __name__ == "__main__":

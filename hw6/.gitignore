@@ -4,3 +4,5 @@ data/
 lake/
 artifacts/model/
 *.log
+.ruff_cache/
+.ty_cache/
