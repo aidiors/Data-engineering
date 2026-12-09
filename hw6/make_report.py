@@ -150,7 +150,7 @@ class Report:
         self.html.append("</table>")
 
     def save(self):
-        target = ROOT / "output/pdf/Dubovik_Nikita_variant8_hw6.pdf"
+        target = ROOT / "output/pdf/Dubovik_Nikita_hw6.pdf"
         target.parent.mkdir(parents=True, exist_ok=True)
         document = SimpleDocTemplate(
             str(target),
@@ -214,7 +214,6 @@ def main():
     )
     p("PySpark, Apache Iceberg и SQLite")
     p("Выполнил Дубовик Никита")
-    p("Индивидуальный вариант 8", "small")
     p(f"Дата выполнения: {read('run')['as_of']}", "small")
     section("data")
     report.output("SHA-256\n" + read("source")["sha256"])
@@ -223,7 +222,7 @@ def main():
         ["Таблица", "Строк", "Содержание"],
         [
             ["bronze.vacancies", number(run["bronze_rows"]), "Все ИТ-вакансии"],
-            ["silver.frontend", number(run["silver_rows"]), "Frontend, вариант 8"],
+            ["silver.frontend", number(run["silver_rows"]), "Frontend-разработчики"],
             [
                 "gold.skill_salaries",
                 number(run["gold_groups"]),
@@ -400,14 +399,6 @@ def main():
         "ruff check .\nruff format --check .\nty check .\n"
         "python pipeline.py --csv /path/it_vacancies_2024.csv\n"
         "python make_report.py\npython restore_catalog.py lake"
-    )
-    h("Источники")
-    p(
-        "ДЗ 3: github.com/aidiors/Data-engineering, коммит "
-        "f1abea89658dd42f1613faf291a28b0caa8e5432. Курсы валют: "
-        "www.cbr.ru/development/SXML/. Ставки НДФЛ 2024 года: "
-        "«Налоговые вести Красноярского края», № 7, июль 2024, с. 4.",
-        "small",
     )
     report.save()
 
