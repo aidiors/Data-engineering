@@ -1,0 +1,14 @@
+{
+  "killed_at": "2026-12-16T18:06:52.874623+00:00",
+  "pid": 41864,
+  "rows_at_kill": 75,
+  "committed_at_kill": 75,
+  "exit_code": 1,
+  "committed_before_restart": 75,
+  "rows_before_restart": 75,
+  "restarted_at": "2026-12-16T18:08:52.865878+00:00",
+  "pause_seconds": 120.0,
+  "restart_pid": 40852,
+  "first_offset_after_restart": 75,
+  "resumed_from_committed": true
+}

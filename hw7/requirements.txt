@@ -1,0 +1,12 @@
+confluent-kafka==2.16.2
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+requests==2.34.2
+jsonschema==4.26.0
+fastapi==0.168.1
+uvicorn==0.58.0
+frida-decisions[onnx] @ git+https://github.com/ai-forever/FRIDA@00c8b5f0a88312e969d65b01a076bd9e447de2db
+onnxruntime==1.32.0
+tokenizers==0.23.3
+reportlab==5.1.3
+fastavro==1.14.0

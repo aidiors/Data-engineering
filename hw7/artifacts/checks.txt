@@ -1,0 +1,6 @@
+Ruff lint: OK
+Ruff format: OK
+Python syntax: OK
+Python comments: 0
+Clean ONNX inference: OK
+Catalog relocation: OK

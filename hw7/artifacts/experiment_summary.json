@@ -1,0 +1,13 @@
+{
+  "count": 20,
+  "changed": 4,
+  "whole_seconds": 103.44344740004453,
+  "chunks_seconds": 125.17164899999625,
+  "chunk_tokens": 384,
+  "overlap_tokens": 64,
+  "whole_max_len": 8192,
+  "time_ratio": 1.2100490862018811,
+  "whole_accepted": 14,
+  "chunks_accepted": 16,
+  "selected_mode": "chunks"
+}

@@ -1,0 +1,6 @@
+{
+  "model": "ai-forever/FRIDA-Decisions",
+  "revision": "e8fc105679af2ab44e4c2e52b65d29db58166083",
+  "runtime_revision": "00c8b5f0a88312e969d65b01a076bd9e447de2db",
+  "backend": "onnx-int8"
+}

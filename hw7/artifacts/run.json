@@ -1,0 +1,15 @@
+{
+  "finished_at": "2026-12-16T18:14:40.324878+00:00",
+  "rows": 150,
+  "elapsed_seconds": 772.3129999999946,
+  "pause_seconds": 120.0,
+  "active_seconds": 652.3129999999946,
+  "vacancies_per_minute_wall": 11.653306366719274,
+  "vacancies_per_minute_active": 13.797057547527144,
+  "max_group_lag": 150,
+  "max_pipeline_lag": 150,
+  "final_group_lag": 0,
+  "final_pipeline_lag": 0,
+  "python": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0"
+}

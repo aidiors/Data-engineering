@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Aidors\.codex\worktrees\hw7\Data-engineering\hw7\run.py", line 245, in <module>
+    main()
+  File "C:\Users\Aidors\.codex\worktrees\hw7\Data-engineering\hw7\run.py", line 117, in main
+    committed = observer.committed([partition], timeout=15)[0].offset
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cimpl.KafkaException: KafkaError{code=NOT_COORDINATOR,val=16,str="Failed to get committed offsets: Broker: Not coordinator"}

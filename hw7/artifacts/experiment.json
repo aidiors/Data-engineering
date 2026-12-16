@@ -1,0 +1,1353 @@
+[
+  {
+    "vacancy_id": 106764677,
+    "name": "Front-End Software Engineer",
+    "characters": 4570,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.0237564999988535,
+      "description_tokens": 954,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4270779376598669,
+              "гибрид": 0.1608275617766615,
+              "удалённо": 0.016566306941914726,
+              "не указано": 0.3955281936215569
+            },
+            "confidence": 0.21225476389995657,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 7.027467399995658
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 8.096431900004973,
+      "description_tokens": 954,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4085817646508739,
+              "гибрид": 0.03254421703795229,
+              "удалённо": 0.057552065930484314,
+              "не указано": 0.5013219523806894
+            },
+            "confidence": 0.28755634453105583,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.24850012712999886,
+              "гибрид": 0.06631586645487314,
+              "удалённо": 0.07669250768287361,
+              "не указано": 0.6084914987322543
+            },
+            "confidence": 0.26051013746867857,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.5847078844888995,
+              "гибрид": 0.13238712530275543,
+              "удалённо": 0.04230423466774927,
+              "не указано": 0.2406007555405957
+            },
+            "confidence": 0.23678844427877532,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 8.100001799990423
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106935856,
+    "name": "React Frontend-разработчик (на верстку креативных сайтов)",
+    "characters": 3741,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.638974799992866,
+      "description_tokens": 809,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.28020123849152273,
+              "гибрид": 0.05024921139044157,
+              "удалённо": 0.28532541921710863,
+              "не указано": 0.3842241309009271
+            },
+            "confidence": 0.11121045743781399,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.04470264417694819,
+              "гибрид": 0.07604807469285821,
+              "удалённо": 0.7854941397241691,
+              "не указано": 0.09375514140602442
+            },
+            "confidence": 0.4615651107312443,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.1763290752697854,
+              "гибрид": 0.007561281234797717,
+              "удалённо": 0.6081174796304327,
+              "не указано": 0.2079921638649841
+            },
+            "confidence": 0.29884493542476964,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 7.642291199997999
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.908881899988046,
+      "description_tokens": 809,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.1514410873872265,
+              "гибрид": 0.14683047717053907,
+              "удалённо": 0.5422523385088877,
+              "не указано": 0.15947609693334672
+            },
+            "confidence": 0.14001519498322346,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.911786399999983
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 100717231,
+    "name": "High Middle Frontend разработчик (TypeScript, React)",
+    "characters": 3694,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 6.452903899989906,
+      "description_tokens": 837,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.11525237654306901,
+              "гибрид": 0.09252722704178987,
+              "удалённо": 0.6010208440672313,
+              "не указано": 0.1911995523479098
+            },
+            "confidence": 0.21259228833580457,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 6.456638400006341
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 8.047022899991134,
+      "description_tokens": 837,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.21265314922473763,
+              "гибрид": 0.04034525713689446,
+              "удалённо": 0.23732906578959942,
+              "не указано": 0.5096725278487685
+            },
+            "confidence": 0.17507329110203607,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.09876989353373339,
+              "гибрид": 0.06153879857821105,
+              "удалённо": 0.6384516715707503,
+              "не указано": 0.20123963631730524
+            },
+            "confidence": 0.27191323586504723,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.037023705904701394,
+              "гибрид": 0.00875682538592633,
+              "удалённо": 0.8231348535613398,
+              "не указано": 0.13108461514803252
+            },
+            "confidence": 0.5743399991605052,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 8.049905299994862
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107207418,
+    "name": "Frontend-разработчик СберБанк Онлайн",
+    "characters": 3691,
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.339488400000846,
+      "description_tokens": 722,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.30353249523804826,
+              "гибрид": 0.027492600906214,
+              "удалённо": 0.31104384841403887,
+              "не указано": 0.3579310554416988
+            },
+            "confidence": 0.14038243938302097,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.43564680569278325,
+              "гибрид": 0.049252352408225335,
+              "удалённо": 0.15909271467273006,
+              "не указано": 0.3560081272262613
+            },
+            "confidence": 0.1557212222893345,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.2929169732480249,
+              "гибрид": 0.009535481595227175,
+              "удалённо": 0.18121106707492007,
+              "не указано": 0.5163364780818279
+            },
+            "confidence": 0.23908592935209672,
+            "choice": "не указано"
+          }
+        }
+      ],
+      "http_seconds": 7.34263660000579
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.3472522999945795,
+      "description_tokens": 722,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4204393187596282,
+              "гибрид": 0.05707060826784757,
+              "удалённо": 0.16696753072768206,
+              "не указано": 0.35552254224484214
+            },
+            "confidence": 0.13853388828483948,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.350341800003662
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 91332710,
+    "name": "Senior frontend-разработчик",
+    "characters": 3631,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.996583700005431,
+      "description_tokens": 776,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.39083429392204705,
+              "гибрид": 0.12267021667507134,
+              "удалённо": 0.22242364466159806,
+              "не указано": 0.2640718447412836
+            },
+            "confidence": 0.0546504682302249,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.999464200009243
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.410083399998257,
+      "description_tokens": 776,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.28435294325846744,
+              "гибрид": 0.048822117936468463,
+              "удалённо": 0.12836570110448367,
+              "не указано": 0.5384592377005805
+            },
+            "confidence": 0.20517972570851373,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.2216613019857164,
+              "гибрид": 0.06382475595351818,
+              "удалённо": 0.11683083919013777,
+              "не указано": 0.5976831028706276
+            },
+            "confidence": 0.22957167974235293,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4833845196155563,
+              "гибрид": 0.05148532812299685,
+              "удалённо": 0.2890104528618287,
+              "не указано": 0.17611969939961816
+            },
+            "confidence": 0.15694929479837028,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 7.413433800000348
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 101351613,
+    "name": "Frontend-разработчик (Junior+)",
+    "characters": 3588,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.386819799998193,
+      "description_tokens": 773,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.30673493679935376,
+              "гибрид": 0.02983356836753777,
+              "удалённо": 0.34116749736417135,
+              "не указано": 0.32226399746893714
+            },
+            "confidence": 0.13504545973244209,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.08678988437815525,
+              "гибрид": 0.027167777913866493,
+              "удалённо": 0.7152459107841701,
+              "не указано": 0.17079642692380811
+            },
+            "confidence": 0.3856700460835073,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.23180609481175637,
+              "гибрид": 0.028594256206132186,
+              "удалённо": 0.5177060130239599,
+              "не указано": 0.22189363595815156
+            },
+            "confidence": 0.19540139747929386,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 7.390189500001725
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.9129971000074875,
+      "description_tokens": 773,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.09283586725675666,
+              "гибрид": 0.06965572288617651,
+              "удалённо": 0.7054528703227176,
+              "не указано": 0.1320555395343492
+            },
+            "confidence": 0.33655229644172524,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.915696200012462
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106053715,
+    "name": "Программист Frontend (React) Developer. Работа в офисе.",
+    "characters": 3583,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.069329399993876,
+      "description_tokens": 686,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.7300296669538182,
+              "гибрид": 0.15968090616608718,
+              "удалённо": 0.00846958724689643,
+              "не указано": 0.10181983963319813
+            },
+            "confidence": 0.42603184277531625,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.072550099997898
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 6.147644600001513,
+      "description_tokens": 686,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.7081422498317761,
+              "гибрид": 0.18805628710871292,
+              "удалённо": 0.010033556535009284,
+              "не указано": 0.09376790652450175
+            },
+            "confidence": 0.40362824794457275,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.9012027515372185,
+              "гибрид": 0.04681169900620018,
+              "удалённо": 0.006078722838390544,
+              "не указано": 0.045906826618190656
+            },
+            "confidence": 0.7045849089257101,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 6.150630699994508
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 89514991,
+    "name": "Middle frontend-разработчик",
+    "characters": 3477,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 7.27912049999577,
+      "description_tokens": 731,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.3659974916560448,
+              "гибрид": 0.06396554682380566,
+              "удалённо": 0.20387771677509473,
+              "не указано": 0.3661592447450548
+            },
+            "confidence": 0.10853633757511205,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.41475789696422066,
+              "гибрид": 0.10743793145663114,
+              "удалённо": 0.17448564058039423,
+              "не указано": 0.3033185309987539
+            },
+            "confidence": 0.08304021900237668,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.3155815889129028,
+              "гибрид": 0.10917094346304133,
+              "удалённо": 0.45590963549452773,
+              "не указано": 0.11933783212952818
+            },
+            "confidence": 0.12171933740632734,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 7.2819007000071
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.03696850000415,
+      "description_tokens": 731,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.43342864464116354,
+              "гибрид": 0.1318118253956246,
+              "удалённо": 0.20261055088937047,
+              "не указано": 0.23214897907384136
+            },
+            "confidence": 0.06805814342657313,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.040586300005089
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106537691,
+    "name": "Frontend - разработчик (Angular)",
+    "characters": 3181,
+    "whole": {
+      "work_format": "не указано",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.006539500012877,
+      "description_tokens": 652,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.34519259338920644,
+              "гибрид": 0.09782069223178862,
+              "удалённо": 0.183674652498908,
+              "не указано": 0.37331206188009686
+            },
+            "confidence": 0.08125318007581461,
+            "choice": "не указано"
+          }
+        }
+      ],
+      "http_seconds": 5.0104007000045385
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.39177909999853,
+      "description_tokens": 652,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.29069692299128286,
+              "гибрид": 0.042361289042742264,
+              "удалённо": 0.05826540708211518,
+              "не указано": 0.6086763808838597
+            },
+            "confidence": 0.30685929102152154,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.24580920494508407,
+              "гибрид": 0.12489657304439,
+              "удалённо": 0.3889257231826691,
+              "не указано": 0.24036849882785674
+            },
+            "confidence": 0.05165054231963406,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.395026099999086
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 105784620,
+    "name": "Senior Frontend Developer",
+    "characters": 3169,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.2902523999946425,
+      "description_tokens": 637,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.24848863273697433,
+              "гибрид": 0.07636908265260173,
+              "удалённо": 0.22920375937995274,
+              "не указано": 0.44593852523047106
+            },
+            "confidence": 0.1053858456633171,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.17857950628315158,
+              "гибрид": 0.05349334039032289,
+              "удалённо": 0.5856055355848031,
+              "не указано": 0.18232161774172245
+            },
+            "confidence": 0.2152079170355986,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.2937685999932
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.57480729999952,
+      "description_tokens": 637,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.25338931224841277,
+              "гибрид": 0.06988252320017954,
+              "удалённо": 0.49749251336153744,
+              "не указано": 0.17923565118987025
+            },
+            "confidence": 0.14212618787448972,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 4.5775810000050114
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107211511,
+    "name": "Frontend Developer/Vue.js (Middle)",
+    "characters": 3042,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.9202622000011615,
+      "description_tokens": 641,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.5002817018959657,
+              "гибрид": 0.17543413089541104,
+              "удалённо": 0.04173301137752154,
+              "не указано": 0.28255115583110174
+            },
+            "confidence": 0.17657657884896605,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 4.922821999993175
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.609665399999358,
+      "description_tokens": 641,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.3473923847377732,
+              "гибрид": 0.04198626763351076,
+              "удалённо": 0.20894421296383442,
+              "не указано": 0.4016771346648817
+            },
+            "confidence": 0.13876464392484933,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4879446800250942,
+              "гибрид": 0.16064510642770238,
+              "удалённо": 0.0698249860347048,
+              "не указано": 0.2815852275124986
+            },
+            "confidence": 0.14405528043170857,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.612715200011735
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106657939,
+    "name": "Frontend-разработчик Vue.js",
+    "characters": 2931,
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.7105739999969956,
+      "description_tokens": 648,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4316525366345977,
+              "гибрид": 0.0518698891563706,
+              "удалённо": 0.16982425819555055,
+              "не указано": 0.3466533160134811
+            },
+            "confidence": 0.14557695542440585,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.7271200747277671,
+              "гибрид": 0.08095450710018898,
+              "удалённо": 0.04334381262012049,
+              "не указано": 0.1485816055519234
+            },
+            "confidence": 0.38357753292854224,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.713801200006856
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.7795420000038575,
+      "description_tokens": 648,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.7867222398527238,
+              "гибрид": 0.11789879933228552,
+              "удалённо": 0.025925536461632287,
+              "не указано": 0.06945342435335836
+            },
+            "confidence": 0.48011687531831226,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 4.7827382999967085
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106818427,
+    "name": "Senior Frontend Developer/Tech Lead (офис/гибрид)",
+    "characters": 2844,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.348167100004503,
+      "description_tokens": 602,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.44255951344216415,
+              "гибрид": 0.36446209273823427,
+              "удалённо": 0.008697425948702195,
+              "не указано": 0.18428096787089948
+            },
+            "confidence": 0.21981253094424935,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 4.350744499999564
+    },
+    "chunks": {
+      "work_format": "гибрид",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.3302471999923,
+      "description_tokens": 602,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.5472616985612789,
+              "гибрид": 0.27737900003817023,
+              "удалённо": 0.016798472169150137,
+              "не указано": 0.1585608292314007
+            },
+            "confidence": 0.24528140706529866,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.35699193278144403,
+              "гибрид": 0.42102269478302695,
+              "удалённо": 0.009733782397144747,
+              "не указано": 0.2122515900383842
+            },
+            "confidence": 0.20218609261591958,
+            "choice": "гибрид"
+          }
+        }
+      ],
+      "http_seconds": 5.333527499999036
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106817546,
+    "name": "Frontend разработчик (React)",
+    "characters": 2820,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.608971699999529,
+      "description_tokens": 674,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.26118867920537364,
+              "гибрид": 0.06186305901519891,
+              "удалённо": 0.36481522365992874,
+              "не указано": 0.31213303811949866
+            },
+            "confidence": 0.09536190847665138,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.18140873676635724,
+              "гибрид": 0.04063072094678162,
+              "удалённо": 0.34806745591485116,
+              "не указано": 0.42989308637201
+            },
+            "confidence": 0.1559695359059552,
+            "choice": "не указано"
+          }
+        }
+      ],
+      "http_seconds": 5.612126899999566
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.217857899988303,
+      "description_tokens": 674,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.34793030628752075,
+              "гибрид": 0.064029746398113,
+              "удалённо": 0.3105427376944477,
+              "не указано": 0.2774972096199186
+            },
+            "confidence": 0.08951264734456188,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.220392799994443
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107236747,
+    "name": "Frontend-разработчик",
+    "characters": 2784,
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.894880400010152,
+      "description_tokens": 639,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.6578573451528256,
+              "гибрид": 0.10208394977845801,
+              "удалённо": 0.025890227359862676,
+              "не указано": 0.21416847770885372
+            },
+            "confidence": 0.3269304402968499,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 4.897848000007798
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.397076399996877,
+      "description_tokens": 639,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.41425190918556815,
+              "гибрид": 0.03414005801726264,
+              "удалённо": 0.19415831075158071,
+              "не указано": 0.3574497220455885
+            },
+            "confidence": 0.1586603110287751,
+            "choice": "офис"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.5572053074762258,
+              "гибрид": 0.105722832055136,
+              "удалённо": 0.031916575716786084,
+              "не указано": 0.3051552847518522
+            },
+            "confidence": 0.2530027741354387,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.400024899994605
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 94929769,
+    "name": "Программист C++/Qt (backend / frontend)",
+    "characters": 2729,
+    "chunks": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.350391599989962,
+      "description_tokens": 580,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.3830405241360315,
+              "гибрид": 0.1070117813540931,
+              "удалённо": 0.12282641708332327,
+              "не указано": 0.38712127742655206
+            },
+            "confidence": 0.11153601248999845,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.5172334553955336,
+              "гибрид": 0.18620318639482408,
+              "удалённо": 0.05750046789240782,
+              "не указано": 0.2390628903172346
+            },
+            "confidence": 0.16301406361564663,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.353595299995504
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.46230509999441,
+      "description_tokens": 580,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.511047535899755,
+              "гибрид": 0.16451937766257077,
+              "удалённо": 0.027648964806494297,
+              "не указано": 0.2967841216311799
+            },
+            "confidence": 0.2067321788762837,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 4.465575499998522
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106608849,
+    "name": "Frontend разработчик Middle-Middle+ (Vue.js + React)",
+    "characters": 2675,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.3781313999934355,
+      "description_tokens": 542,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.017126849362922403,
+              "гибрид": 0.006299526863547181,
+              "удалённо": 0.9225691269271684,
+              "не указано": 0.054004496846361966
+            },
+            "confidence": 0.7593923143415965,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 4.381399000005331
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.043920299998717,
+      "description_tokens": 542,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.1636322525170074,
+              "гибрид": 0.0298922368479747,
+              "удалённо": 0.3246445884210212,
+              "не указано": 0.4818309222139967
+            },
+            "confidence": 0.19341058047846527,
+            "choice": "не указано"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.005434904229318084,
+              "гибрид": 0.0012496110488358896,
+              "удалённо": 0.967305379981174,
+              "не указано": 0.02601010474067205
+            },
+            "confidence": 0.8818661884509938,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.04648580000503
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107244776,
+    "name": "Frontend-разработчик/Стажер",
+    "characters": 2660,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.3985932000068715,
+      "description_tokens": 617,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.005219187675364163,
+              "гибрид": 0.0008540641834597204,
+              "удалённо": 0.9909327834337022,
+              "не указано": 0.0029939647074738395
+            },
+            "confidence": 0.9568001082389469,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.4701203939775314,
+              "гибрид": 0.08631202865285789,
+              "удалённо": 0.11972528943583212,
+              "не указано": 0.32384228793377856
+            },
+            "confidence": 0.14481911797278857,
+            "choice": "офис"
+          }
+        }
+      ],
+      "http_seconds": 5.403554999997141
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.76660850000917,
+      "description_tokens": 617,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.027992951265514508,
+              "гибрид": 0.00878910200562923,
+              "удалённо": 0.9428969491812242,
+              "не указано": 0.02032099754763199
+            },
+            "confidence": 0.8006769794694544,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 4.769403300000704
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106363288,
+    "name": "Junior Frontend разработчик (Vue)",
+    "characters": 2650,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.710070899993298,
+      "description_tokens": 654,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.06577566475978835,
+              "гибрид": 0.062199993774828724,
+              "удалённо": 0.7462803966063984,
+              "не указано": 0.1257439448589845
+            },
+            "confidence": 0.4006352354044185,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 4.712617700002738
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.9301785999996355,
+      "description_tokens": 654,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.1356438857071802,
+              "гибрид": 0.011362509006637891,
+              "удалённо": 0.4769181370972471,
+              "не указано": 0.37607546818893484
+            },
+            "confidence": 0.2478093216440178,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.1689276564008769,
+              "гибрид": 0.13924754126584538,
+              "удалённо": 0.5562992970967141,
+              "не указано": 0.13552550523656362
+            },
+            "confidence": 0.15455905897640498,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.9331463999988046
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107213656,
+    "name": "Frontend web developer (бренд Befree)",
+    "characters": 2637,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 5.6997222999925725,
+      "description_tokens": 618,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.30047045033842995,
+              "гибрид": 0.0496914999524689,
+              "удалённо": 0.4066437886839058,
+              "не указано": 0.2431942610251954
+            },
+            "confidence": 0.11980182578658805,
+            "choice": "удалённо"
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.15651804891986867,
+              "гибрид": 0.033625648145060326,
+              "удалённо": 0.5409996630406557,
+              "не указано": 0.2688566398944152
+            },
+            "confidence": 0.2138253145250304,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 5.702886500002933
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "ai-forever/FRIDA-Decisions",
+      "seconds": 4.574558400010574,
+      "description_tokens": 618,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "probabilities": {
+              "офис": 0.24110649314551288,
+              "гибрид": 0.062376000314554106,
+              "удалённо": 0.4434801437968722,
+              "не указано": 0.25303736274306093
+            },
+            "confidence": 0.11680511871489496,
+            "choice": "удалённо"
+          }
+        }
+      ],
+      "http_seconds": 4.577393800005666
+    },
+    "changed": false
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "lake": "C:\\Users\\Aidors\\.codex\\worktrees\\hw7\\Data-engineering\\hw6\\lake",
+  "silver_table": "silver.frontend",
+  "silver_snapshot": 3685177352519276561,
+  "bronze_snapshot": 6294849987798673279,
+  "silver_rows": 6057,
+  "unique_descriptions": 4897,
+  "selected": 150,
+  "order": [
+    "published_date DESC",
+    "vacancy_id_num DESC"
+  ],
+  "description_source": "bronze.vacancies joined on source and vacancy_id",
+  "first": {
+    "vacancy_id": 107276744,
+    "published_date": "2024-09-14"
+  },
+  "last": {
+    "vacancy_id": 107200356,
+    "published_date": "2024-09-12"
+  },
+  "sha256": "e200829fe84af95545545203f1829f8ef5dfda9420b5a4865c4a948d2e90ad8c"
+}

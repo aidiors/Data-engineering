@@ -1,0 +1,15 @@
+{
+  "count": 20,
+  "changed": 4,
+  "whole_seconds": 35.87353770001209,
+  "chunks_seconds": 37.22817589995975,
+  "chunk_tokens": 768,
+  "overlap_tokens": 96,
+  "whole_max_len": 8192,
+  "time_ratio": 1.037761489019445,
+  "model": "convaiinnovations/laya-multilingual",
+  "revision": "d271d5625fc09acfb6e28398584275fdbec9134f",
+  "laya": "0.3.20",
+  "whole_accepted": 10,
+  "chunks_accepted": 13
+}

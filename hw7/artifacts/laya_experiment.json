@@ -1,0 +1,1315 @@
+[
+  {
+    "vacancy_id": 106764677,
+    "name": "Front-End Software Engineer",
+    "characters": 4570,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.1441514999896754,
+      "description_tokens": 940,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.3458,
+              "гибрид": 0.0228,
+              "удалённо": 0.3972,
+              "не указано": 0.2342
+            },
+            "confidence": 0.1632,
+            "answer_confidence": 0.3972,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.1471335000096587
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.2091615999961505,
+      "description_tokens": 940,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.4487,
+              "гибрид": 0.0139,
+              "удалённо": 0.4407,
+              "не указано": 0.0967
+            },
+            "confidence": 0.2742,
+            "answer_confidence": 0.4487,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "не указано",
+            "probabilities": {
+              "офис": 0.2695,
+              "гибрид": 0.1125,
+              "удалённо": 0.1984,
+              "не указано": 0.4196
+            },
+            "confidence": 0.0735,
+            "answer_confidence": 0.4196,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.211486200001673
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106935856,
+    "name": "React Frontend-разработчик (на верстку креативных сайтов)",
+    "characters": 3741,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.4199157999973977,
+      "description_tokens": 979,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.2453,
+              "гибрид": 0.1197,
+              "удалённо": 0.4757,
+              "не указано": 0.1593
+            },
+            "confidence": 0.102,
+            "answer_confidence": 0.4757,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.964,
+              "гибрид": 0.0163,
+              "удалённо": 0.012,
+              "не указано": 0.0078
+            },
+            "confidence": 0.8607,
+            "answer_confidence": 0.964,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.4225958999886643
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.277647299997625,
+      "description_tokens": 979,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.3803,
+              "гибрид": 0.2198,
+              "удалённо": 0.2204,
+              "не указано": 0.1795
+            },
+            "confidence": 0.0318,
+            "answer_confidence": 0.3803,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.2803401999990456
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 100717231,
+    "name": "High Middle Frontend разработчик (TypeScript, React)",
+    "characters": 3694,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.4341700000077253,
+      "description_tokens": 973,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.1453,
+              "гибрид": 0.1002,
+              "удалённо": 0.5267,
+              "не указано": 0.2277
+            },
+            "confidence": 0.1449,
+            "answer_confidence": 0.5267,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.4374104000016814
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.4995392999990145,
+      "description_tokens": 973,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.319,
+              "гибрид": 0.0637,
+              "удалённо": 0.4932,
+              "не указано": 0.1241
+            },
+            "confidence": 0.1723,
+            "answer_confidence": 0.4932,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0734,
+              "гибрид": 0.3108,
+              "удалённо": 0.4735,
+              "не указано": 0.1422
+            },
+            "confidence": 0.1443,
+            "answer_confidence": 0.4735,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.5028466999938246
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107207418,
+    "name": "Frontend-разработчик СберБанк Онлайн",
+    "characters": 3691,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.2195563999994192,
+      "description_tokens": 874,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.2106,
+              "гибрид": 0.1321,
+              "удалённо": 0.3418,
+              "не указано": 0.3155
+            },
+            "confidence": 0.0432,
+            "answer_confidence": 0.3418,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.4435,
+              "гибрид": 0.3179,
+              "удалённо": 0.1493,
+              "не указано": 0.0893
+            },
+            "confidence": 0.1166,
+            "answer_confidence": 0.4435,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.2232215000112774
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.9499130000040168,
+      "description_tokens": 874,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.28,
+              "гибрид": 0.0963,
+              "удалённо": 0.3884,
+              "не указано": 0.2354
+            },
+            "confidence": 0.0697,
+            "answer_confidence": 0.3884,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.952810300004785
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 91332710,
+    "name": "Senior frontend-разработчик",
+    "characters": 3631,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.012521700002253,
+      "description_tokens": 880,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5434,
+              "гибрид": 0.0438,
+              "удалённо": 0.2496,
+              "не указано": 0.1632
+            },
+            "confidence": 0.1988,
+            "answer_confidence": 0.5434,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.015158499998506
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.995041800008039,
+      "description_tokens": 880,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.477,
+              "гибрид": 0.0814,
+              "удалённо": 0.1929,
+              "не указано": 0.2487
+            },
+            "confidence": 0.1194,
+            "answer_confidence": 0.477,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.2702,
+              "гибрид": 0.1233,
+              "удалённо": 0.3134,
+              "не указано": 0.2931
+            },
+            "confidence": 0.037,
+            "answer_confidence": 0.3134,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.9973826999921585
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 101351613,
+    "name": "Frontend-разработчик (Junior+)",
+    "characters": 3588,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.195870299998205,
+      "description_tokens": 913,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.1158,
+              "гибрид": 0.0573,
+              "удалённо": 0.7383,
+              "не указано": 0.0886
+            },
+            "confidence": 0.3853,
+            "answer_confidence": 0.7383,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.3107,
+              "гибрид": 0.118,
+              "удалённо": 0.5044,
+              "не указано": 0.0669
+            },
+            "confidence": 0.1766,
+            "answer_confidence": 0.5044,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.198775699987891
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.002150400003302,
+      "description_tokens": 913,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0864,
+              "гибрид": 0.1743,
+              "удалённо": 0.5999,
+              "не указано": 0.1394
+            },
+            "confidence": 0.2085,
+            "answer_confidence": 0.5999,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.0048756999894977
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106053715,
+    "name": "Программист Frontend (React) Developer. Работа в офисе.",
+    "characters": 3583,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.940102400010801,
+      "description_tokens": 811,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.975,
+              "гибрид": 0.0012,
+              "удалённо": 0.0209,
+              "не указано": 0.0029
+            },
+            "confidence": 0.9059,
+            "answer_confidence": 0.975,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.9426557999977376
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.2447921999992104,
+      "description_tokens": 811,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.7793,
+              "гибрид": 0.0204,
+              "удалённо": 0.1113,
+              "не указано": 0.089
+            },
+            "confidence": 0.4709,
+            "answer_confidence": 0.7793,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.4851,
+              "гибрид": 0.0499,
+              "удалённо": 0.366,
+              "не указано": 0.0991
+            },
+            "confidence": 0.2084,
+            "answer_confidence": 0.4851,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.247231399989687
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 89514991,
+    "name": "Middle frontend-разработчик",
+    "characters": 3477,
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 2.0348388999991585,
+      "description_tokens": 827,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.8461,
+              "гибрид": 0.0269,
+              "удалённо": 0.0666,
+              "не указано": 0.0604
+            },
+            "confidence": 0.5753,
+            "answer_confidence": 0.8461,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.31,
+              "гибрид": 0.2029,
+              "удалённо": 0.2168,
+              "не указано": 0.2702
+            },
+            "confidence": 0.0105,
+            "answer_confidence": 0.31,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 2.037712899997132
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.774907599989092,
+      "description_tokens": 827,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.6938,
+              "гибрид": 0.0402,
+              "удалённо": 0.1625,
+              "не указано": 0.1035
+            },
+            "confidence": 0.3415,
+            "answer_confidence": 0.6938,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.7775021999987075
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106537691,
+    "name": "Frontend - разработчик (Angular)",
+    "characters": 3181,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.7639673000085168,
+      "description_tokens": 775,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.4466,
+              "гибрид": 0.2179,
+              "удалённо": 0.1867,
+              "не указано": 0.1488
+            },
+            "confidence": 0.0703,
+            "answer_confidence": 0.4466,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.7665503000025637
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.9849855999927968,
+      "description_tokens": 775,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5108,
+              "гибрид": 0.1987,
+              "удалённо": 0.1505,
+              "не указано": 0.14
+            },
+            "confidence": 0.1167,
+            "answer_confidence": 0.5108,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        },
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.555,
+              "гибрид": 0.0954,
+              "удалённо": 0.2265,
+              "не указано": 0.1231
+            },
+            "confidence": 0.1739,
+            "answer_confidence": 0.555,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.987914900004398
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 105784620,
+    "name": "Senior Frontend Developer",
+    "characters": 3169,
+    "chunks": {
+      "work_format": "не указано",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6801867000031052,
+      "description_tokens": 736,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "не указано",
+            "probabilities": {
+              "офис": 0.3099,
+              "гибрид": 0.0611,
+              "удалённо": 0.2572,
+              "не указано": 0.3719
+            },
+            "confidence": 0.0977,
+            "answer_confidence": 0.3719,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.682531200000085
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6385469999950146,
+      "description_tokens": 736,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.3774,
+              "гибрид": 0.0586,
+              "удалённо": 0.2301,
+              "не указано": 0.3339
+            },
+            "confidence": 0.1067,
+            "answer_confidence": 0.3774,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6412225999956718
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107211511,
+    "name": "Frontend Developer/Vue.js (Middle)",
+    "characters": 3042,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.7188926999951946,
+      "description_tokens": 747,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.7107,
+              "гибрид": 0.0367,
+              "удалённо": 0.1135,
+              "не указано": 0.1391
+            },
+            "confidence": 0.3613,
+            "answer_confidence": 0.7107,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.721751300006872
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.627593799988972,
+      "description_tokens": 747,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.7247,
+              "гибрид": 0.0342,
+              "удалённо": 0.1062,
+              "не указано": 0.1349
+            },
+            "confidence": 0.3816,
+            "answer_confidence": 0.7247,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.63095940000494
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106657939,
+    "name": "Frontend-разработчик Vue.js",
+    "characters": 2931,
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.598115399989183,
+      "description_tokens": 733,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.9771,
+              "гибрид": 0.0061,
+              "удалённо": 0.0077,
+              "не указано": 0.0091
+            },
+            "confidence": 0.9034,
+            "answer_confidence": 0.9771,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6013469999888912
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6845104999956675,
+      "description_tokens": 733,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.9777,
+              "гибрид": 0.0056,
+              "удалённо": 0.0078,
+              "не указано": 0.0089
+            },
+            "confidence": 0.9056,
+            "answer_confidence": 0.9777,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6871653999987757
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106818427,
+    "name": "Senior Frontend Developer/Tech Lead (офис/гибрид)",
+    "characters": 2844,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.634564699998009,
+      "description_tokens": 729,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.922,
+              "гибрид": 0.032,
+              "удалённо": 0.0234,
+              "не указано": 0.0226
+            },
+            "confidence": 0.7414,
+            "answer_confidence": 0.922,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6369976999994833
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6680599999963306,
+      "description_tokens": 729,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.9062,
+              "гибрид": 0.0381,
+              "удалённо": 0.0295,
+              "не указано": 0.0262
+            },
+            "confidence": 0.7021,
+            "answer_confidence": 0.9062,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6705981999984942
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106817546,
+    "name": "Frontend разработчик (React)",
+    "characters": 2820,
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.532115200010594,
+      "description_tokens": 711,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.73,
+              "гибрид": 0.0653,
+              "удалённо": 0.113,
+              "не указано": 0.0917
+            },
+            "confidence": 0.3699,
+            "answer_confidence": 0.73,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.5348698000016157
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.5221402999886777,
+      "description_tokens": 711,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.743,
+              "гибрид": 0.0634,
+              "удалённо": 0.1034,
+              "не указано": 0.0902
+            },
+            "confidence": 0.3889,
+            "answer_confidence": 0.743,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.524525700006052
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107236747,
+    "name": "Frontend-разработчик",
+    "characters": 2784,
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6871914999937871,
+      "description_tokens": 727,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5373,
+              "гибрид": 0.1113,
+              "удалённо": 0.1914,
+              "не указано": 0.16
+            },
+            "confidence": 0.1432,
+            "answer_confidence": 0.5373,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.689763899994432
+    },
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.5663788999954704,
+      "description_tokens": 727,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5472,
+              "гибрид": 0.115,
+              "удалённо": 0.1851,
+              "не указано": 0.1527
+            },
+            "confidence": 0.1504,
+            "answer_confidence": 0.5472,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.568632599999546
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 94929769,
+    "name": "Программист C++/Qt (backend / frontend)",
+    "characters": 2729,
+    "chunks": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.4728707000031136,
+      "description_tokens": 679,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5517,
+              "гибрид": 0.1597,
+              "удалённо": 0.1484,
+              "не указано": 0.1402
+            },
+            "confidence": 0.149,
+            "answer_confidence": 0.5517,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.475423600000795
+    },
+    "whole": {
+      "work_format": "офис",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.4847358999977587,
+      "description_tokens": 679,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5913,
+              "гибрид": 0.1431,
+              "удалённо": 0.1338,
+              "не указано": 0.1318
+            },
+            "confidence": 0.1884,
+            "answer_confidence": 0.5913,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.487047700007679
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106608849,
+    "name": "Frontend разработчик Middle-Middle+ (Vue.js + React)",
+    "characters": 2675,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.279980000006617,
+      "description_tokens": 633,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.3591,
+              "гибрид": 0.0373,
+              "удалённо": 0.3957,
+              "не указано": 0.2079
+            },
+            "confidence": 0.1461,
+            "answer_confidence": 0.3957,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.2826496999914525
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.381330500007607,
+      "description_tokens": 633,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.3481,
+              "гибрид": 0.0408,
+              "удалённо": 0.4147,
+              "не указано": 0.1964
+            },
+            "confidence": 0.147,
+            "answer_confidence": 0.4147,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.3839657999924384
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107244776,
+    "name": "Frontend-разработчик/Стажер",
+    "characters": 2660,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6689850999973714,
+      "description_tokens": 724,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0011,
+              "гибрид": 0.006,
+              "удалённо": 0.9914,
+              "не указано": 0.0016
+            },
+            "confidence": 0.959,
+            "answer_confidence": 0.9914,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6722769000043627
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6910634999949252,
+      "description_tokens": 724,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0012,
+              "гибрид": 0.0063,
+              "удалённо": 0.9908,
+              "не указано": 0.0017
+            },
+            "confidence": 0.9569,
+            "answer_confidence": 0.9908,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6938289000099758
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106363288,
+    "name": "Junior Frontend разработчик (Vue)",
+    "characters": 2650,
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.6627273000049172,
+      "description_tokens": 739,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0609,
+              "гибрид": 0.1457,
+              "удалённо": 0.7723,
+              "не указано": 0.0211
+            },
+            "confidence": 0.4719,
+            "answer_confidence": 0.7723,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6652310000063153
+    },
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.611349099999643,
+      "description_tokens": 739,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.0659,
+              "гибрид": 0.1317,
+              "удалённо": 0.7759,
+              "не указано": 0.0265
+            },
+            "confidence": 0.4668,
+            "answer_confidence": 0.7759,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.6136284999956843
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107213656,
+    "name": "Frontend web developer (бренд Befree)",
+    "characters": 2637,
+    "chunks": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.5622275000059744,
+      "description_tokens": 687,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.2695,
+              "гибрид": 0.146,
+              "удалённо": 0.4747,
+              "не указано": 0.1097
+            },
+            "confidence": 0.1124,
+            "answer_confidence": 0.4747,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.5647750000061933
+    },
+    "whole": {
+      "work_format": "удалённо",
+      "model": "convaiinnovations/laya-multilingual",
+      "seconds": 1.5162112999969395,
+      "description_tokens": 687,
+      "parts": [
+        {
+          "work_format": {
+            "type": "choice",
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.3018,
+              "гибрид": 0.1126,
+              "удалённо": 0.4909,
+              "не указано": 0.0947
+            },
+            "confidence": 0.1488,
+            "answer_confidence": 0.4909,
+            "action": {
+              "act_probability": 1.0
+            }
+          }
+        }
+      ],
+      "http_seconds": 1.5189168999932008
+    },
+    "changed": false
+  }
+]

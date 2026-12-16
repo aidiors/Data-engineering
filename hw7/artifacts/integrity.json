@@ -1,0 +1,17 @@
+{
+  "sent": 150,
+  "rows": 150,
+  "unique_ids": 150,
+  "missing_ids": [],
+  "extra_ids": [],
+  "duplicates": 0,
+  "columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "table": "streaming.answers",
+  "snapshot_id": 1318464381475076701
+}
