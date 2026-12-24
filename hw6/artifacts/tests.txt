@@ -1,14 +1,18 @@
 Setting default log level to "WARN".
 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
 26/12/09 20:00:07 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-test_iceberg_sqlite_month_partition_and_tag_survive_overwrite (test_pipeline.PipelineTests.test_iceberg_sqlite_month_partition_and_tag_survive_overwrite) ... /mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+test_iceberg_sqlite_month_partition_and_tag_survive_overwrite (test_pipeline.PipelineTests.test_iceberg_sqlite_month_partition_and_tag_survive_overwrite) ... <environment>/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
   if LooseVersion(pandas.__version__) < LooseVersion(minimum_pandas_version):
-[Stage 0:>                                                          (0 + 2) / 2]                                                                                /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 33070), raddr=('127.0.0.1', 35121)>
+
+[Stage 0:>                                                          (0 + 2) / 2]
+
+
+/usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 33070), raddr=('127.0.0.1', 35121)>
   self._sock = None
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyiceberg/table/__init__.py:715: UserWarning: Delete operation did not match any records
+<environment>/lib/python3.12/site-packages/pyiceberg/table/__init__.py:715: UserWarning: Delete operation did not match any records
   warnings.warn("Delete operation did not match any records")
-/mnt/c/Users/Aidors/Documents/Codex/2026-12-09/new-chat/work/spark-env/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+<environment>/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py:37: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
   if LooseVersion(pandas.__version__) < LooseVersion(minimum_pandas_version):
 /usr/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=10, family=2, type=1, proto=6, laddr=('127.0.0.1', 56058), raddr=('127.0.0.1', 43681)>
   self._sock = None

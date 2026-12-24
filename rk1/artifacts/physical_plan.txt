@@ -1,0 +1,73 @@
+== Physical Plan ==
+* Project (13)
++- ObjectHashAggregate (12)
+   +- Exchange (11)
+      +- ObjectHashAggregate (10)
+         +- * Project (9)
+            +- * Filter (8)
+               +- * Generate (7)
+                  +- * Generate (6)
+                     +- * Filter (5)
+                        +- InMemoryTableScan (1)
+                              +- InMemoryRelation (2)
+                                    +- * ColumnarToRow (4)
+                                       +- Scan parquet  (3)
+
+
+(1) InMemoryTableScan
+Output [2]: [skills#8, salary_net_rub#18]
+Arguments: [skills#8, salary_net_rub#18], [(size(skills#8, false) > 0), isnotnull(skills#8)]
+
+(2) InMemoryRelation
+Arguments: [source#0, vacancy_id#1, vacancy_id_num#2L, name#3, role#4, area#5, published_date#6, published_ts#7, skills#8, salary_from_num#9, salary_to_num#10, currency#11, gross_bool#12, fx_rub#13, fx_date#14, salary_original#15, salary_bounds_valid#16, salary_hw3#17, salary_net_rub#18, experience#19], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(3) Scan parquet
+Output [20]: [source#0, vacancy_id#1, vacancy_id_num#2L, name#3, role#4, area#5, published_date#6, published_ts#7, skills#8, salary_from_num#9, salary_to_num#10, currency#11, gross_bool#12, fx_rub#13, fx_date#14, salary_original#15, salary_bounds_valid#16, salary_hw3#17, salary_net_rub#18, experience#19]
+Batched: true
+Location: InMemoryFileIndex [file:/mnt/c/Users/Aidors/Desktop/Data-engineering/hw6/lake/warehouse/silver/frontend/data/published_month=2024-05/00000-0-53e975d1-ddfb-4b5a-bf67-e7710a2690d5.parquet, ... 9 entries]
+ReadSchema: struct<source:string,vacancy_id:string,vacancy_id_num:bigint,name:string,role:string,area:string,published_date:date,published_ts:timestamp_ntz,skills:array<string>,salary_from_num:double,salary_to_num:double,currency:string,gross_bool:boolean,fx_rub:double,fx_date:date,salary_original:double,salary_bounds_valid:boolean,salary_hw3:double,salary_net_rub:double,experience:string>
+
+(4) ColumnarToRow [codegen id : 1]
+Input [20]: [source#0, vacancy_id#1, vacancy_id_num#2L, name#3, role#4, area#5, published_date#6, published_ts#7, skills#8, salary_from_num#9, salary_to_num#10, currency#11, gross_bool#12, fx_rub#13, fx_date#14, salary_original#15, salary_bounds_valid#16, salary_hw3#17, salary_net_rub#18, experience#19]
+
+(5) Filter [codegen id : 1]
+Input [2]: [skills#8, salary_net_rub#18]
+Condition : ((size(skills#8, false) > 0) AND isnotnull(skills#8))
+
+(6) Generate [codegen id : 1]
+Input [2]: [skills#8, salary_net_rub#18]
+Arguments: posexplode(skills#8), [skills#8, salary_net_rub#18], false, [i#645, a#646]
+
+(7) Generate [codegen id : 1]
+Input [4]: [skills#8, salary_net_rub#18, i#645, a#646]
+Arguments: posexplode(skills#8), [salary_net_rub#18, i#645, a#646], false, [j#647, b#648]
+
+(8) Filter [codegen id : 1]
+Input [5]: [salary_net_rub#18, i#645, a#646, j#647, b#648]
+Condition : (i#645 < j#647)
+
+(9) Project [codegen id : 1]
+Output [2]: [array(a#646, b#648) AS stack#649, salary_net_rub#18]
+Input [5]: [salary_net_rub#18, i#645, a#646, j#647, b#648]
+
+(10) ObjectHashAggregate
+Input [2]: [stack#649, salary_net_rub#18]
+Keys [2]: [2 AS 2#963, stack#649]
+Functions [3]: [partial_count(1), partial_count(salary_net_rub#18), partial_percentile(salary_net_rub#18, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count#964L, count#965L, buf#966]
+Results [5]: [2#963, stack#649, count#967L, count#968L, buf#969]
+
+(11) Exchange
+Input [5]: [2#963, stack#649, count#967L, count#968L, buf#969]
+Arguments: hashpartitioning(2#963, stack#649, 16), ENSURE_REQUIREMENTS, [plan_id=75]
+
+(12) ObjectHashAggregate
+Input [5]: [2#963, stack#649, count#967L, count#968L, buf#969]
+Keys [2]: [2#963, stack#649]
+Functions [3]: [count(1), count(salary_net_rub#18), percentile(salary_net_rub#18, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count(1)#657L, count(salary_net_rub#18)#658L, percentile(salary_net_rub#18, 0.5, 1, 0, 0, false)#659]
+Results [4]: [stack#649, count(1)#657L AS vacancies#651L, count(salary_net_rub#18)#658L AS salary_count#652L, percentile(salary_net_rub#18, 0.5, 1, 0, 0, false)#659 AS median_raw#653]
+
+(13) Project [codegen id : 2]
+Output [7]: [2 AS k#650, stack#649, concat_ws( + , stack#649) AS skills#660, vacancies#651L, salary_count#652L, CASE WHEN (salary_count#652L >= 10) THEN median_raw#653 END AS median_salary#661, 10 AS min_salary_count#662]
+Input [4]: [stack#649, vacancies#651L, salary_count#652L, median_raw#653]
